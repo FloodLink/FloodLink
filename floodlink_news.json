@@ -7635,5 +7635,14 @@
         "score": 8,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": null,
+        "date": "2026-11-29",
+        "status": "posted",
+        "tweet": "Monsoon flood exposure in Asia (millions affected, 2021-2025 avg):\n1. \ud83c\uddee\ud83c\uddf3 India: 92\n2. \ud83c\udde7\ud83c\udde9 Bangladesh: 41\n3. \ud83c\udde8\ud83c\uddf3 China: 37\n4. \ud83c\uddf5\ud83c\uddf0 Pakistan: 28\n5. \ud83c\uddf5\ud83c\udded Philippines: 19",
+        "type": "statistical",
+        "category": "monsoon flood patterns in Asia",
+        "tweet_id": "2127124089315758567"
     }
 ]
