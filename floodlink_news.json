@@ -1,302 +1,6 @@
 [
     {
         "link": null,
-        "date": "2026-10-31",
-        "status": "posted",
-        "tweet": "Global flood fatality rankings (2021-2025)\n1. \ud83c\uddf5\ud83c\uddf0 Pakistan: 2,400\n2. \ud83c\uddee\ud83c\uddf3 India: 2,050\n3. \ud83c\udde8\ud83c\uddf3 China: 1,480\n4. \ud83c\uddf3\ud83c\uddec Nigeria: 1,150\n5. 2026 proj. global total: +28% vs 2020",
-        "type": "statistical",
-        "category": "global flood fatalities and trends",
-        "tweet_id": "2116433285052006432"
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdHZVdjhzRnlUYlF0YkUwbUs0b2NkeVdtZTRWOGRSSS15b2RPS1N5SmpjUWtkWGJMOUFNUk9CRWtJU3liM09UTDdFdUJIV3ZkTmFobE1fNnBFRGxuT0pxbXQ1UFFCX0dIVWVHZXgtcnlwbXBhQ05Jb2VVUU5MWWlMbUcwdDNDTjdxVVhhTEh4YVVJa2xrVVVjUTg3UUROU1ZGNVhMdF80cFFNODZGWFlB?oc=5",
-        "date": "2026-10-31",
-        "title": "Pineapple express a flood threat to California, Southwest - The Weather Channel",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQdHZVdjhzRnlUYlF0YkUwbUs0b2NkeVdtZTRWOGRSSS15b2RPS1N5SmpjUWtkWGJMOUFNUk9CRWtJU3liM09UTDdFdUJIV3ZkTmFobE1fNnBFRGxuT0pxbXQ1UFFCX0dIVWVHZXgtcnlwbXBhQ05Jb2VVUU5MWWlMbUcwdDNDTjdxVVhhTEh4YVVJa2xrVVVjUTg3UUROU1ZGNVhMdF80cFFNODZGWFlB?oc=5\" target=\"_blank\">Pineapple express a flood threat to California, Southwest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Weather Channel</font>",
-        "similarity_excluded": "No",
-        "score": 8,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQmNid0tXZlVaX3BhU2xmRS1XdmlCREhEbHVLclZGVlEtaV90bjBNdHMzTm41WFh0UmNCY292dTRBSnhqWWpXc09Wc2FsUXowUmdPZzM2RHpsenFodnpibUJoNlJXaGlxZ21wdWY4WTllekFZOTQ0cGlSOXM2VW1zSm5MeXp0WWdLRDNTelpiUjZwWGkya2lTVEhTZkhodlZ2UXFTTldR?oc=5",
-        "date": "2026-10-31",
-        "title": "Wet weekend, potential flood threat for Southwest - The Weather Channel",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQQmNid0tXZlVaX3BhU2xmRS1XdmlCREhEbHVLclZGVlEtaV90bjBNdHMzTm41WFh0UmNCY292dTRBSnhqWWpXc09Wc2FsUXowUmdPZzM2RHpsenFodnpibUJoNlJXaGlxZ21wdWY4WTllekFZOTQ0cGlSOXM2VW1zSm5MeXp0WWdLRDNTelpiUjZwWGkya2lTVEhTZkhodlZ2UXFTTldR?oc=5\" target=\"_blank\">Wet weekend, potential flood threat for Southwest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Weather Channel</font>",
-        "similarity_excluded": "No",
-        "score": 6,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nTFdTeFpYV1FWQjNnOTAxSVdoUmJTdXY3OGIxVWdlMTNITEgwSVJEMmI4Y19tUVRDZkt4WTRrTFZNR1ltUzhOXzJfRQ?oc=5",
-        "date": "2026-10-31",
-        "title": "Five children drown in Syria flash floods: Minister - The New Region",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nTFdTeFpYV1FWQjNnOTAxSVdoUmJTdXY3OGIxVWdlMTNITEgwSVJEMmI4Y19tUVRDZkt4WTRrTFZNR1ltUzhOXzJfRQ?oc=5\" target=\"_blank\">Five children drown in Syria flash floods: Minister</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Region</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLXUtclRaaTU4SW9PRjUtdF93eVpwbVR5ZXZMSUhtR3hPd3ltejA1Y2NVajdZM2FHVDlmVlY5LXFYZFQ5RjJZa2x0a0xtdnJiZEl1aldmdW9KWFVoOHQ1clBsNmFkVTRnNVNXU1R4bG9sbHFpZXRlUWFtazRPZTZvV0lsMHNqUGRsQ1cxSGprb1BnS05JXzV4aEtEQlhFQmNrNGJaaFY0cDZMX1BMdk9sYlFvMlRRSHY1bEtDVlRZWl9rMmMtbTh2bFJTbTQ0QkV1RmlLbTNzdGnSAd4BQVVfeXFMT1R0Y09LZWVrLWlhX0Z2MnNkVDNoSmxZNlRSSzZkX0lEOXdfWm5WSFozbm9qMVphMXYyVTNLZ3p3QndRYWlldEt3WmRBY0dtY1JCRFR3bWllSkZYWk1jQUtGNmhTdWFTQi1yZ3Rwci1JRzMwR1JGdUtrY3ByZmh4WkFtYUJpRXpyRXoxOVpkT2JyeWFYWDVfUTVYbEtUTkdFYk1ScTExa3BHd0hpVHg2aC14d2hXVjhHZjZpLUhzNmpRRjloNERITFhfMFlqX0U5LUVieTZ1TTVHcEdrb0VR?oc=5",
-        "date": "2026-10-31",
-        "title": "Search Continue For 12 People Missing in Landslide-Hit Southern Odisha Village - Deccan Chronicle",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLXUtclRaaTU4SW9PRjUtdF93eVpwbVR5ZXZMSUhtR3hPd3ltejA1Y2NVajdZM2FHVDlmVlY5LXFYZFQ5RjJZa2x0a0xtdnJiZEl1aldmdW9KWFVoOHQ1clBsNmFkVTRnNVNXU1R4bG9sbHFpZXRlUWFtazRPZTZvV0lsMHNqUGRsQ1cxSGprb1BnS05JXzV4aEtEQlhFQmNrNGJaaFY0cDZMX1BMdk9sYlFvMlRRSHY1bEtDVlRZWl9rMmMtbTh2bFJTbTQ0QkV1RmlLbTNzdGnSAd4BQVVfeXFMT1R0Y09LZWVrLWlhX0Z2MnNkVDNoSmxZNlRSSzZkX0lEOXdfWm5WSFozbm9qMVphMXYyVTNLZ3p3QndRYWlldEt3WmRBY0dtY1JCRFR3bWllSkZYWk1jQUtGNmhTdWFTQi1yZ3Rwci1JRzMwR1JGdUtrY3ByZmh4WkFtYUJpRXpyRXoxOVpkT2JyeWFYWDVfUTVYbEtUTkdFYk1ScTExa3BHd0hpVHg2aC14d2hXVjhHZjZpLUhzNmpRRjloNERITFhfMFlqX0U5LUVieTZ1TTVHcEdrb0VR?oc=5\" target=\"_blank\">Search Continue For 12 People Missing in Landslide-Hit Southern Odisha Village</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Chronicle</font>",
-        "similarity_excluded": "No",
-        "score": 0,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcUdJLXNnNEk5cjF1dXVBa3NJNUIxdC1hcjAyUXZBbzYwU2ZCbWJkRlBnY2RIeTdxWVRyX1NHODF6ZU1lWklZSXZmS0xQSVlUSjNjc1FCSHdjMzE5cHExdm1nU3Z2ZVl3aU1Od0M5LUFZTmtMYWRkU01lVXdKS1RtZXRidFN6bG5NRDhfaHE1U0RVZkRaLS1oUkVPaFNuaXdLQWR2QWhMa01faFRpR29UZVNGM01JVGt3SkpwSWhkalJWc2JjVU1sSnVSMNIB0AFBVV95cUxPUVJfQnV4Vk83Y055SDl1TEhJcGNqS2dKWUhnRVVFaEFuTzU5cEFnMDN0dFFfRndYdlJNVnpOcWlHVlZlM3hYb1ZEMnNOT0o1R2NQMldQTW9qcC1SN05NSEpSMHdRbHNyMW53R25xb054OUdvcXlTNS1sQWxDbU5CU0c2T2dTNDdmX19kSnA3Tm84Wjhfb3RQSkVwaFNCcTdpSEJjeVVDbHZRREVJdktGTEN3QXBmbG85a1VLZlNDRllucWlMMDZKZlJMOWJHRWUz?oc=5",
-        "date": "2026-10-31",
-        "title": "12 missing after rain-triggered landslide hits Odisha village, 170 rescuers deployed - India Today",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPcUdJLXNnNEk5cjF1dXVBa3NJNUIxdC1hcjAyUXZBbzYwU2ZCbWJkRlBnY2RIeTdxWVRyX1NHODF6ZU1lWklZSXZmS0xQSVlUSjNjc1FCSHdjMzE5cHExdm1nU3Z2ZVl3aU1Od0M5LUFZTmtMYWRkU01lVXdKS1RtZXRidFN6bG5NRDhfaHE1U0RVZkRaLS1oUkVPaFNuaXdLQWR2QWhMa01faFRpR29UZVNGM01JVGt3SkpwSWhkalJWc2JjVU1sSnVSMNIB0AFBVV95cUxPUVJfQnV4Vk83Y055SDl1TEhJcGNqS2dKWUhnRVVFaEFuTzU5cEFnMDN0dFFfRndYdlJNVnpOcWlHVlZlM3hYb1ZEMnNOT0o1R2NQMldQTW9qcC1SN05NSEpSMHdRbHNyMW53R25xb054OUdvcXlTNS1sQWxDbU5CU0c2T2dTNDdmX19kSnA3Tm84Wjhfb3RQSkVwaFNCcTdpSEJjeVVDbHZRREVJdktGTEN3QXBmbG85a1VLZlNDRllucWlMMDZKZlJMOWJHRWUz?oc=5\" target=\"_blank\">12 missing after rain-triggered landslide hits Odisha village, 170 rescuers deployed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">India Today</font>",
-        "similarity_excluded": "No",
-        "score": 8,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVZPR2tfVXJzX3pNNmllUTVFZHFCNDZuSkFMVFBidElqdGhIUkFEcmtReVRVWTdOTjIwSTdmVHI0MzdfdkpaajJtUTBfQ2pkRllFQzRPUE9nOU1iNmpXMUN3djQyclhhVkpDY1Bjb3lFNkF5V3BzdEZqN0xkX0duMjVQVDlBbnM3VzdEdnQ3TXlJbmsyY1pFLXdfMTQ1a2NvWjA1R210dU5NNlFLWDFfZU1n0gG4AUFVX3lxTE50Wi1ueC1kTW9rYXc4cm9jUWE3a3YxaWJLbGE2anlBRmgyR2dkTVN6ZlpGSDlQaHM4TWpRLW9jT3VhOXBFaEl6R3I1eVVBUm1IZmFCQWw4ZlM4UVZNQk1MSW8tcWpvNUFES3BQbG1nSW9vTTcxRVI3YWZUeS1tMjNqQVQ0aWZoc3ctYVZ0MjVZYzFQb1dWdEh0Vlo5XzBzRFc4d1paZWJtZEJsYkJvU0lxQ3N2WWZHQk4?oc=5",
-        "date": "2026-10-31",
-        "title": "12 missing after landslide in Odisha\u2019s Ganjam; rain-related death toll rises to four - The Indian Express",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVZPR2tfVXJzX3pNNmllUTVFZHFCNDZuSkFMVFBidElqdGhIUkFEcmtReVRVWTdOTjIwSTdmVHI0MzdfdkpaajJtUTBfQ2pkRllFQzRPUE9nOU1iNmpXMUN3djQyclhhVkpDY1Bjb3lFNkF5V3BzdEZqN0xkX0duMjVQVDlBbnM3VzdEdnQ3TXlJbmsyY1pFLXdfMTQ1a2NvWjA1R210dU5NNlFLWDFfZU1n0gG4AUFVX3lxTE50Wi1ueC1kTW9rYXc4cm9jUWE3a3YxaWJLbGE2anlBRmgyR2dkTVN6ZlpGSDlQaHM4TWpRLW9jT3VhOXBFaEl6R3I1eVVBUm1IZmFCQWw4ZlM4UVZNQk1MSW8tcWpvNUFES3BQbG1nSW9vTTcxRVI3YWZUeS1tMjNqQVQ0aWZoc3ctYVZ0MjVZYzFQb1dWdEh0Vlo5XzBzRFc4d1paZWJtZEJsYkJvU0lxQ3N2WWZHQk4?oc=5\" target=\"_blank\">12 missing after landslide in Odisha\u2019s Ganjam; rain-related death toll rises to four</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Indian Express</font>",
-        "similarity_excluded": "No",
-        "score": 0,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQzlYbFAwanBNeVd0WW9UQzRIWjFCVjQtRW1lTDFKaHZfQXg0SFlCRkotUXQxQldpTURHcHFEc0NSd0Z1NVFFTWI4a0ZvdUJWMll5Y2JGbzNZc1JaS2syX0tiM1dXU1NudXIzaGVaMmVYMGdvY1NpbmtjTUdJMFlWMTBTb3Rlc3pyN0VHUmpvQlA1UWl0ZXpvZHMxbjBRWEtTUVpPNHJpY2hNLUxjRGRrb3ZNVDRhUjNmUXBBbjIyNGVjakV4Y0ZlOWN3TFoxLWVjd0FOX2NSb1ZVVTc1V1VEZdIB7gFBVV95cUxQdkJuanEyd3VNS0k1dktrcDFYbUdEVlQ5Q3h5WWNKR0otbFE0WmItMTE4V0JYYUNJd0xHLXo5cFRSbWFZUnpxbTcxZHRFX1J6S0I0Z0lKQWdmdzhqMDc5eXRzVU91TnJhc2Utek9HbG9wU1poRWFGZTlnVXA0REdGWkI3YjZ1bGg0bEJ6elhuZ0ZIOHVhZlJlTEg0cmxYTEhXaUt0OEpoQmNiX0ZuVlZiU1VCdC1QeE1VVzc2NlFkRDE0RXV3UUxyZ29IVVVDazN2X0Z0QV9STHBMY1Vnd281eVBmdFNwZ2tVNXQyTWFn?oc=5",
-        "date": "2026-10-31",
-        "title": "12 missing after landslide hits Odisha's Ganjam village, 170 personnel join rescue efforts - The New Indian Express",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQzlYbFAwanBNeVd0WW9UQzRIWjFCVjQtRW1lTDFKaHZfQXg0SFlCRkotUXQxQldpTURHcHFEc0NSd0Z1NVFFTWI4a0ZvdUJWMll5Y2JGbzNZc1JaS2syX0tiM1dXU1NudXIzaGVaMmVYMGdvY1NpbmtjTUdJMFlWMTBTb3Rlc3pyN0VHUmpvQlA1UWl0ZXpvZHMxbjBRWEtTUVpPNHJpY2hNLUxjRGRrb3ZNVDRhUjNmUXBBbjIyNGVjakV4Y0ZlOWN3TFoxLWVjd0FOX2NSb1ZVVTc1V1VEZdIB7gFBVV95cUxQdkJuanEyd3VNS0k1dktrcDFYbUdEVlQ5Q3h5WWNKR0otbFE0WmItMTE4V0JYYUNJd0xHLXo5cFRSbWFZUnpxbTcxZHRFX1J6S0I0Z0lKQWdmdzhqMDc5eXRzVU91TnJhc2Utek9HbG9wU1poRWFGZTlnVXA0REdGWkI3YjZ1bGg0bEJ6elhuZ0ZIOHVhZlJlTEg0cmxYTEhXaUt0OEpoQmNiX0ZuVlZiU1VCdC1QeE1VVzc2NlFkRDE0RXV3UUxyZ29IVVVDazN2X0Z0QV9STHBMY1Vnd281eVBmdFNwZ2tVNXQyTWFn?oc=5\" target=\"_blank\">12 missing after landslide hits Odisha's Ganjam village, 170 personnel join rescue efforts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Indian Express</font>",
-        "similarity_excluded": "No",
-        "score": 8,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVdzMEVZT3d4TDNfUjJweXNveE1YOURjWGZ1VjU5N0RFaXB2VFVvamVrOURRdjRzODd0a01vWm9YODZvZk9tSlllZGRab09nSHJRSU5hUTQ1d0RkUEVCZ0J0dFcwUDBDUTZWZnJBNmJpU0tzVEVyYlZHdDZpUzVtMGJPWQ?oc=5",
-        "date": "2026-10-31",
-        "title": "Landslide Debris Cleared from Burukhat-Mahendragiri Road; Traffic Restored - Pragativadi",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVdzMEVZT3d4TDNfUjJweXNveE1YOURjWGZ1VjU5N0RFaXB2VFVvamVrOURRdjRzODd0a01vWm9YODZvZk9tSlllZGRab09nSHJRSU5hUTQ1d0RkUEVCZ0J0dFcwUDBDUTZWZnJBNmJpU0tzVEVyYlZHdDZpUzVtMGJPWQ?oc=5\" target=\"_blank\">Landslide Debris Cleared from Burukhat-Mahendragiri Road; Traffic Restored</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pragativadi</font>",
-        "similarity_excluded": "No",
-        "score": 2,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObG9ZVTJBNVFZd2phN0lBckZVWkpodHE2V2FuRDg4ejExOXF3aG9kdGRhQjdoRlpyMUJSblY2UnUwMkpPb3VfazdkblVQdHFsaktMX1Bqa2pXWjdiSGRUZ3kzZ1V6d1U3aEJFbG9CZC0wcGZoblZ2dU9zcnBuV3pUdTFMdDNhSkNzY0tYd1gwUE1HTHZNRkE?oc=5",
-        "date": "2026-10-31",
-        "title": "Odisha landslide: 12 missing, 170 rescuers deployed - News Karnataka",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxObG9ZVTJBNVFZd2phN0lBckZVWkpodHE2V2FuRDg4ejExOXF3aG9kdGRhQjdoRlpyMUJSblY2UnUwMkpPb3VfazdkblVQdHFsaktMX1Bqa2pXWjdiSGRUZ3kzZ1V6d1U3aEJFbG9CZC0wcGZoblZ2dU9zcnBuV3pUdTFMdDNhSkNzY0tYd1gwUE1HTHZNRkE?oc=5\" target=\"_blank\">Odisha landslide: 12 missing, 170 rescuers deployed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">News Karnataka</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdkhSYWdZTEE5SFRqOFU2NVhFU1ozU2ZlSk56eFFQb0pKUG9zYUd5emNreWE2Y2pnV0tGR0c0WEl0NVluOWdqeXQ2cFpJcVJxdF9BUXNaM1BPRXJIRWUwZFhlaWtmVldWSXlOU3FuM3hXenM3SGR1cTlrNUZhdjZkeG9McGJpOGZ3TjZfcUItX3RlU1g3RUUycE9UZlZwTXBwcjZnWGdMWUFKTjdjVnVnVkx5bjhJYVl6Z1dHSXN3Y1ljTFBkOVRmRmJ6LUNRSDhv0gHWAUFVX3lxTE90dDZ1V2NYanJyZ1hPT0NMWnJvVlc4cTdtNHpNR0NUWmlLOThuaXBuZ1pQbl95Y2xNS2p0bm1zdWc1M2NpNWpoWE10Z2pZWGlDZDQyRlBJWjRIaUFEbTE3NWw4Ri1sekpFalhSUVcxVmpVZzNXV25IZkx6VUxUSjBIXzhBMU9sTU1OT2lLbDlrNTIyaWl5amYzNjl4MHNWRXFIOEM1dFgtWVFIX1RzMC1GQnZlY2luTTA1VnA0eGlRMTFfZjdoWnAxYmtVcENCc0tqaW1Rcmc?oc=5",
-        "date": "2026-10-31",
-        "title": "Cyclone Arnab: 4 Dead, 12 Missing In Odisha; Navy Helicopter To Join Landslide Search - Times Now",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdkhSYWdZTEE5SFRqOFU2NVhFU1ozU2ZlSk56eFFQb0pKUG9zYUd5emNreWE2Y2pnV0tGR0c0WEl0NVluOWdqeXQ2cFpJcVJxdF9BUXNaM1BPRXJIRWUwZFhlaWtmVldWSXlOU3FuM3hXenM3SGR1cTlrNUZhdjZkeG9McGJpOGZ3TjZfcUItX3RlU1g3RUUycE9UZlZwTXBwcjZnWGdMWUFKTjdjVnVnVkx5bjhJYVl6Z1dHSXN3Y1ljTFBkOVRmRmJ6LUNRSDhv0gHWAUFVX3lxTE90dDZ1V2NYanJyZ1hPT0NMWnJvVlc4cTdtNHpNR0NUWmlLOThuaXBuZ1pQbl95Y2xNS2p0bm1zdWc1M2NpNWpoWE10Z2pZWGlDZDQyRlBJWjRIaUFEbTE3NWw4Ri1sekpFalhSUVcxVmpVZzNXV25IZkx6VUxUSjBIXzhBMU9sTU1OT2lLbDlrNTIyaWl5amYzNjl4MHNWRXFIOEM1dFgtWVFIX1RzMC1GQnZlY2luTTA1VnA0eGlRMTFfZjdoWnAxYmtVcENCc0tqaW1Rcmc?oc=5\" target=\"_blank\">Cyclone Arnab: 4 Dead, 12 Missing In Odisha; Navy Helicopter To Join Landslide Search</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Times Now</font>",
-        "similarity_excluded": "No",
-        "score": 8,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRk03Skl4T1d6VTZFQlExWnhyaWhKVWxrQ05aNlhicTJVekVPOFVpb2ZRcmM0NDZfTmgxUTh3WU9zT1NxV2h1NkQyMnVsTlVGeVFibks1czdiTDBKREo5dGQyaTlqelpjMjZKWE90ZHNlOEFhdllwQ1R4cjI5aXVycjBMVGdfNUtvS3VlZ2pRNUpiNzdEZzVHTVdQMy14clNfX2JmX3FkQUxmSGJVaURIMXNiMFRDZw?oc=5",
-        "date": "2026-10-31",
-        "title": "Flood watch for San Bernardino County until 1 a.m. Monday caused by heavy rainfall - San Bernardino Sun",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQRk03Skl4T1d6VTZFQlExWnhyaWhKVWxrQ05aNlhicTJVekVPOFVpb2ZRcmM0NDZfTmgxUTh3WU9zT1NxV2h1NkQyMnVsTlVGeVFibks1czdiTDBKREo5dGQyaTlqelpjMjZKWE90ZHNlOEFhdllwQ1R4cjI5aXVycjBMVGdfNUtvS3VlZ2pRNUpiNzdEZzVHTVdQMy14clNfX2JmX3FkQUxmSGJVaURIMXNiMFRDZw?oc=5\" target=\"_blank\">Flood watch for San Bernardino County until 1 a.m. Monday caused by heavy rainfall</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">San Bernardino Sun</font>",
-        "similarity_excluded": "No",
-        "score": 7,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVlppVGJreVdFLVpfWldLVkJaSzVYNHFiT1ZrVXJ6eWlmOVgybUhkeTlBSl9ITmlpWEtmeGI3cVpWQlVlWWxKYmFCQWJTU3hiOU9KbEoxbkJVOUEzUUdJSl9CR1dxSmtnVzVCLXl3dlBCZjI0MHZSNENHN3VCWHFzSkprZHlqajJObHhPQ1FENmp1bXNQX0FCQWV3?oc=5",
-        "date": "2026-10-31",
-        "title": "Flood warning in effect for Pagosa Springs, Colorado area - KOAT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQVlppVGJreVdFLVpfWldLVkJaSzVYNHFiT1ZrVXJ6eWlmOVgybUhkeTlBSl9ITmlpWEtmeGI3cVpWQlVlWWxKYmFCQWJTU3hiOU9KbEoxbkJVOUEzUUdJSl9CR1dxSmtnVzVCLXl3dlBCZjI0MHZSNENHN3VCWHFzSkprZHlqajJObHhPQ1FENmp1bXNQX0FCQWV3?oc=5\" target=\"_blank\">Flood warning in effect for Pagosa Springs, Colorado area</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KOAT</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUJ4Q1JrQWtGU0Vpd3BTc0x2cnNuWkpzcDh6eWFoY2tZaVlzazJrQ0VjM3NFcTFueC16cHhnTkdZbVBranVFbGFVYll4TmJoTmRnRGxlam9wNTB1U1FhS2dSVDFDell4ZmdYTXpOYmdJWVhCUW5Fcm8tRWVjVmZlQ0wzX1hBal9VRkdoQjVhSGctTkNBaHI0SnB0OThFQQ?oc=5",
-        "date": "2026-10-31",
-        "title": "After Months of Heavy Rain, the Southwest Faces More Weekend Storms - The New York Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNWUJ4Q1JrQWtGU0Vpd3BTc0x2cnNuWkpzcDh6eWFoY2tZaVlzazJrQ0VjM3NFcTFueC16cHhnTkdZbVBranVFbGFVYll4TmJoTmRnRGxlam9wNTB1U1FhS2dSVDFDell4ZmdYTXpOYmdJWVhCUW5Fcm8tRWVjVmZlQ0wzX1hBal9VRkdoQjVhSGctTkNBaHI0SnB0OThFQQ?oc=5\" target=\"_blank\">After Months of Heavy Rain, the Southwest Faces More Weekend Storms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-        "similarity_excluded": "No",
-        "score": 4,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2FMYzJFTmgxN1JoY0tDTmlTRU4ydm5OQkRHSmtrczZTZkFUczlsWTRHSnlkTFZBbkFOd2dJeHNzcXN0Q0M5bmsxUV9ENkZFcGpRRXhCamJIQ0hvanlmZUJ1c0NFQUJuR3dYV3hDd0NrTTlZeER2NFRCR3NEc0lCVmRReE5zWUtIbWlKS1c2cmVrMV9TVXVyR2ViZHBDSFJR0gGmAUFVX3lxTE5PNzBrNjN4NWk0Tm1uN2N3eGMyOWpzV3l3VUtWaDExTGVCTGhjUnl3b3FIUnkwMG14b2pzOENxYWVFaHAzWGl3YUszcHI0dDF4TXh4Z21ydm5KMlpmaU5COTNGODR3b0lydXlqN3FaV1BFRzlfRHZjRlFhWmpTaWVUTWpqeUNxcGxJZkZ0aTZHcGd1MExXd0EtcThkakJNb2J3M0NnS2c?oc=5",
-        "date": "2026-10-31",
-        "title": "Heavy rains expected to bring flooding risk to already saturated parts of the US Southwest - ABC News - Breaking News, Latest News and Videos",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2FMYzJFTmgxN1JoY0tDTmlTRU4ydm5OQkRHSmtrczZTZkFUczlsWTRHSnlkTFZBbkFOd2dJeHNzcXN0Q0M5bmsxUV9ENkZFcGpRRXhCamJIQ0hvanlmZUJ1c0NFQUJuR3dYV3hDd0NrTTlZeER2NFRCR3NEc0lCVmRReE5zWUtIbWlKS1c2cmVrMV9TVXVyR2ViZHBDSFJR0gGmAUFVX3lxTE5PNzBrNjN4NWk0Tm1uN2N3eGMyOWpzV3l3VUtWaDExTGVCTGhjUnl3b3FIUnkwMG14b2pzOENxYWVFaHAzWGl3YUszcHI0dDF4TXh4Z21ydm5KMlpmaU5COTNGODR3b0lydXlqN3FaV1BFRzlfRHZjRlFhWmpTaWVUTWpqeUNxcGxJZkZ0aTZHcGd1MExXd0EtcThkakJNb2J3M0NnS2c?oc=5\" target=\"_blank\">Heavy rains expected to bring flooding risk to already saturated parts of the US Southwest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
-        "similarity_excluded": "No",
-        "score": 8,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQXVheWFDZkdPbmtBVENKSFBreTV6aDVhZ1Q4R3QzOU9HQ1hMWFJNOHRQZ0Y5ZXU0aHYwX1pqWGZiX2RLTVdmQUdkVGNkRzF0QzhWNzFWZlE1Y2pXcUEzSHpCcTFGc2gyaUR6WmpFUjN1N1k2S2pxRUJCc2QtR1pBbGV2WEZGSkZDRXlQblpB?oc=5",
-        "date": "2026-10-31",
-        "title": "Heavy rains expected to bring flooding risk to already saturated parts of the U.S. Southwest - NBC News",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQQXVheWFDZkdPbmtBVENKSFBreTV6aDVhZ1Q4R3QzOU9HQ1hMWFJNOHRQZ0Y5ZXU0aHYwX1pqWGZiX2RLTVdmQUdkVGNkRzF0QzhWNzFWZlE1Y2pXcUEzSHpCcTFGc2gyaUR6WmpFUjN1N1k2S2pxRUJCc2QtR1pBbGV2WEZGSkZDRXlQblpB?oc=5\" target=\"_blank\">Heavy rains expected to bring flooding risk to already saturated parts of the U.S. Southwest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font>",
-        "similarity_excluded": "No",
-        "score": 8,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYS1Vb1BSVWdKdFFQLXFzYWtBVDVlOWt0WllDMU9fd2xrV3R2U0tTZjJ2T1F4QVA4RnBzbVBSQnBCSU8tZzBuR0Fkc19jbjJMYTlweGdhMzg4bTVzV3c0VDB1TUtKZWpuVmxGbndLclRWNzhGTWRNTVNxUlhlaTRia2pXNjNfMTA4MTNiQm1kakFvcVR3VlhPN1V6WXdzaDBpcU5KSHUzV0hqdzJuUHIxSWxDaHRYOGxIWjJQRC1TZw?oc=5",
-        "date": "2026-10-31",
-        "title": "Flood warning issued for metro Phoenix on Halloween - azcentral.com and The Arizona Republic",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQYS1Vb1BSVWdKdFFQLXFzYWtBVDVlOWt0WllDMU9fd2xrV3R2U0tTZjJ2T1F4QVA4RnBzbVBSQnBCSU8tZzBuR0Fkc19jbjJMYTlweGdhMzg4bTVzV3c0VDB1TUtKZWpuVmxGbndLclRWNzhGTWRNTVNxUlhlaTRia2pXNjNfMTA4MTNiQm1kakFvcVR3VlhPN1V6WXdzaDBpcU5KSHUzV0hqdzJuUHIxSWxDaHRYOGxIWjJQRC1TZw?oc=5\" target=\"_blank\">Flood warning issued for metro Phoenix on Halloween</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">azcentral.com and The Arizona Republic</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXVJR3Nub3FoT2dpZW9waXp0TkhHeHJzOVRLd0czRV91dWdPTi1tRFZoVTFLUlotOWN1RlN3b2tTYjhfeHhHNExOTnUwN0FwenpLMVc2TmRhcEZxLVpkUGd1TlBiaVE0R3hicHE3UEN0RVpIV1BiMDg2MFFuQVVXRDR5cWRxVTlXd2M4RlFpLTM0TjFLZTNwZA?oc=5",
-        "date": "2026-10-31",
-        "title": "Halloween Weekend Storm Puts 7 Western States Under Snow and Flood Alerts, With Up to 18 Inches of Snow - Men's Journal",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXVJR3Nub3FoT2dpZW9waXp0TkhHeHJzOVRLd0czRV91dWdPTi1tRFZoVTFLUlotOWN1RlN3b2tTYjhfeHhHNExOTnUwN0FwenpLMVc2TmRhcEZxLVpkUGd1TlBiaVE0R3hicHE3UEN0RVpIV1BiMDg2MFFuQVVXRDR5cWRxVTlXd2M4RlFpLTM0TjFLZTNwZA?oc=5\" target=\"_blank\">Halloween Weekend Storm Puts 7 Western States Under Snow and Flood Alerts, With Up to 18 Inches of Snow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Men's Journal</font>",
-        "similarity_excluded": "No",
-        "score": 7,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHZaaDg2ZFRGZ0t6THROZTJ6Y2lsUzZobzQ2N1RrQ3VPN3Q0OGtjQktkbDJzQk9FMTJvOFJPaEVaUDlHTmhkaFB2OXdDN0FuSFZCM1pMU1FxU2VtRHZPRkJMV0FDRTU3bXRWWjJpLVRDUzhwTUUwTEZ3VndwY0VzVzZVbmttRjAtMFM3NldQNGoxQmUwZDRsXw?oc=5",
-        "date": "2026-10-31",
-        "title": "Monster tides flood Bay Area roads, backyards and football fields as coastal warning issued - New York Post",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHZaaDg2ZFRGZ0t6THROZTJ6Y2lsUzZobzQ2N1RrQ3VPN3Q0OGtjQktkbDJzQk9FMTJvOFJPaEVaUDlHTmhkaFB2OXdDN0FuSFZCM1pMU1FxU2VtRHZPRkJMV0FDRTU3bXRWWjJpLVRDUzhwTUUwTEZ3VndwY0VzVzZVbmttRjAtMFM3NldQNGoxQmUwZDRsXw?oc=5\" target=\"_blank\">Monster tides flood Bay Area roads, backyards and football fields as coastal warning issued</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
-        "similarity_excluded": "No",
-        "score": 7,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUFBjVzc0TkxQQmUxWXMyaFF5QXhZR25JdGxLc2o2VUVZcFM3ZXdvRTZiVWlOb1ZGOEV5VWRZbzRLZUFCVmJrSDU4VGpmMklubFhnZnhNRUZBX1c0bkZ3X3ZOSEdCZ0Y5Z1Vzd3BNM04yWVBOOVJ2VWN5WlRZZVg3TDhsU3NETldGRGtJa0FMUEUyeTBpRTQ0YnRSSQ?oc=5",
-        "date": "2026-10-31",
-        "title": "Southern Colorado rivers expected to crest higher in second round of flooding - The Denver Post",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQUFBjVzc0TkxQQmUxWXMyaFF5QXhZR25JdGxLc2o2VUVZcFM3ZXdvRTZiVWlOb1ZGOEV5VWRZbzRLZUFCVmJrSDU4VGpmMklubFhnZnhNRUZBX1c0bkZ3X3ZOSEdCZ0Y5Z1Vzd3BNM04yWVBOOVJ2VWN5WlRZZVg3TDhsU3NETldGRGtJa0FMUEUyeTBpRTQ0YnRSSQ?oc=5\" target=\"_blank\">Southern Colorado rivers expected to crest higher in second round of flooding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Denver Post</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUzRidmNxU2o4c1p1WWZVWUNWcDlIZ3R5SmptQUtaNU5lanFLeGJrVkxtY01rd2NHYVlDMk1xeTlGX1lLUzVGeFZ1WDVYMmIxLUpZV0FEUUhlVkt1UnVKbC1vQm15N3kyOXNXc0c2d1BXT01ubDNXNE9BODBRT0RIM1RLcV9pTWhEd3pjU3h2ZElIcHltRk9UZW45YmdBUGdBZlhiTmZJNXh0ZE12OE5qbUxGdEhISUZ0OXY4eVE2bHhDLWtwdzlFVVViWUlGZDdmbWVYRkUyeHpLYmgya2RMWF9lcmhXRHE1ZnZGc2E4SE1RcFFBN2k3YTh30gH_AUFVX3lxTE53LTYwZ1NBNGE1RWlxRDZEb0Zta2lxS2pMU0VtMDFIenVOUHFORklqMURFQmJnNGFTVnJHWHlQekQzQkVyN3l5U1FmS1FPZUl3LVprRFFIWnBrd3JMWWNYOENhNFpSWEpNX2x3RzJ1ZUd6Ty11eGpsTEtwT2o3Z012ZV9fZ1VZYXZyRFVHb3N6WUN4NjE0YTRPX2o4U0J1LVlRTDZROWFOSlMxbllUYUF4UnYwVmRNZUYtTnNya2k4RGVJMmtrcEFmS2k1ejY2ZjFIMXl2ZTBzRG5UQ1F4N0h5MUhpQVRiQ0Q3cU1zSGJiLVUwNUM3R19ldW82M3h6OA?oc=5",
-        "date": "2026-10-31",
-        "title": "Only 25% done, Bengaluru\u2019s Silk Board drain upgrade aims to end flooding before next monsoon - The Times of India",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUzRidmNxU2o4c1p1WWZVWUNWcDlIZ3R5SmptQUtaNU5lanFLeGJrVkxtY01rd2NHYVlDMk1xeTlGX1lLUzVGeFZ1WDVYMmIxLUpZV0FEUUhlVkt1UnVKbC1vQm15N3kyOXNXc0c2d1BXT01ubDNXNE9BODBRT0RIM1RLcV9pTWhEd3pjU3h2ZElIcHltRk9UZW45YmdBUGdBZlhiTmZJNXh0ZE12OE5qbUxGdEhISUZ0OXY4eVE2bHhDLWtwdzlFVVViWUlGZDdmbWVYRkUyeHpLYmgya2RMWF9lcmhXRHE1ZnZGc2E4SE1RcFFBN2k3YTh30gH_AUFVX3lxTE53LTYwZ1NBNGE1RWlxRDZEb0Zta2lxS2pMU0VtMDFIenVOUHFORklqMURFQmJnNGFTVnJHWHlQekQzQkVyN3l5U1FmS1FPZUl3LVprRFFIWnBrd3JMWWNYOENhNFpSWEpNX2x3RzJ1ZUd6Ty11eGpsTEtwT2o3Z012ZV9fZ1VZYXZyRFVHb3N6WUN4NjE0YTRPX2o4U0J1LVlRTDZROWFOSlMxbllUYUF4UnYwVmRNZUYtTnNya2k4RGVJMmtrcEFmS2k1ejY2ZjFIMXl2ZTBzRG5UQ1F4N0h5MUhpQVRiQ0Q3cU1zSGJiLVUwNUM3R19ldW82M3h6OA?oc=5\" target=\"_blank\">Only 25% done, Bengaluru\u2019s Silk Board drain upgrade aims to end flooding before next monsoon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times of India</font>",
-        "similarity_excluded": "No",
-        "score": 7,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVU9lZ2g1YXhLd1F6RlZiWFAzeW5DX3RFVFhFc2JUa2pvOUdNclZQZ3F2WDQwR1l0TE1ibVhVQ2kweThVUV8tNV83ak8yWWJTek1VQm0tYjZ5T2VweTZ1cUxMRk5ueW5iNkVDaFp3QXVHT0pGeWZzZWVXQlVMTGMyaDJkd1FPMTNjeUlub0ZPMkRnbkxaSHJQQjU3ejU1cFZXVkNCMl9QOWZwUU1rM25kaUlNaWN1cVptNFJRY25LelBMc3lvZW81LVJGNWVZdWJIU0gxcdIB2gFBVV95cUxQcDIydzNBZUwwYWl5cXNXQTJKZHcwN0JjdzRFZDNpbGpadnpkdl92Z0tWWTJoUWFGRXYzaVJ2cW1hdjJjMW40Q21NRXdxS3BTVzZrUk5sZERMZGtURHlVSzR5ZVdtaGxBU1I4eHFXVzYyNW1fYm5ocWkwU3QycTNKSThNMUN2MWFOZEYwMU9oMDZnbzkyUkhxenBhMHhYeFRtRTZzcVZ2cnNpbDFyb3pRWncyQVVHUTRfUF9CVmV0Q0RCa2N2VVZBRnBwZHlzQ0xEd1ZBY1ZidXpxUQ?oc=5",
-        "date": "2026-10-31",
-        "title": "Rising road levels worsen monsoon woes in city\u2019s western suburbs - The Times of India",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVU9lZ2g1YXhLd1F6RlZiWFAzeW5DX3RFVFhFc2JUa2pvOUdNclZQZ3F2WDQwR1l0TE1ibVhVQ2kweThVUV8tNV83ak8yWWJTek1VQm0tYjZ5T2VweTZ1cUxMRk5ueW5iNkVDaFp3QXVHT0pGeWZzZWVXQlVMTGMyaDJkd1FPMTNjeUlub0ZPMkRnbkxaSHJQQjU3ejU1cFZXVkNCMl9QOWZwUU1rM25kaUlNaWN1cVptNFJRY25LelBMc3lvZW81LVJGNWVZdWJIU0gxcdIB2gFBVV95cUxQcDIydzNBZUwwYWl5cXNXQTJKZHcwN0JjdzRFZDNpbGpadnpkdl92Z0tWWTJoUWFGRXYzaVJ2cW1hdjJjMW40Q21NRXdxS3BTVzZrUk5sZERMZGtURHlVSzR5ZVdtaGxBU1I4eHFXVzYyNW1fYm5ocWkwU3QycTNKSThNMUN2MWFOZEYwMU9oMDZnbzkyUkhxenBhMHhYeFRtRTZzcVZ2cnNpbDFyb3pRWncyQVVHUTRfUF9CVmV0Q0RCa2N2VVZBRnBwZHlzQ0xEd1ZBY1ZidXpxUQ?oc=5\" target=\"_blank\">Rising road levels worsen monsoon woes in city\u2019s western suburbs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times of India</font>",
-        "similarity_excluded": "No",
-        "score": 5,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43UWZVQTNvcElkUzZTOEMwOGJRRTVtMkxyN0NIeFUtUXBwYUJYZ0lGVkRyUlJDSm5mOTRxWjlyN2tCaEJ4LXZVaXZsR2p3UjZTN3FF?oc=5",
-        "date": "2026-10-31",
-        "title": "Only 25% done, Bengaluru\u2019s Silk Board drain upgrade aims to end flooding before next monsoon - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE43UWZVQTNvcElkUzZTOEMwOGJRRTVtMkxyN0NIeFUtUXBwYUJYZ0lGVkRyUlJDSm5mOTRxWjlyN2tCaEJ4LXZVaXZsR2p3UjZTN3FF?oc=5\" target=\"_blank\">Only 25% done, Bengaluru\u2019s Silk Board drain upgrade aims to end flooding before next monsoon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629</font>",
-        "similarity_excluded": "No",
-        "score": 7,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBad3Ayd29NemFOVk91b2FIYS1CMW5rX0t1N1ZqODBOSEw1NVFVOUZNakpmWk1UNjhqZUcxUnRhUHk1QWNheGY4S0ZjMGtlSDZCcVZyaDVrQnJNTDVfLVZpc1ZqOVljbWJGbG9zbVEzcTNfN2c?oc=5",
-        "date": "2026-10-31",
-        "title": "LPA brings flood, landslide risk - Daily Tribune",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBad3Ayd29NemFOVk91b2FIYS1CMW5rX0t1N1ZqODBOSEw1NVFVOUZNakpmWk1UNjhqZUcxUnRhUHk1QWNheGY4S0ZjMGtlSDZCcVZyaDVrQnJNTDVfLVZpc1ZqOVljbWJGbG9zbVEzcTNfN2c?oc=5\" target=\"_blank\">LPA brings flood, landslide risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Tribune</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU0poMDMxc2M5eEZZMThiTlhMMS1Ed2phY1lZT2h4dGVVdlB2S1cwc3NocUpaTFVrSUplRlpVQjdkTWhKVG9lSVlKaFNyYWE0MWlmN2tZT1pjZUpVRFllT3JCV2xidWotZjdkWmFwbGJ6NllRZ3FGRGR1OEZGekgzbDQ4X18xWXZjRzhQZGI1cmVmeUtVQjN3MDR1TnhOYWpZbEIxVVNsSXRPbEI1a2tTR3ZxbEg1YkFqOV96Qzc1VVIxYkQ1SlVRTUlaNNIB0AFBVV95cUxONnRUdEJPaWhRUlh5VlE0eWpKcW1raTI5Sno3MWxyX2k1dkJMLS0xT2x6bHNSczFOa0pWaXR3LS13c2ZnTk5xTk5PSl84cUhqMG1rVEVhVDN6SFMyRUU5Ri1ONTluRW1aME9hMlJfSlFEeWZibjJkODdXTEtXeDdNUy12eVR0R1ByNXF3ZVh0T3NsR1FVQlU0M01ncUd2NFpsSWx5bTI2d01VUURuSlZhcVdOQzl5bHZoTmpRMDNzSzg0clV5QTk4bXdBTXhvb0Fj?oc=5",
-        "date": "2026-10-31",
-        "title": "Cyclone-hit South Odisha simmers with public anger; 15 missing in landslide - The Statesman",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQU0poMDMxc2M5eEZZMThiTlhMMS1Ed2phY1lZT2h4dGVVdlB2S1cwc3NocUpaTFVrSUplRlpVQjdkTWhKVG9lSVlKaFNyYWE0MWlmN2tZT1pjZUpVRFllT3JCV2xidWotZjdkWmFwbGJ6NllRZ3FGRGR1OEZGekgzbDQ4X18xWXZjRzhQZGI1cmVmeUtVQjN3MDR1TnhOYWpZbEIxVVNsSXRPbEI1a2tTR3ZxbEg1YkFqOV96Qzc1VVIxYkQ1SlVRTUlaNNIB0AFBVV95cUxONnRUdEJPaWhRUlh5VlE0eWpKcW1raTI5Sno3MWxyX2k1dkJMLS0xT2x6bHNSczFOa0pWaXR3LS13c2ZnTk5xTk5PSl84cUhqMG1rVEVhVDN6SFMyRUU5Ri1ONTluRW1aME9hMlJfSlFEeWZibjJkODdXTEtXeDdNUy12eVR0R1ByNXF3ZVh0T3NsR1FVQlU0M01ncUd2NFpsSWx5bTI2d01VUURuSlZhcVdOQzl5bHZoTmpRMDNzSzg0clV5QTk4bXdBTXhvb0Fj?oc=5\" target=\"_blank\">Cyclone-hit South Odisha simmers with public anger; 15 missing in landslide</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Statesman</font>",
-        "similarity_excluded": "No",
-        "score": 6,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdWJ1VHYwbGM4YTR1OTd6NHA1MnQ2RmE2ZUFULWhRZ3NKRHplYjVRMEwwYjVpN2ZQX2FTX3dVUDhsRnJDbHRXN2hCdUdXNlNXLWR5MFNxdmd4al9zV0RkSG1rT2tnaGhSV0VzcmdYUnp6dXRnOVRDcDE4RldKNGx4M0ZaYWNlLW9YYWc2QTdEdHBUQTM2?oc=5",
-        "date": "2026-10-31",
-        "title": "Twelve missing after landslide in Odisha\u2019s Ganjam district - The News Mill",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQdWJ1VHYwbGM4YTR1OTd6NHA1MnQ2RmE2ZUFULWhRZ3NKRHplYjVRMEwwYjVpN2ZQX2FTX3dVUDhsRnJDbHRXN2hCdUdXNlNXLWR5MFNxdmd4al9zV0RkSG1rT2tnaGhSV0VzcmdYUnp6dXRnOVRDcDE4RldKNGx4M0ZaYWNlLW9YYWc2QTdEdHBUQTM2?oc=5\" target=\"_blank\">Twelve missing after landslide in Odisha\u2019s Ganjam district</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The News Mill</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMERiWWtMVFZGTDlmY0tzU0N4azRRbUVnWWRsTWpzdjd6eEpkSHZMcTlGR3NvNVlSM0hzMnNvUzFzMnNQZG85U2p5aEpZR3lJbkNGZTM2ZkJtT2lyTnFwckVBQVlsN2tTa21lWWhqWGJ3SkhQUmE0RVBUY1hYTXVxZVpn?oc=5",
-        "date": "2026-10-31",
-        "title": "Odisha Flood & Landslide Update: SRC Confirms 4 Deaths, 12 Missing in Ganjam - Pragativadi",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPMERiWWtMVFZGTDlmY0tzU0N4azRRbUVnWWRsTWpzdjd6eEpkSHZMcTlGR3NvNVlSM0hzMnNvUzFzMnNQZG85U2p5aEpZR3lJbkNGZTM2ZkJtT2lyTnFwckVBQVlsN2tTa21lWWhqWGJ3SkhQUmE0RVBUY1hYTXVxZVpn?oc=5\" target=\"_blank\">Odisha Flood & Landslide Update: SRC Confirms 4 Deaths, 12 Missing in Ganjam</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pragativadi</font>",
-        "similarity_excluded": "No",
-        "score": 9,
-        "status": "processed",
-        "tweet": null,
-        "tweet_id": "2116650756971639191",
-        "geo": {
-            "country": "India",
-            "name": "Ganjam, Odisha",
-            "latitude": 19.38,
-            "longitude": 84.78,
-            "confidence": 0.9
-        }
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMERiWWtMVFZGTDlmY0tzU0N4azRRbUVnWWRsTWpzdjd6eEpkSHZMcTlGR3NvNVlSM0hzMnNvUzFzMnNQZG85U2p5aEpZR3lJbkNGZTM2ZkJtT2lyTnFwckVBQVlsN2tTa21lWWhqWGJ3SkhQUmE0RVBUY1hYTXVxZVpn?oc=5",
-        "date": "2026-10-31",
-        "title": "Odisha Flood & Landslide Update: SRC Confirms 4 Deaths, 12 Missing in Ganjam - Pragativadi",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPMERiWWtMVFZGTDlmY0tzU0N4azRRbUVnWWRsTWpzdjd6eEpkSHZMcTlGR3NvNVlSM0hzMnNvUzFzMnNQZG85U2p5aEpZR3lJbkNGZTM2ZkJtT2lyTnFwckVBQVlsN2tTa21lWWhqWGJ3SkhQUmE0RVBUY1hYTXVxZVpn?oc=5\" target=\"_blank\">Odisha Flood & Landslide Update: SRC Confirms 4 Deaths, 12 Missing in Ganjam</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pragativadi</font>",
-        "similarity_excluded": "No",
-        "score": 9,
-        "status": "posted",
-        "tweet": "\ud83c\uddee\ud83c\uddf3 POST-EVENT Ganjam, Odisha: Flood and landslide leave 4 dead, 12 missing. (Pragativadi)",
-        "type": "news",
-        "tweet_id": "2116650756971639191",
-        "geo": {
-            "country": "India",
-            "name": "Ganjam, Odisha",
-            "latitude": 19.38,
-            "longitude": 84.78,
-            "confidence": 0.9
-        }
-    },
-    {
-        "link": null,
         "date": "2026-11-01",
         "status": "posted",
         "tweet": "By 2025, flood early warning systems covered 88% of exposed populations in Europe versus 32% in Africa, according to WMO assessments.",
@@ -7644,5 +7348,416 @@
         "type": "statistical",
         "category": "monsoon flood patterns in Asia",
         "tweet_id": "2127124089315758567"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVzdQVVd0YVJ1QlFwaHhfV0VHd3BsZmNLV1FIaTQyeGV2SlkzWFZDY2hrY2hERlFxY29LXzhjRzNSZV9kelNhVTUxdjFYM1BZV0YyUFlPY0hIeERjSDVUWmVNcDlTZzgtRGphWV9hTnRZQ21fUXF4ck1OSDd3RU1kUTlpeDVBYVJicl9WOUlzT0xUWXpfdWxRQUJ5R0k3czMwZHpUcGlqQVZFRXB6Tl9iT2p1T2bSAboBQVVfeXFMTV9rVXFKdXVHd2NWX2lpSU1YMGpZR3puRk9YRkQ1ai1Ya1RDSlJBb3BvVjM1aGhtbWRvSjNwZWl1ZnNxUHQ4Xzg2Y0xOZWFULWpLOTE0VVVqcWdaWW81Y3hwYktzRlZiWW8xZG5TMmRqNk1ub0FialU1WjdTY2F3VVZBdFJkdnp5QVZBMmtadlN1azRwc2Q3TTA2bU1BTnVXNzBBa2dEVmg1NktTaVJPR1RncTRMOTUwU3NR?oc=5",
+        "date": "2026-11-30",
+        "title": "Storm upgraded: High risk of heavy rainfall, flash floods forecast for Los Angeles - KTLA",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPVzdQVVd0YVJ1QlFwaHhfV0VHd3BsZmNLV1FIaTQyeGV2SlkzWFZDY2hrY2hERlFxY29LXzhjRzNSZV9kelNhVTUxdjFYM1BZV0YyUFlPY0hIeERjSDVUWmVNcDlTZzgtRGphWV9hTnRZQ21fUXF4ck1OSDd3RU1kUTlpeDVBYVJicl9WOUlzT0xUWXpfdWxRQUJ5R0k3czMwZHpUcGlqQVZFRXB6Tl9iT2p1T2bSAboBQVVfeXFMTV9rVXFKdXVHd2NWX2lpSU1YMGpZR3puRk9YRkQ1ai1Ya1RDSlJBb3BvVjM1aGhtbWRvSjNwZWl1ZnNxUHQ4Xzg2Y0xOZWFULWpLOTE0VVVqcWdaWW81Y3hwYktzRlZiWW8xZG5TMmRqNk1ub0FialU1WjdTY2F3VVZBdFJkdnp5QVZBMmtadlN1azRwc2Q3TTA2bU1BTnVXNzBBa2dEVmg1NktTaVJPR1RncTRMOTUwU3NR?oc=5\" target=\"_blank\">Storm upgraded: High risk of heavy rainfall, flash floods forecast for Los Angeles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KTLA</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAySEhTTHltVFRRcjhLYXdmRF9ZSV96RFFVUlBJOWc3ZHYzUUxOTXlqeDZ2eGJBM2EzM0FBQkJ2a2MwNWhLV0lKQkQxQVZKX1gxakFDZjdLbW9QN0dMN3BiNWxpS2JRV1lyZkFnWW9WVQ?oc=5",
+        "date": "2026-11-30",
+        "title": "Desert Region under a flood watch Tuesday and Wednesday - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFAySEhTTHltVFRRcjhLYXdmRF9ZSV96RFFVUlBJOWc3ZHYzUUxOTXlqeDZ2eGJBM2EzM0FBQkJ2a2MwNWhLV0lKQkQxQVZKX1gxakFDZjdLbW9QN0dMN3BiNWxpS2JRV1lyZkFnWW9WVQ?oc=5\" target=\"_blank\">Desert Region under a flood watch Tuesday and Wednesday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdllHZEI4U01DYVFEYVRVZjBhRWxZcEZ2ZnlaOVNSeF9BSlYwR3NhX01QT1pNTHhwYjhfM2lhR0cwM2dneGRDWjlaSmFGeUtfZFo4bHlNMk1FSzU4RmxsMGZYWGNlOEMzUWJPWU01ck1wdGxvZHV6SzVRQ0FtUWZvQmRaUmdyZ1VTVHFfb0JXTE9QenJrcWJ3TmdIVXJ1UFU2d09Wb3ZpN2VObmVMbXdpczFORzdUUnlEcDZzcg?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood watch issued for the Orange County and Santa Ana Mountains area for Tuesday - Orange County Register",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPdllHZEI4U01DYVFEYVRVZjBhRWxZcEZ2ZnlaOVNSeF9BSlYwR3NhX01QT1pNTHhwYjhfM2lhR0cwM2dneGRDWjlaSmFGeUtfZFo4bHlNMk1FSzU4RmxsMGZYWGNlOEMzUWJPWU01ck1wdGxvZHV6SzVRQ0FtUWZvQmRaUmdyZ1VTVHFfb0JXTE9QenJrcWJ3TmdIVXJ1UFU2d09Wb3ZpN2VObmVMbXdpczFORzdUUnlEcDZzcg?oc=5\" target=\"_blank\">Flood watch issued for the Orange County and Santa Ana Mountains area for Tuesday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Orange County Register</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTdVUUtGN2I4T2ZyVWdjaEZwQnlIa1VkTHFCQ1RYQ3g0a2ZqazJDYmJYYTZjU3N4c3VRQVp0ckhVX2xKWURHR0NURS1pc21CY3REQldxcC1lMXQzY1pNbmNhd3U1UVhjUGRuQlFhSWc5THhtQTZZUlJaRzZyeEVVcGhOQkxNaVVpandNYUtFMkZQbDdHb09HLUpJdU5QZXNWa3pZZnRR?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood watch in effect for San Diego starting on Tuesday - Times of San Diego",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTdVUUtGN2I4T2ZyVWdjaEZwQnlIa1VkTHFCQ1RYQ3g0a2ZqazJDYmJYYTZjU3N4c3VRQVp0ckhVX2xKWURHR0NURS1pc21CY3REQldxcC1lMXQzY1pNbmNhd3U1UVhjUGRuQlFhSWc5THhtQTZZUlJaRzZyeEVVcGhOQkxNaVVpandNYUtFMkZQbDdHb09HLUpJdU5QZXNWa3pZZnRR?oc=5\" target=\"_blank\">Flood watch in effect for San Diego starting on Tuesday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Times of San Diego</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXRjeXpYY1NBdmZLcjROcHpWQmdlY2ZmU2l0WXlzUkhZamtQWkNsS3FJdV9Bb1NPSVdwMjQ5d1N2OGMxRkRhUE42Y3U2LWdDcEJhMG5jcVQzUkJ4VGxQeE1OYmVQcy1EcmJfcUxiSWppbHBRY2EyS2RzVkY0b1c5ZFo1N2NnS3RuZlRwYkE3ZElXLWdvMkFuXzVR0gGiAUFVX3lxTE5GOG9DQ0F4Ql9LbjBzeVNvZlhoVGlJNlhKQ0NtRUFLczV0YTZNSVlxaFNWUXV4cE1ZRVJfdjU1Y25PVDhBcm53NWxyQUVNQUl2LW9kdlc0Y0I0eFgtemtnVmNqSWk2aTNGTTBFWUQyY09KNEdheUdqZm1Ldm9qZ1BFSDlHeEltcWpBX09mMWlhR0MydEZYNjZHdHNsTG9meEpRUQ?oc=5",
+        "date": "2026-11-30",
+        "title": "Incoming storm prompts evacuation warning for burn scar areas - NBC Los Angeles",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXRjeXpYY1NBdmZLcjROcHpWQmdlY2ZmU2l0WXlzUkhZamtQWkNsS3FJdV9Bb1NPSVdwMjQ5d1N2OGMxRkRhUE42Y3U2LWdDcEJhMG5jcVQzUkJ4VGxQeE1OYmVQcy1EcmJfcUxiSWppbHBRY2EyS2RzVkY0b1c5ZFo1N2NnS3RuZlRwYkE3ZElXLWdvMkFuXzVR0gGiAUFVX3lxTE5GOG9DQ0F4Ql9LbjBzeVNvZlhoVGlJNlhKQ0NtRUFLczV0YTZNSVlxaFNWUXV4cE1ZRVJfdjU1Y25PVDhBcm53NWxyQUVNQUl2LW9kdlc0Y0I0eFgtemtnVmNqSWk2aTNGTTBFWUQyY09KNEdheUdqZm1Ldm9qZ1BFSDlHeEltcWpBX09mMWlhR0MydEZYNjZHdHNsTG9meEpRUQ?oc=5\" target=\"_blank\">Incoming storm prompts evacuation warning for burn scar areas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC Los Angeles</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdkxuRWM1RGtMamZzQXJ6UTNFQlhNNmFkbkhyMmMzaDMwd3pQcTVxV05lRDEyVlhoZ1hFd1R3ZllITWJQNU4zNFptclVORG56c3BWWDFyaER1dUtmMDV3SmFmem1pNmlDMzRlOTQyZ0hsUHc1RnVxY2R2d1hfWGRRbHlKdFdpME5VdWVoQmllVHQ5UmRuVFJGZHdBd0ZqZHotYWdOMnpWbGdaVUxLZzBkZ1NmRzU4SXVFNkYxLTVRMUdPTVcxRnMzNk1sNUtPMlFiamRHUXcwbDNMRWc?oc=5",
+        "date": "2026-11-30",
+        "title": "A significant storm is expected Monday Night through Tuesday with widespread moderate to heavy rainfall. A Flood Watch is in effect from 1 AM to 10 PM Tuesday. Prepare for flooded roadways, travel delays and downed trees! - Facebook",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdkxuRWM1RGtMamZzQXJ6UTNFQlhNNmFkbkhyMmMzaDMwd3pQcTVxV05lRDEyVlhoZ1hFd1R3ZllITWJQNU4zNFptclVORG56c3BWWDFyaER1dUtmMDV3SmFmem1pNmlDMzRlOTQyZ0hsUHc1RnVxY2R2d1hfWGRRbHlKdFdpME5VdWVoQmllVHQ5UmRuVFJGZHdBd0ZqZHotYWdOMnpWbGdaVUxLZzBkZ1NmRzU4SXVFNkYxLTVRMUdPTVcxRnMzNk1sNUtPMlFiamRHUXcwbDNMRWc?oc=5\" target=\"_blank\">A significant storm is expected Monday Night through Tuesday with widespread moderate to heavy rainfall. A Flood Watch is in effect from 1 AM to 10 PM Tuesday. Prepare for flooded roadways, travel delays and downed trees!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facebook</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNenVsUkU1b0NCUnQzMG1xeDNUUXRvempfc3RObUJVYzdkTHlRaVR0aFduY3oyU25kcXpZd3Z2LXVSeGZUdFlVeS05LVJveDFzMWE3cnJiNjk3cjJvaWRpajFrZTRCY2lkejViOE9BX2YyZTBicFhUaXBPYkt0dllLODNoeHdKaldHYktMaHJ6Yi1heHJBOGhoNG5jZ2E4Qkw0LWw4WkdtdW1DMDJDRm5mbmxmS3F6UFEwUHAydlBaUy1rM1owV0tuOEYyWnRMWDB4OFE?oc=5",
+        "date": "2026-11-30",
+        "title": "Big storm to hit Southern California Monday night into Tuesday. What you need to know - Los Angeles Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNenVsUkU1b0NCUnQzMG1xeDNUUXRvempfc3RObUJVYzdkTHlRaVR0aFduY3oyU25kcXpZd3Z2LXVSeGZUdFlVeS05LVJveDFzMWE3cnJiNjk3cjJvaWRpajFrZTRCY2lkejViOE9BX2YyZTBicFhUaXBPYkt0dllLODNoeHdKaldHYktMaHJ6Yi1heHJBOGhoNG5jZ2E4Qkw0LWw4WkdtdW1DMDJDRm5mbmxmS3F6UFEwUHAydlBaUy1rM1owV0tuOEYyWnRMWDB4OFE?oc=5\" target=\"_blank\">Big storm to hit Southern California Monday night into Tuesday. What you need to know</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
+        "similarity_excluded": "No",
+        "score": 3,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmpyamFRdUtqRGpGNTRuNWZHZFZEZlI0ZnVaNzI3NzhmN0pIaER4MlR1VXV5bUQzb3pEY2EtNUVHYTIxbjVaV0doT0dsWWZwS1plUDRjOW9ibXI1Rkt0M04tRkhBWjRLcWR2Vm93WF9GblBjMVBLMXZmZUNPSFFsNU5NS1NVeEo5LU9ZZVowVDBqeXBTTmhzY1dhVGlhamdiYTZacXpOMDY0QUU?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood watch affecting Southern California Tuesday and Wednesday - The Press-Enterprise",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmpyamFRdUtqRGpGNTRuNWZHZFZEZlI0ZnVaNzI3NzhmN0pIaER4MlR1VXV5bUQzb3pEY2EtNUVHYTIxbjVaV0doT0dsWWZwS1plUDRjOW9ibXI1Rkt0M04tRkhBWjRLcWR2Vm93WF9GblBjMVBLMXZmZUNPSFFsNU5NS1NVeEo5LU9ZZVowVDBqeXBTTmhzY1dhVGlhamdiYTZacXpOMDY0QUU?oc=5\" target=\"_blank\">Flood watch affecting Southern California Tuesday and Wednesday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Press-Enterprise</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuTDZNSzctYnJzX3BTVWhwZ2FVTFpsWWJrdG5neGdaYVJYcnlyNzNhMXBtTHVMM3NUUFpDOERNdHExdzFBWFRVU3VIa04zNE1WMjc3Sjc5THQ5cm8zWWhfc3Q5UVZBc28xWkI5UTV5QUZLZnRLRlJ5TlpR?oc=5",
+        "date": "2026-11-30",
+        "title": "Coastal flood warning affecting Puget Sound region Monday - Tri-City Herald",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBuTDZNSzctYnJzX3BTVWhwZ2FVTFpsWWJrdG5neGdaYVJYcnlyNzNhMXBtTHVMM3NUUFpDOERNdHExdzFBWFRVU3VIa04zNE1WMjc3Sjc5THQ5cm8zWWhfc3Q5UVZBc28xWkI5UTV5QUZLZnRLRlJ5TlpR?oc=5\" target=\"_blank\">Coastal flood warning affecting Puget Sound region Monday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tri-City Herald</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1IMHdadDdfX05IWmFULXBvZExjUlRJaElaRHE5VlVTY1hqUTVyWEt1ZWE0cG1aQ0JfeXpB?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood watch issued for 5 Freeway through Grapevine for Tuesday caused by persistent rainfall - Howl.Link",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE1IMHdadDdfX05IWmFULXBvZExjUlRJaElaRHE5VlVTY1hqUTVyWEt1ZWE0cG1aQ0JfeXpB?oc=5\" target=\"_blank\">Flood watch issued for 5 Freeway through Grapevine for Tuesday caused by persistent rainfall</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yWXpuNnFRckZCNkN4cmZ6djhKeXBIa3lITEFjd2Z6dE5NbXlZQW9xMlRMRFlsY3BWb0d2R3lIeFlfaVI3ZlNUOS0xOEZHZXptRHNDMEIyTkl1MEZYeHJ4VHl4b1VhRFpCYlFVd3ZyUQ?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood watch affecting Central California Tuesday due to prolonged rain - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE4yWXpuNnFRckZCNkN4cmZ6djhKeXBIa3lITEFjd2Z6dE5NbXlZQW9xMlRMRFlsY3BWb0d2R3lIeFlfaVI3ZlNUOS0xOEZHZXptRHNDMEIyTkl1MEZYeHJ4VHl4b1VhRFpCYlFVd3ZyUQ?oc=5\" target=\"_blank\">Flood watch affecting Central California Tuesday due to prolonged rain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnVPd3dWUzZYTzIzYWpwM3JuOWt6NHNlUEhxY3hkcHlwNVcwU002ZFJ5Uk9KZlpIMF9YenctOXpkVzQyWXBjY3R5S2h4N0l5RTJSbFFQdVdTSmpTM05ka2drUkIzV3hvcVNKMU1qOWQ4alA4dC11amFnUTF3UUkyZzByb1lxTnNLdWd5Ynk1MDZQX3N0dGdv?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood watch issued for Inland Empire for Tuesday - The Press-Enterprise",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnVPd3dWUzZYTzIzYWpwM3JuOWt6NHNlUEhxY3hkcHlwNVcwU002ZFJ5Uk9KZlpIMF9YenctOXpkVzQyWXBjY3R5S2h4N0l5RTJSbFFQdVdTSmpTM05ka2drUkIzV3hvcVNKMU1qOWQ4alA4dC11amFnUTF3UUkyZzByb1lxTnNLdWd5Ynk1MDZQX3N0dGdv?oc=5\" target=\"_blank\">Flood watch issued for Inland Empire for Tuesday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Press-Enterprise</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaGl1X3I4V0JsYTU5eXFHckxHd0lGc0hESE0wcnRFVVlESjQ0T24wWVZHTWl5RThyYUJXbmZvME9fdzhuNktSNGRNM0hDR0NVSEZfNTh0OGhtek40Vm9OdXliQi1MSDZZcG1CLXljbFdvczczWVBOcTBPaVowNEdUYjQ4TVlQWGpmRTdGZlRIdHhjWjFjSXpIQmFVWFJGV3VaQzlScTdzaTdQeEJhSW1hUXJMTXJ1cUtyZ3JnT3o4LWRHXzA3V2ktWA?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood watch issued for 5 Freeway through Grapevine for Tuesday due to persistent downpours - Orange County Register",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaGl1X3I4V0JsYTU5eXFHckxHd0lGc0hESE0wcnRFVVlESjQ0T24wWVZHTWl5RThyYUJXbmZvME9fdzhuNktSNGRNM0hDR0NVSEZfNTh0OGhtek40Vm9OdXliQi1MSDZZcG1CLXljbFdvczczWVBOcTBPaVowNEdUYjQ4TVlQWGpmRTdGZlRIdHhjWjFjSXpIQmFVWFJGV3VaQzlScTdzaTdQeEJhSW1hUXJMTXJ1cUtyZ3JnT3o4LWRHXzA3V2ktWA?oc=5\" target=\"_blank\">Flood watch issued for 5 Freeway through Grapevine for Tuesday due to persistent downpours</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Orange County Register</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lZ3BqSi1zQjg4ZGhKU1g4MEI1Q0NlYTViMFFSa1M2T0dyekJmSVNSeW5ER1B0MlhrVWFKbEx0ZWtxcExQUFRRV1IyUmRwa3pfSW9wRmd6cmczajNYUTZBRERiMDdpQTRKLUVKMFJ3SQ?oc=5",
+        "date": "2026-11-30",
+        "title": "UPDATE: Central California placed under a flood watch Tuesday and Wednesday, says the NWS - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1lZ3BqSi1zQjg4ZGhKU1g4MEI1Q0NlYTViMFFSa1M2T0dyekJmSVNSeW5ER1B0MlhrVWFKbEx0ZWtxcExQUFRRV1IyUmRwa3pfSW9wRmd6cmczajNYUTZBRERiMDdpQTRKLUVKMFJ3SQ?oc=5\" target=\"_blank\">UPDATE: Central California placed under a flood watch Tuesday and Wednesday, says the NWS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UajQ5UE5IVHJ2Qk5WMmhrTUxqQTBxVy1YZERRRGtsU0p2bkVJQS1zVGQ2Q3k0cTdhZjVn?oc=5",
+        "date": "2026-11-30",
+        "title": "Riverside County under a flood watch Tuesday and Wednesday \u2013 Redlands Daily Facts - Howl.Link",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UajQ5UE5IVHJ2Qk5WMmhrTUxqQTBxVy1YZERRRGtsU0p2bkVJQS1zVGQ2Q3k0cTdhZjVn?oc=5\" target=\"_blank\">Riverside County under a flood watch Tuesday and Wednesday \u2013 Redlands Daily Facts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9tSmZDUmpDY3B5bXhHaWVORFZyODRNd0VrVEhwcmJxbnZaZDF5WkFrdEhnRDhKQkdkZmFz?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood watch affecting 5 Freeway through Grapevine Tuesday due to excessive rainfall \u2013 Daily Bulletin - Howl.Link",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE9tSmZDUmpDY3B5bXhHaWVORFZyODRNd0VrVEhwcmJxbnZaZDF5WkFrdEhnRDhKQkdkZmFz?oc=5\" target=\"_blank\">Flood watch affecting 5 Freeway through Grapevine Tuesday due to excessive rainfall \u2013 Daily Bulletin</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90T1pkbi00WEwzcjB2Z0xJSWE4TU05THZNTmNGZjRrMlZqNHlfVG1QTHZObmM4d3YtWng2Yy14azJiTms3anYxWlFNX3RmbWNvdS1wN3Z3YWdfR3dBSXV6YVkzbHJWOTdF?oc=5",
+        "date": "2026-11-30",
+        "title": "Los Angeles flood watch issued as mudslide risks rise and winds reach 60 mph - Beinsure",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE90T1pkbi00WEwzcjB2Z0xJSWE4TU05THZNTmNGZjRrMlZqNHlfVG1QTHZObmM4d3YtWng2Yy14azJiTms3anYxWlFNX3RmbWNvdS1wN3Z3YWdfR3dBSXV6YVkzbHJWOTdF?oc=5\" target=\"_blank\">Los Angeles flood watch issued as mudslide risks rise and winds reach 60 mph</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Beinsure</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWwwbDVENDhBZlJWUkViTkp1cjgzb3F3YklfUl9uR2h2MFJMa0FpZkpMX1AwWWpHeldpakpxWC02NUhxczUzRHZIR2dMNEljX29KeEJHSFVuNDlWT3J4Yzl3RU83T3NvTHRrRjdEdHdqX05ocWdqdnVBMEVfRGtYbjR2MTYyV1JZSVZDa2NBbUF3SGZpSEJNQm5lMFd1U1NWTnY4U1Vpekx6eDRyMW9GVExn?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood watch covers Los Angeles as heavy rain threatens burn areas - finchannel",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWwwbDVENDhBZlJWUkViTkp1cjgzb3F3YklfUl9uR2h2MFJMa0FpZkpMX1AwWWpHeldpakpxWC02NUhxczUzRHZIR2dMNEljX29KeEJHSFVuNDlWT3J4Yzl3RU83T3NvTHRrRjdEdHdqX05ocWdqdnVBMEVfRGtYbjR2MTYyV1JZSVZDa2NBbUF3SGZpSEJNQm5lMFd1U1NWTnY4U1Vpekx6eDRyMW9GVExn?oc=5\" target=\"_blank\">Flood watch covers Los Angeles as heavy rain threatens burn areas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">finchannel</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY1F2cFVBZ29YMS0tR2VVN2JwQ1VkQzBiLURqbE52S2p2UG00enp0dG0wY2VtMnV3UmtEa1g2bHdkMmh0b190R0Jycjcxd3gwek1hZkRSWlozbzVWSkltSzlhNWdDX1lZdVNvX3JKWWlVMUw2NjZsSE1WSVpVR1ZfZkFn?oc=5",
+        "date": "2026-11-30",
+        "title": "Storm ravages Jersey Shore - The Weather Channel",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPY1F2cFVBZ29YMS0tR2VVN2JwQ1VkQzBiLURqbE52S2p2UG00enp0dG0wY2VtMnV3UmtEa1g2bHdkMmh0b190R0Jycjcxd3gwek1hZkRSWlozbzVWSkltSzlhNWdDX1lZdVNvX3JKWWlVMUw2NjZsSE1WSVpVR1ZfZkFn?oc=5\" target=\"_blank\">Storm ravages Jersey Shore</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Weather Channel</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNXy1NS096TUk5NVQ2M2tIUDdna0RsMHEtNWIxMFc5OHpUY2F2UDJOUVhCVWJlNXFzRWhsWS1leDRfZ1ZEV3BlMmZYYnJUWVYzdkRrVF9NVVVheUxOTzFpU2dNWGgwekRYcERmdU13emxERDFQcDZPTDVsY3luZ0hYTzBzSmdHUEE?oc=5",
+        "date": "2026-11-30",
+        "title": "Environment Canada issues new flood warning for Metro Vancouver coastal areas - Yahoo News Canada",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNXy1NS096TUk5NVQ2M2tIUDdna0RsMHEtNWIxMFc5OHpUY2F2UDJOUVhCVWJlNXFzRWhsWS1leDRfZ1ZEV3BlMmZYYnJUWVYzdkRrVF9NVVVheUxOTzFpU2dNWGgwekRYcERmdU13emxERDFQcDZPTDVsY3luZ0hYTzBzSmdHUEE?oc=5\" target=\"_blank\">Environment Canada issues new flood warning for Metro Vancouver coastal areas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo News Canada</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mNUNBU0JiaUFWNVo1Q3pySy1GdlgzWC1vekxpVW5UWngyUnpKc05SWlZIQUw4SmFQVk4w?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood watch active for Los Angeles County Tuesday \u2013 Whittier Daily News - Howl.Link",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mNUNBU0JiaUFWNVo1Q3pySy1GdlgzWC1vekxpVW5UWngyUnpKc05SWlZIQUw4SmFQVk4w?oc=5\" target=\"_blank\">Flood watch active for Los Angeles County Tuesday \u2013 Whittier Daily News</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qdDVPek9TV0lGb3VxdU56VXBtUVdmMHZ0QU1VaXVtQUo2ajFGUUJWMVgzeVBVTXFIYUQ4Uy1Rakdnd2tvWFFQS1FrNTg0SzNHTWRIc0o1NXEta241VnVUNlVUOFFVek0?oc=5",
+        "date": "2026-11-30",
+        "title": "Atmospheric River Threatens Los Angeles With Flash Flooding - cwibc.co.id",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qdDVPek9TV0lGb3VxdU56VXBtUVdmMHZ0QU1VaXVtQUo2ajFGUUJWMVgzeVBVTXFIYUQ4Uy1Rakdnd2tvWFFQS1FrNTg0SzNHTWRIc0o1NXEta241VnVUNlVUOFFVek0?oc=5\" target=\"_blank\">Atmospheric River Threatens Los Angeles With Flash Flooding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">cwibc.co.id</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVU1yMjR3WXppdFBiQnFsT2RqZ1kxSFZhYnkzTHViVXIzeVhFNnFNY2gtamtvWElkdnFOQVQ2Q2Z2SUNPWEY4VlU0SUpnbXdaUXl6azJmX0gxUHBNb2F2ekZ0OFRIZDJ0LUVaQmZmOU96WDM1U0haSXcwS0JPalFLQ0RLZy1LTldhX2lNN2hIYkRoQlo1TVZkNFJVN3otVkdoaXR2OHlR?oc=5",
+        "date": "2026-11-30",
+        "title": "Coastal flood warning issued for Delta, Surrey and White Rock - Cloverdale Reporter",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOVU1yMjR3WXppdFBiQnFsT2RqZ1kxSFZhYnkzTHViVXIzeVhFNnFNY2gtamtvWElkdnFOQVQ2Q2Z2SUNPWEY4VlU0SUpnbXdaUXl6azJmX0gxUHBNb2F2ekZ0OFRIZDJ0LUVaQmZmOU96WDM1U0haSXcwS0JPalFLQ0RLZy1LTldhX2lNN2hIYkRoQlo1TVZkNFJVN3otVkdoaXR2OHlR?oc=5\" target=\"_blank\">Coastal flood warning issued for Delta, Surrey and White Rock</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cloverdale Reporter</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbzlNMjd1THNwZlNfX0xTd0tzVXZOMVIwdEktaEMzcUJRc3M3Z19RRDM0aHpNSmxIenNzU0htWVpsMWNJZ0Jjcmk0ZHNiWXZ2eElTX1BSWHhnVktlVDU3NFNJLTlEWWpDcm5QaDA0aE5hTl9reW85VGo2eWNoODRWeTJtNVR6al8tQm9hdFVOWi0tSVNhV1M4dTUzSzR6a3BtQ0Yta2p5Xy14U00?oc=5",
+        "date": "2026-11-30",
+        "title": "Environment Canada issues new flood warning for Metro Vancouver coastal areas - Vancouver Sun",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbzlNMjd1THNwZlNfX0xTd0tzVXZOMVIwdEktaEMzcUJRc3M3Z19RRDM0aHpNSmxIenNzU0htWVpsMWNJZ0Jjcmk0ZHNiWXZ2eElTX1BSWHhnVktlVDU3NFNJLTlEWWpDcm5QaDA0aE5hTl9reW85VGo2eWNoODRWeTJtNVR6al8tQm9hdFVOWi0tSVNhV1M4dTUzSzR6a3BtQ0Yta2p5Xy14U00?oc=5\" target=\"_blank\">Environment Canada issues new flood warning for Metro Vancouver coastal areas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vancouver Sun</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1RaNE56cTF4OGt1YWdKdDVhWVBzNHRtazdNdHBMQUl6STBjdG5ydDdYSVhsdVpnMFI3d0FHN1g4X3loNUxNZWZZSVZsazZ6ZTdQT1VFcjNRR1liZXZKbW1uem5EeUIxT0JPZF81YzEwOC1QZFNveU9RZVAxTGtyWTlVdnBUbDgtMjlJ?oc=5",
+        "date": "2026-11-30",
+        "title": "Thanksgiving storm wipes out Jersey Shore sand dunes - The Weather Channel",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1RaNE56cTF4OGt1YWdKdDVhWVBzNHRtazdNdHBMQUl6STBjdG5ydDdYSVhsdVpnMFI3d0FHN1g4X3loNUxNZWZZSVZsazZ6ZTdQT1VFcjNRR1liZXZKbW1uem5EeUIxT0JPZF81YzEwOC1QZFNveU9RZVAxTGtyWTlVdnBUbDgtMjlJ?oc=5\" target=\"_blank\">Thanksgiving storm wipes out Jersey Shore sand dunes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Weather Channel</font>",
+        "similarity_excluded": "No",
+        "score": 2,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjFNLThVZXo5c1hHU1h6R0NkYlk0SE5rX2ZQTDZkYzdULVE1SzZubFVLcl9VYUZNbk1NNURHOWVtVFlqcHNmTHl5Tkl6d0xrQ0lRMTV6bDZOeUNoSXROWEdock8zenp1YWl1UkZmdUM3Q05NZHRUVERUV1BENW9qZWN5Z0R2RE54NHB0NXpZdllTNEUxWG5idW9hTi1iR3AtWkZfY2hMX1lWQ1ZG?oc=5",
+        "date": "2026-11-30",
+        "title": "Map Shows U.S. State Bracing for \u2018Life-Threatening\u2019 Flood Conditions This Week - Men's Journal",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjFNLThVZXo5c1hHU1h6R0NkYlk0SE5rX2ZQTDZkYzdULVE1SzZubFVLcl9VYUZNbk1NNURHOWVtVFlqcHNmTHl5Tkl6d0xrQ0lRMTV6bDZOeUNoSXROWEdock8zenp1YWl1UkZmdUM3Q05NZHRUVERUV1BENW9qZWN5Z0R2RE54NHB0NXpZdllTNEUxWG5idW9hTi1iR3AtWkZfY2hMX1lWQ1ZG?oc=5\" target=\"_blank\">Map Shows U.S. State Bracing for \u2018Life-Threatening\u2019 Flood Conditions This Week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Men's Journal</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2127216436326113567",
+        "geo": {
+            "country": null,
+            "name": null,
+            "latitude": null,
+            "longitude": null,
+            "confidence": 0.0
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uV0pzZHJuUjdxV1MxeUlRNnN2UmppV01VVmFNWlBCWnFmc3FTdFEzOHhGTkNvM2VNVVRiVUdIbXhmcmFnNlNfVTAwZy03U0QxUUltaWVHcDhuSGZWUlJ0S09hS2M0bmVlQ1JTOHYwa0g2S1ZaMllR?oc=5",
+        "date": "2026-11-30",
+        "title": "Thousands of BGE customers still without power days after nor\u2019easter - Baltimore Sun",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1uV0pzZHJuUjdxV1MxeUlRNnN2UmppV01VVmFNWlBCWnFmc3FTdFEzOHhGTkNvM2VNVVRiVUdIbXhmcmFnNlNfVTAwZy03U0QxUUltaWVHcDhuSGZWUlJ0S09hS2M0bmVlQ1JTOHYwa0g2S1ZaMllR?oc=5\" target=\"_blank\">Thousands of BGE customers still without power days after nor\u2019easter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baltimore Sun</font>",
+        "similarity_excluded": "No",
+        "score": 2,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc09Ta2otX2dMdWZLaDdhRFd2QlEzUVlqOWZhTzFJY2doNURHZFlYZVdtaU1zenJ4b2t3WjhQM1lDZUlNcTJjcW44bHhyV0dtOUNtZjBpUk9jNnVYMkl2QmYzdUE0ZnpSMzhSU1oycjlUZTVDN2tCTUk5V0lVSWRiZEUtN0pGS3J1LTItdlg4UGRPM1ViSUViSjVpWnNfQ2JLbElrTjlSTkpfNlZyWjVzaWR5VDMxNlNx?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood Watch Issued as Dangerous Storm Threatens California, Washington With Heavy Rain - Aktualita.co",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc09Ta2otX2dMdWZLaDdhRFd2QlEzUVlqOWZhTzFJY2doNURHZFlYZVdtaU1zenJ4b2t3WjhQM1lDZUlNcTJjcW44bHhyV0dtOUNtZjBpUk9jNnVYMkl2QmYzdUE0ZnpSMzhSU1oycjlUZTVDN2tCTUk5V0lVSWRiZEUtN0pGS3J1LTItdlg4UGRPM1ViSUViSjVpWnNfQ2JLbElrTjlSTkpfNlZyWjVzaWR5VDMxNlNx?oc=5\" target=\"_blank\">Flood Watch Issued as Dangerous Storm Threatens California, Washington With Heavy Rain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Aktualita.co</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzAzUFVJcjJQWUxKTTFqaWJ0Z08wRk84TzBrcWVHQzI5ZmxDNWI2Yk43SFhKN3lVQ2JPY3NlLThON2lhOTRLQXRqdWxUMTM5QWF6ZlRkbk1zXzV4QTNmb2Y0a1JsSlViS2x3Y1RJTVoyVTdmbkN2dTlhR2IzNjdOOXZVclFTVms?oc=5",
+        "date": "2026-11-30",
+        "title": "More flood warnings issued for coastal B.C. - The Globe and Mail",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzAzUFVJcjJQWUxKTTFqaWJ0Z08wRk84TzBrcWVHQzI5ZmxDNWI2Yk43SFhKN3lVQ2JPY3NlLThON2lhOTRLQXRqdWxUMTM5QWF6ZlRkbk1zXzV4QTNmb2Y0a1JsSlViS2x3Y1RJTVoyVTdmbkN2dTlhR2IzNjdOOXZVclFTVms?oc=5\" target=\"_blank\">More flood warnings issued for coastal B.C.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Globe and Mail</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2127216998866092508",
+        "geo": {
+            "country": "Canada",
+            "name": "Coastal British Columbia",
+            "latitude": 49.25,
+            "longitude": -123.12,
+            "confidence": 0.85
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX08xNFFQWFBZOVR6TTJXZkt0QWNoYlI3WlBreEJZQkVNUkNpZlpOaGdkWGRUS19QRlg3UlRrdERSdTZ1SUlTcXRqY0hFbGUwbm1iaUZNTk5sQTduRXVya3ltRVFTYnpiOEpjU3IzS2FuWTBfaEJiLVBQc1EwdjVaS3M4TlVTcUZ3Wi1pQkEtdm00S29PRkVXT29qY0llT1VUWDNSSklNZE1pRUltT1BtYll3OA?oc=5",
+        "date": "2026-11-30",
+        "title": "Flood Watch Issued as Heavy Rain Expected in Southland This Week - MyNewsLA.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOX08xNFFQWFBZOVR6TTJXZkt0QWNoYlI3WlBreEJZQkVNUkNpZlpOaGdkWGRUS19QRlg3UlRrdERSdTZ1SUlTcXRqY0hFbGUwbm1iaUZNTk5sQTduRXVya3ltRVFTYnpiOEpjU3IzS2FuWTBfaEJiLVBQc1EwdjVaS3M4TlVTcUZ3Wi1pQkEtdm00S29PRkVXT29qY0llT1VUWDNSSklNZE1pRUltT1BtYll3OA?oc=5\" target=\"_blank\">Flood Watch Issued as Heavy Rain Expected in Southland This Week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNalVWTEJNSTFBd2cxOUg4U2toczhyeEpucmJtOE00RTZNNHl6WnJQZG1RSUE0ZGFmYnFDTHBqVDdoWnRNNldJNDl5V0lST3lVb0Q4bUg4VE5mb1BxUE4wZy10LVRfOHkyaW90eDZha1FDem96YXctWmpzX0lkUU9UdlpvODRuMF96QzZNUkFtWC1BRE5QdkZwSTFzV3dsU1cyZnFYZWRuQnA0bGFyMGtGeGNFWQ?oc=5",
+        "date": "2026-11-30",
+        "title": "MBSA steps up monsoon readiness with mitigation, monitoring - The Star",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNalVWTEJNSTFBd2cxOUg4U2toczhyeEpucmJtOE00RTZNNHl6WnJQZG1RSUE0ZGFmYnFDTHBqVDdoWnRNNldJNDl5V0lST3lVb0Q4bUg4VE5mb1BxUE4wZy10LVRfOHkyaW90eDZha1FDem96YXctWmpzX0lkUU9UdlpvODRuMF96QzZNUkFtWC1BRE5QdkZwSTFzV3dsU1cyZnFYZWRuQnA0bGFyMGtGeGNFWQ?oc=5\" target=\"_blank\">MBSA steps up monsoon readiness with mitigation, monitoring</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREtaakJtTmt2aGg4QUdHUFpkWE83dFFSOWVpTVdjSGhBT2QyeWlXc3NnQXpXOUZMYjc3MDEwQWVJWDYwTWVPT0tWRC1oTzluTVRpUm1PVXVJR1BYSngzR2lQbVp4YlJCQ09yR2pIU3FMTmxNeFAydGVXMUgtYTRWZmhqeFFVZG9IQmJtX3pYWUpsYVdMcDRDQnh6V01wNWdRUkNhM3hkNA?oc=5",
+        "date": "2026-11-30",
+        "title": "Collapsed drain sparks erosion, flood worries in PJ - The Star",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNREtaakJtTmt2aGg4QUdHUFpkWE83dFFSOWVpTVdjSGhBT2QyeWlXc3NnQXpXOUZMYjc3MDEwQWVJWDYwTWVPT0tWRC1oTzluTVRpUm1PVXVJR1BYSngzR2lQbVp4YlJCQ09yR2pIU3FMTmxNeFAydGVXMUgtYTRWZmhqeFFVZG9IQmJtX3pYWUpsYVdMcDRDQnh6V01wNWdRUkNhM3hkNA?oc=5\" target=\"_blank\">Collapsed drain sparks erosion, flood worries in PJ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGVkdmJpSjVrdTRfSnlkWl92elMxdlprTmhldWtNTUNwVTZnMXBvWXNTWTBUYmFyQklIeDlnamlVeW9qRWkteXUzNHVfRERsTHlBR015Nk9uSlNFQy1RMHZNRFRlcnNfU3cwaFFIVWZQRFBYdmdoWnowYVlSOXNEMEp0TDdydHNmOHMwNmNOdFBoLTVDNGhyemRlV1BMQUl2OVJNS1F5Qld1bjd6cnV0NkQ3NmU2YkFMOXc?oc=5",
+        "date": "2026-11-30",
+        "title": "Powerful Storm Argos Batters Greece, Causing Widespread Floods, Landslides and Rescues Across the Country - The National Herald",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGVkdmJpSjVrdTRfSnlkWl92elMxdlprTmhldWtNTUNwVTZnMXBvWXNTWTBUYmFyQklIeDlnamlVeW9qRWkteXUzNHVfRERsTHlBR015Nk9uSlNFQy1RMHZNRFRlcnNfU3cwaFFIVWZQRFBYdmdoWnowYVlSOXNEMEp0TDdydHNmOHMwNmNOdFBoLTVDNGhyemRlV1BMQUl2OVJNS1F5Qld1bjd6cnV0NkQ3NmU2YkFMOXc?oc=5\" target=\"_blank\">Powerful Storm Argos Batters Greece, Causing Widespread Floods, Landslides and Rescues Across the Country</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National Herald</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2127217604238479568",
+        "geo": {
+            "country": "Greece",
+            "name": "Greece",
+            "latitude": 39.0742,
+            "longitude": 21.8243,
+            "confidence": 0.7
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjFNLThVZXo5c1hHU1h6R0NkYlk0SE5rX2ZQTDZkYzdULVE1SzZubFVLcl9VYUZNbk1NNURHOWVtVFlqcHNmTHl5Tkl6d0xrQ0lRMTV6bDZOeUNoSXROWEdock8zenp1YWl1UkZmdUM3Q05NZHRUVERUV1BENW9qZWN5Z0R2RE54NHB0NXpZdllTNEUxWG5idW9hTi1iR3AtWkZfY2hMX1lWQ1ZG?oc=5",
+        "date": "2026-11-30",
+        "title": "Map Shows U.S. State Bracing for \u2018Life-Threatening\u2019 Flood Conditions This Week - Men's Journal",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjFNLThVZXo5c1hHU1h6R0NkYlk0SE5rX2ZQTDZkYzdULVE1SzZubFVLcl9VYUZNbk1NNURHOWVtVFlqcHNmTHl5Tkl6d0xrQ0lRMTV6bDZOeUNoSXROWEdock8zenp1YWl1UkZmdUM3Q05NZHRUVERUV1BENW9qZWN5Z0R2RE54NHB0NXpZdllTNEUxWG5idW9hTi1iR3AtWkZfY2hMX1lWQ1ZG?oc=5\" target=\"_blank\">Map Shows U.S. State Bracing for \u2018Life-Threatening\u2019 Flood Conditions This Week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Men's Journal</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 FORECAST U.S.: Life-threatening flood conditions expected this week.",
+        "type": "news",
+        "tweet_id": "2127216436326113567",
+        "geo": {
+            "country": null,
+            "name": null,
+            "latitude": null,
+            "longitude": null,
+            "confidence": 0.0
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzAzUFVJcjJQWUxKTTFqaWJ0Z08wRk84TzBrcWVHQzI5ZmxDNWI2Yk43SFhKN3lVQ2JPY3NlLThON2lhOTRLQXRqdWxUMTM5QWF6ZlRkbk1zXzV4QTNmb2Y0a1JsSlViS2x3Y1RJTVoyVTdmbkN2dTlhR2IzNjdOOXZVclFTVms?oc=5",
+        "date": "2026-11-30",
+        "title": "More flood warnings issued for coastal B.C. - The Globe and Mail",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzAzUFVJcjJQWUxKTTFqaWJ0Z08wRk84TzBrcWVHQzI5ZmxDNWI2Yk43SFhKN3lVQ2JPY3NlLThON2lhOTRLQXRqdWxUMTM5QWF6ZlRkbk1zXzV4QTNmb2Y0a1JsSlViS2x3Y1RJTVoyVTdmbkN2dTlhR2IzNjdOOXZVclFTVms?oc=5\" target=\"_blank\">More flood warnings issued for coastal B.C.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Globe and Mail</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\udde8\ud83c\udde6 FORECAST Coastal B.C.: Flood warnings issued for coastal areas",
+        "type": "news",
+        "tweet_id": "2127216998866092508",
+        "geo": {
+            "country": "Canada",
+            "name": "Coastal British Columbia",
+            "latitude": 49.25,
+            "longitude": -123.12,
+            "confidence": 0.85
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGVkdmJpSjVrdTRfSnlkWl92elMxdlprTmhldWtNTUNwVTZnMXBvWXNTWTBUYmFyQklIeDlnamlVeW9qRWkteXUzNHVfRERsTHlBR015Nk9uSlNFQy1RMHZNRFRlcnNfU3cwaFFIVWZQRFBYdmdoWnowYVlSOXNEMEp0TDdydHNmOHMwNmNOdFBoLTVDNGhyemRlV1BMQUl2OVJNS1F5Qld1bjd6cnV0NkQ3NmU2YkFMOXc?oc=5",
+        "date": "2026-11-30",
+        "title": "Powerful Storm Argos Batters Greece, Causing Widespread Floods, Landslides and Rescues Across the Country - The National Herald",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGVkdmJpSjVrdTRfSnlkWl92elMxdlprTmhldWtNTUNwVTZnMXBvWXNTWTBUYmFyQklIeDlnamlVeW9qRWkteXUzNHVfRERsTHlBR015Nk9uSlNFQy1RMHZNRFRlcnNfU3cwaFFIVWZQRFBYdmdoWnowYVlSOXNEMEp0TDdydHNmOHMwNmNOdFBoLTVDNGhyemRlV1BMQUl2OVJNS1F5Qld1bjd6cnV0NkQ3NmU2YkFMOXc?oc=5\" target=\"_blank\">Powerful Storm Argos Batters Greece, Causing Widespread Floods, Landslides and Rescues Across the Country</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The National Herald</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddec\ud83c\uddf7 POST-EVENT Greece: Storm Argos triggers widespread floods, rain-induced landslides and rescues.",
+        "type": "news",
+        "tweet_id": "2127217604238479568",
+        "geo": {
+            "country": "Greece",
+            "name": "Greece",
+            "latitude": 39.0742,
+            "longitude": 21.8243,
+            "confidence": 0.7
+        }
     }
 ]
