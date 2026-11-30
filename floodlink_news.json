@@ -7759,5 +7759,14 @@
             "longitude": 21.8243,
             "confidence": 0.7
         }
+    },
+    {
+        "link": null,
+        "date": "2026-11-30",
+        "status": "posted",
+        "tweet": "By 2030, extreme rainfall and storm surges are projected to expose 340 million people annually to high flood risk, up from 255 million in 2020.",
+        "type": "statistical",
+        "category": "global flood fatalities and trends",
+        "tweet_id": "2127352058294718642"
     }
 ]
