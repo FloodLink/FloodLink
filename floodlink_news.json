@@ -1,31 +1,5 @@
 [
     {
-        "link": null,
-        "date": "2026-11-02",
-        "status": "posted",
-        "tweet": "\ud83c\uddfa\ud83c\uddf8 US dams, levees and reservoirs avert $70 billion in annual flood damages, shielding 14 million people from extreme rainfall and storm surges.",
-        "type": "statistical",
-        "category": "dams, levees and reservoirs used for flood control",
-        "tweet_id": "2117086123885240349"
-    },
-    {
-        "link": null,
-        "date": "2026-11-02",
-        "status": "posted",
-        "tweet": "People protected from floods by dams/levees/reservoirs (millions, 2025 est.):\n1. \ud83c\udde8\ud83c\uddf3 China: 94\n2. \ud83c\uddfa\ud83c\uddf8 United States: 67\n3. \ud83c\uddee\ud83c\uddf3 India: 39\n4. \ud83c\uddf3\ud83c\uddf1 Netherlands: 18\n5. \ud83c\udde7\ud83c\udde9 Bangladesh: 16",
-        "type": "statistical",
-        "category": "dams, levees and reservoirs used for flood control",
-        "tweet_id": "2117196497762791886"
-    },
-    {
-        "link": null,
-        "date": "2026-11-02",
-        "status": "posted",
-        "tweet": "\ud83c\uddf3\ud83c\uddf1 Netherlands maintains 3,700 km of primary dikes protecting 9 million people in areas below sea level.",
-        "type": "infrastructure",
-        "tweet_id": "2117353804836360493"
-    },
-    {
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaF95TzJYTWRMczZVUGtJN3daYmprclFZTGN4MThIc0lHc3dDVTNoNUhTMEg3R1ZjTG1fVktMUDlhMTF3a2N1X01MaF9vaHZGR09LZWxJcy1OMk1sZWdTbTZ5M3JEVi1tZDFrem5KdlZpVXB3dXBVMHFXUVlKMzl1QmFtVHZvdUJXWV9SaXRDZkQzNEhwUG1qeDFYa0FyZ9IBowFBVV95cUxNdlhkNTVaUmxROGZiVFJSeFlEWm1PcmRhbzhhbE1rNExiY0hpUmhZaDNxTW00MlM4Q0dQUTdkRWJpaTU1Yzh0cThOdUt3YUxQbEhsVWtfWmpsZmFSMGtmWXVFTEVaekF4S2hfWWhIYmRSdGJnVUozNzFfSmp6dk8xQ0sxT25iZklVblNLYWY5Ny1MMDhNSFRydy1JTzEzRkhxLV9V?oc=5",
         "date": "2026-11-03",
         "title": "At least 15 inches of rain falls in Florida county as flash flood danger continues - ABC News - Breaking News, Latest News and Videos",
@@ -7476,5 +7450,14 @@
             "longitude": -118.2437,
             "confidence": 0.9
         }
+    },
+    {
+        "link": null,
+        "date": "2026-12-02",
+        "status": "posted",
+        "tweet": "Top cities by urban pop. exposed to river floods (millions, 2025 est.):\n1. \ud83c\udde8\ud83c\uddf3 Shanghai: 17.4\n2. \ud83c\udde7\ud83c\udde9 Dhaka: 15.1\n3. \ud83c\uddee\ud83c\uddf3 Kolkata: 14.0\n4. \ud83c\uddee\ud83c\uddf3 Mumbai: 12.7\n5. \ud83c\uddfb\ud83c\uddf3 Ho Chi Minh City: 9.2",
+        "type": "statistical",
+        "category": "urban areas exposed to river flooding",
+        "tweet_id": "2128087095809888745"
     }
 ]
