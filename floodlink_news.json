@@ -6450,5 +6450,14 @@
         "tweet": "\ud83c\uddf3\ud83c\uddf1 The Netherlands maintains 3,650 km of primary dikes and levees, of which 1,400 km protect areas below sea level as of 2026.",
         "type": "infrastructure",
         "tweet_id": "2129006451821564349"
+    },
+    {
+        "link": null,
+        "date": "2026-12-05",
+        "status": "posted",
+        "tweet": "Pop. in floodplains (millions, 2025 proj.)\n1. \ud83c\uddee\ud83c\uddf3 India: 265\n2. \ud83c\udde8\ud83c\uddf3 China: 195\n3. \ud83c\udde7\ud83c\udde9 Bangladesh: 88\n4. \ud83c\uddfb\ud83c\uddf3 Vietnam: 58\n5. \ud83c\uddf5\ud83c\uddf0 Pakistan: 52",
+        "type": "statistical",
+        "category": "population living in floodplains",
+        "tweet_id": "2129267500919447972"
     }
 ]
