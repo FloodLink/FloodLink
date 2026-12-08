@@ -1134,7 +1134,7 @@
     "rain_mm": 53.81,
     "soil_moisture": 0.595,
     "raw_dynamic_score": 8.322,
-    "last_updated": "2026-02-08T21:23:34.943694Z",
+    "last_updated": "2026-12-08T18:02:37.134401Z",
     "last_tweeted_at": "2026-01-17T12:28:32.814262Z",
     "tweet_id": "2012502338406375819",
     "resolved": false
@@ -41484,7 +41484,7 @@
     "rain_mm": 52.88,
     "soil_moisture": 0.291,
     "raw_dynamic_score": 6.726,
-    "last_updated": "2026-10-24T18:02:03.767834Z",
+    "last_updated": "2026-12-08T18:02:37.134401Z",
     "last_tweeted_at": "2026-10-24T13:13:39.691798Z",
     "tweet_id": "2113983557601231105",
     "resolved": false
@@ -48035,6 +48035,36 @@
     "last_updated": "2026-12-07T18:12:39.838127Z",
     "last_tweeted_at": "2026-12-07T05:37:43.772938Z",
     "tweet_id": "2129812855067218264",
+    "resolved": false
+  },
+  "-25.9466,-60.6201": {
+    "country": "Argentina",
+    "name": "Juan José Castelli",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -25.9466,
+    "longitude": -60.62008,
+    "rain_mm": 44.31,
+    "soil_moisture": 0.519,
+    "raw_dynamic_score": 6.552,
+    "last_updated": "2026-12-08T18:02:37.134401Z",
+    "last_tweeted_at": "2026-12-08T18:02:37.134401Z",
+    "tweet_id": "2130362472821387567",
+    "resolved": false
+  },
+  "-19.0333,-65.2627": {
+    "country": "Plurinational State of Bolivia",
+    "name": "Sucre",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -19.03332,
+    "longitude": -65.26274,
+    "rain_mm": 46.81,
+    "soil_moisture": 0.589,
+    "raw_dynamic_score": 7.217,
+    "last_updated": "2026-12-08T18:02:37.134401Z",
+    "last_tweeted_at": "2026-12-08T18:02:37.134401Z",
+    "tweet_id": "2130362725385588826",
     "resolved": false
   }
 }
