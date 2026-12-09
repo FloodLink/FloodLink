@@ -1134,7 +1134,7 @@
     "rain_mm": 53.81,
     "soil_moisture": 0.595,
     "raw_dynamic_score": 8.322,
-    "last_updated": "2026-12-08T18:02:37.134401Z",
+    "last_updated": "2026-12-09T03:18:01.402384Z",
     "last_tweeted_at": "2026-01-17T12:28:32.814262Z",
     "tweet_id": "2012502338406375819",
     "resolved": false
@@ -41484,7 +41484,7 @@
     "rain_mm": 52.88,
     "soil_moisture": 0.291,
     "raw_dynamic_score": 6.726,
-    "last_updated": "2026-12-08T18:02:37.134401Z",
+    "last_updated": "2026-12-09T03:18:01.402384Z",
     "last_tweeted_at": "2026-10-24T13:13:39.691798Z",
     "tweet_id": "2113983557601231105",
     "resolved": false
@@ -48047,7 +48047,7 @@
     "rain_mm": 44.31,
     "soil_moisture": 0.519,
     "raw_dynamic_score": 6.552,
-    "last_updated": "2026-12-08T18:02:37.134401Z",
+    "last_updated": "2026-12-09T03:18:01.402384Z",
     "last_tweeted_at": "2026-12-08T18:02:37.134401Z",
     "tweet_id": "2130362472821387567",
     "resolved": false
@@ -48062,9 +48062,39 @@
     "rain_mm": 46.81,
     "soil_moisture": 0.589,
     "raw_dynamic_score": 7.217,
-    "last_updated": "2026-12-08T18:02:37.134401Z",
+    "last_updated": "2026-12-09T03:18:01.402384Z",
     "last_tweeted_at": "2026-12-08T18:02:37.134401Z",
     "tweet_id": "2130362725385588826",
+    "resolved": false
+  },
+  "-33.6757,-65.4578": {
+    "country": "Argentina",
+    "name": "Villa Mercedes",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -33.67571,
+    "longitude": -65.45783,
+    "rain_mm": 46.56,
+    "soil_moisture": 0.656,
+    "raw_dynamic_score": 7.46,
+    "last_updated": "2026-12-09T03:18:01.402384Z",
+    "last_tweeted_at": "2026-12-09T03:18:01.402384Z",
+    "tweet_id": "2130502227148046787",
+    "resolved": false
+  },
+  "-28.2190,152.0344": {
+    "country": "Australia",
+    "name": "Warwick",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -28.21901,
+    "longitude": 152.03438,
+    "rain_mm": 50.69,
+    "soil_moisture": 0.423,
+    "raw_dynamic_score": 7.054,
+    "last_updated": "2026-12-09T03:18:01.402384Z",
+    "last_tweeted_at": "2026-12-09T03:18:01.402384Z",
+    "tweet_id": "2130502479657705477",
     "resolved": false
   }
 }
