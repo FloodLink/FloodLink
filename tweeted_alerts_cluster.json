@@ -369,7 +369,7 @@
     "rain_mm": 49.75,
     "soil_moisture": 0.649,
     "raw_dynamic_score": 7.938,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-01-10T09:16:32.249725Z",
     "tweet_id": "2009917555209560315",
     "resolved": false
@@ -5319,10 +5319,14 @@
     "rain_mm": 84.12,
     "soil_moisture": 0.706,
     "raw_dynamic_score": 13.856,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-12-11T05:15:46.866955Z",
     "tweet_id": "2131257402989097265",
-    "resolved": false
+    "resolved": false,
+    "pending_downgrade": true,
+    "pending_target_level": "Low",
+    "pending_set_at": "2026-12-11T22:51:33.534890Z",
+    "pending_is_region": true
   },
   "-5.0925,-80.1625": {
     "country": "Peru",
@@ -5334,7 +5338,7 @@
     "rain_mm": 84.12,
     "soil_moisture": 0.706,
     "raw_dynamic_score": 13.856,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-12-11T05:15:46.866955Z",
     "tweet_id": "2131257402989097265",
     "resolved": false
@@ -6324,7 +6328,7 @@
     "rain_mm": 1.56,
     "soil_moisture": 0.59,
     "raw_dynamic_score": 0.241,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-12-11T05:15:46.866955Z",
     "tweet_id": "2131257402989097265",
     "resolved": true,
@@ -10660,7 +10664,7 @@
     "rain_mm": 62.06,
     "soil_moisture": 0.716,
     "raw_dynamic_score": 10.28,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-04-07T05:11:41.509168Z",
     "tweet_id": "2041383924677386254",
     "resolved": false
@@ -20740,7 +20744,7 @@
     "rain_mm": 43.0,
     "soil_moisture": 0.693,
     "raw_dynamic_score": 7.033,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-06-28T13:31:08.228095Z",
     "tweet_id": "2071224928246919296",
     "resolved": false
@@ -34825,7 +34829,7 @@
     "rain_mm": 46.69,
     "soil_moisture": 0.713,
     "raw_dynamic_score": 7.718,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-09-19T12:58:38.412051Z",
     "tweet_id": "2101294934661743082",
     "resolved": false
@@ -43330,7 +43334,7 @@
     "rain_mm": 54.25,
     "soil_moisture": 0.566,
     "raw_dynamic_score": 8.249,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-11-04T01:13:38.934021Z",
     "tweet_id": "2117787364940501488",
     "resolved": false
@@ -47740,7 +47744,7 @@
     "rain_mm": 58.81,
     "soil_moisture": 0.62,
     "raw_dynamic_score": 9.23,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-12-11T05:15:46.866955Z",
     "tweet_id": "2131256645120340091",
     "resolved": false
@@ -47755,7 +47759,7 @@
     "rain_mm": 41.81,
     "soil_moisture": 0.706,
     "raw_dynamic_score": 6.885,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-12-11T05:15:46.866955Z",
     "tweet_id": "2131256897533550831",
     "resolved": false
@@ -47785,7 +47789,7 @@
     "rain_mm": 39.31,
     "soil_moisture": 0.716,
     "raw_dynamic_score": 6.511,
-    "last_updated": "2026-12-11T05:15:46.866955Z",
+    "last_updated": "2026-12-11T22:51:33.534890Z",
     "last_tweeted_at": "2026-12-11T05:15:46.866955Z",
     "tweet_id": "2131257150085189810",
     "resolved": false
