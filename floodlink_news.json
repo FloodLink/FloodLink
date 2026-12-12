@@ -5263,5 +5263,45 @@
         "tweet": "\ud83c\uddf3\ud83c\uddf1 The Netherlands maintains 3,700 km of primary dikes and levees, protecting 9 million residents in areas below sea level.",
         "type": "infrastructure",
         "tweet_id": "2131583507059130584"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWHF5dnpTNDhNcWIyWTFpSnRkMElXenhYV3V3RlhHdHRSYm1xQ19EYzMybkY5S2ZHWGtmNzVEZFNOWUxIN1c4Vlg4RUZsYUNDWGpIZ296U09TaDd6Z1ZJVFVsNk1vUlhEeTlldXE5NWZuUUhaR0dCTWxhQkVjLTRDSkJ2Zi11bTRhclRmU9IBkgFBVV95cUxQZ2VYZU1jekxTUjd6QllGZWl1ekZpYjRaSVo0NnpGbW5leExPeDBYZDhLc1ljank5dnhqeUhsajlGSTZkcFBxU0FfUVJEOU5oa3JrNVZxaEtVZnVNdzM3NG5yWW1uR2dqdGN6bnJnTVg3V3pBX3BUTHlyM2loWFJsM2l6TVBFcU1xX1laeElvYWlBQQ?oc=5",
+        "date": "2026-12-12",
+        "title": "Major Super El Ni\u00f1o-driven storm set to blast 165M across eastern US with severe weather, heavy rain and snow - FOX Weather",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPWHF5dnpTNDhNcWIyWTFpSnRkMElXenhYV3V3RlhHdHRSYm1xQ19EYzMybkY5S2ZHWGtmNzVEZFNOWUxIN1c4Vlg4RUZsYUNDWGpIZ296U09TaDd6Z1ZJVFVsNk1vUlhEeTlldXE5NWZuUUhaR0dCTWxhQkVjLTRDSkJ2Zi11bTRhclRmU9IBkgFBVV95cUxQZ2VYZU1jekxTUjd6QllGZWl1ekZpYjRaSVo0NnpGbW5leExPeDBYZDhLc1ljank5dnhqeUhsajlGSTZkcFBxU0FfUVJEOU5oa3JrNVZxaEtVZnVNdzM3NG5yWW1uR2dqdGN6bnJnTVg3V3pBX3BUTHlyM2loWFJsM2l6TVBFcU1xX1laeElvYWlBQQ?oc=5\" target=\"_blank\">Major Super El Ni\u00f1o-driven storm set to blast 165M across eastern US with severe weather, heavy rain and snow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX Weather</font>",
+        "similarity_excluded": "No",
+        "score": 3,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yc2lLVHRZOEY0V2lHdTlYTGJ2SVhIemlmS0ZvUWZvaVVYRkdJWmdkSm5XdXY4UWU1WDlxNE94NDdrMlhVc0JvelBwakF0a3BpVjVVRWxBUUZBbUplMENB?oc=5",
+        "date": "2026-12-12",
+        "title": "Environmental consequences of flooding along Rosetta branch of the Nile river using remote sensing and GIS-based analysis - Nature",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yc2lLVHRZOEY0V2lHdTlYTGJ2SVhIemlmS0ZvUWZvaVVYRkdJWmdkSm5XdXY4UWU1WDlxNE94NDdrMlhVc0JvelBwakF0a3BpVjVVRWxBUUZBbUplMENB?oc=5\" target=\"_blank\">Environmental consequences of flooding along Rosetta branch of the Nile river using remote sensing and GIS-based analysis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+        "similarity_excluded": "No",
+        "score": 3,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQzBOMU11RWhEOFdLcWxXZVVXRENiN2dWRGNMY2JfZFk4UDFPT3ZqcndJNU9oMjlpeWxoT2ZqVFJXdXVlLWVuU2hfSjU0Ni04Y29RdVdNMVZGaXBaZk5lc0JRakwzemhiWkgyZTNuUk4zbUVsVmtXTmhyOUhTMUVjVjRKblVSMlI0QWg5RW45YzZUN3BtcjVWRnlwSU5ZdFFSYjNpdUJMSndPQkJWa0QwVGt1bw?oc=5",
+        "date": "2026-12-12",
+        "title": "Florida flash flooding, severe storms Sunday to Tuesday - The Weather Channel",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQQzBOMU11RWhEOFdLcWxXZVVXRENiN2dWRGNMY2JfZFk4UDFPT3ZqcndJNU9oMjlpeWxoT2ZqVFJXdXVlLWVuU2hfSjU0Ni04Y29RdVdNMVZGaXBaZk5lc0JRakwzemhiWkgyZTNuUk4zbUVsVmtXTmhyOUhTMUVjVjRKblVSMlI0QWg5RW45YzZUN3BtcjVWRnlwSU5ZdFFSYjNpdUJMSndPQkJWa0QwVGt1bw?oc=5\" target=\"_blank\">Florida flash flooding, severe storms Sunday to Tuesday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Weather Channel</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTm11X0t6dy1hNmc3dUZFRVgtdU5vRVI5Umg4eVlJUG9vRExQODRjcWZsS0VEZXdGUHZxZFZCbUwtRzdhWmZYOWJDUUtRcEFrSFNBOVdfOVN2bXVTcjBrODlSM1g5ZGJSZkM2aTE4d0VBM2lWVm5kZzlydEJPdl9nVUpDcEFoSmtyQXFpamZHWWRQb1JCVlBDNlFISjNMWXM?oc=5",
+        "date": "2026-12-12",
+        "title": "Wind and snow to hit South Island after rain swept upper North - 1News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQTm11X0t6dy1hNmc3dUZFRVgtdU5vRVI5Umg4eVlJUG9vRExQODRjcWZsS0VEZXdGUHZxZFZCbUwtRzdhWmZYOWJDUUtRcEFrSFNBOVdfOVN2bXVTcjBrODlSM1g5ZGJSZkM2aTE4d0VBM2lWVm5kZzlydEJPdl9nVUpDcEFoSmtyQXFpamZHWWRQb1JCVlBDNlFISjNMWXM?oc=5\" target=\"_blank\">Wind and snow to hit South Island after rain swept upper North</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1News</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
     }
 ]
