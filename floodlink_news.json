@@ -4698,5 +4698,25 @@
         "tweet": "\ud83c\uddf3\ud83c\uddf1 Netherlands maintains 3,700 km of primary dikes protecting 9 million residents in 2026.",
         "type": "infrastructure",
         "tweet_id": "2132430850109088178"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmcVEzTUhCYjJoU1N2WE5oc3FtVlpQMVhoSkVtUkZfTnpaNG1CYmItUTAzOGJvZGNNZUNoNjR2QWV3SDl2RHlHNWZWb3hHOXpCR2J1Wm43VUlrX0RFTGNiNE1TMDluakxCczFYM2ttZU5YUGJkZzl3?oc=5",
+        "date": "2026-12-16",
+        "title": "Flood warning affecting Lowcountry until further notice - minor flooding is forecast - Hilton Head Island Packet",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBmcVEzTUhCYjJoU1N2WE5oc3FtVlpQMVhoSkVtUkZfTnpaNG1CYmItUTAzOGJvZGNNZUNoNjR2QWV3SDl2RHlHNWZWb3hHOXpCR2J1Wm43VUlrX0RFTGNiNE1TMDluakxCczFYM2ttZU5YUGJkZzl3?oc=5\" target=\"_blank\">Flood warning affecting Lowcountry until further notice - minor flooding is forecast</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hilton Head Island Packet</font>",
+        "similarity_excluded": "No",
+        "score": 5,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX0JNWGN4QTBWMjg3SmtaeURFWkcwX1hLaUVzR1lEMjMweDRGMjg5NmFVZ0ZWU2tUOWZhYmNEU05VeWN1NEdaSUJLMjBoVk5zMnM1ZjE3ZUl2R0EyZkFXT0tSd2FWS0hPR3o4UlhJTFN5eVVaYzhGMmROU094MXlzNzFqSThyQTlPSWkybndNeGpyaHVEdkhZenI0YXFqdw?oc=5",
+        "date": "2026-12-16",
+        "title": "To combat Patchogue flooding, state looks to buy 84 homes - Newsday",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOX0JNWGN4QTBWMjg3SmtaeURFWkcwX1hLaUVzR1lEMjMweDRGMjg5NmFVZ0ZWU2tUOWZhYmNEU05VeWN1NEdaSUJLMjBoVk5zMnM1ZjE3ZUl2R0EyZkFXT0tSd2FWS0hPR3o4UlhJTFN5eVVaYzhGMmROU094MXlzNzFqSThyQTlPSWkybndNeGpyaHVEdkhZenI0YXFqdw?oc=5\" target=\"_blank\">To combat Patchogue flooding, state looks to buy 84 homes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsday</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
     }
 ]
