@@ -4495,5 +4495,13 @@
             "longitude": -80.77,
             "confidence": 0.85
         }
+    },
+    {
+        "link": null,
+        "date": "2026-12-17",
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 The US maintains 14,000 km of levees, protecting 10 million people in flood-prone areas from river and coastal surges.",
+        "type": "infrastructure",
+        "tweet_id": "2133594691660911011"
     }
 ]
