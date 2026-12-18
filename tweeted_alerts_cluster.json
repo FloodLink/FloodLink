@@ -2919,7 +2919,7 @@
     "rain_mm": 43.62,
     "soil_moisture": 0.721,
     "raw_dynamic_score": 7.243,
-    "last_updated": "2026-12-18T15:50:06.489105Z",
+    "last_updated": "2026-12-18T21:49:46.970569Z",
     "last_tweeted_at": "2026-01-25T12:31:19.665673Z",
     "tweet_id": "2015402647642386754",
     "resolved": false
@@ -11605,7 +11605,7 @@
     "rain_mm": 66.12,
     "soil_moisture": 0.673,
     "raw_dynamic_score": 10.696,
-    "last_updated": "2026-12-18T15:50:06.489105Z",
+    "last_updated": "2026-12-18T21:49:46.970569Z",
     "last_tweeted_at": "2026-04-20T08:02:16.662172Z",
     "tweet_id": "2046137391769935935",
     "resolved": false
@@ -13293,16 +13293,16 @@
   "-26.6703,-57.1407": {
     "country": "Paraguay",
     "name": "San Juan Bautista",
-    "risk_level": "Medium",
-    "tweeted_level": "Medium",
+    "risk_level": "High",
+    "tweeted_level": "High",
     "latitude": -26.67028,
     "longitude": -57.14073,
-    "rain_mm": 47.5,
-    "soil_moisture": 0.498,
-    "raw_dynamic_score": 6.932,
-    "last_updated": "2026-05-07T21:58:04.733765Z",
-    "last_tweeted_at": "2026-05-07T19:37:42.570988Z",
-    "tweet_id": "2052473004823581082",
+    "rain_mm": 80.81,
+    "soil_moisture": 0.639,
+    "raw_dynamic_score": 12.822,
+    "last_updated": "2026-12-18T21:49:46.970569Z",
+    "last_tweeted_at": "2026-12-18T21:49:46.970569Z",
+    "tweet_id": "2134043761248543141",
     "resolved": false
   },
   "6.4414,100.1986": {
@@ -47518,7 +47518,7 @@
     "rain_mm": 58.81,
     "soil_moisture": 0.62,
     "raw_dynamic_score": 9.23,
-    "last_updated": "2026-12-18T15:50:06.489105Z",
+    "last_updated": "2026-12-18T21:49:46.970569Z",
     "last_tweeted_at": "2026-12-11T05:15:46.866955Z",
     "tweet_id": "2131256645120340091",
     "resolved": false
@@ -47563,7 +47563,7 @@
     "rain_mm": 39.31,
     "soil_moisture": 0.716,
     "raw_dynamic_score": 6.511,
-    "last_updated": "2026-12-18T15:50:06.489105Z",
+    "last_updated": "2026-12-18T21:49:46.970569Z",
     "last_tweeted_at": "2026-12-11T05:15:46.866955Z",
     "tweet_id": "2131257150085189810",
     "resolved": false
@@ -48678,7 +48678,7 @@
     "rain_mm": 41.5,
     "soil_moisture": 0.718,
     "raw_dynamic_score": 6.878,
-    "last_updated": "2026-12-18T15:50:06.489105Z",
+    "last_updated": "2026-12-18T21:49:46.970569Z",
     "last_tweeted_at": "2026-12-18T15:50:06.489105Z",
     "tweet_id": "2133952995045814292",
     "resolved": false
@@ -48723,7 +48723,7 @@
     "rain_mm": 69.69,
     "soil_moisture": 0.704,
     "raw_dynamic_score": 11.462,
-    "last_updated": "2026-12-18T15:50:06.489105Z",
+    "last_updated": "2026-12-18T21:49:46.970569Z",
     "last_tweeted_at": "2026-12-18T15:50:06.489105Z",
     "tweet_id": "2133953247861743713",
     "resolved": false
@@ -48738,9 +48738,24 @@
     "rain_mm": 42.0,
     "soil_moisture": 0.625,
     "raw_dynamic_score": 6.61,
-    "last_updated": "2026-12-18T15:50:06.489105Z",
+    "last_updated": "2026-12-18T21:49:46.970569Z",
     "last_tweeted_at": "2026-12-18T15:50:06.489105Z",
     "tweet_id": "2133953500534997497",
+    "resolved": false
+  },
+  "-28.6440,-53.6063": {
+    "country": "Brazil",
+    "name": "Cruz Alta",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -28.64397,
+    "longitude": -53.60633,
+    "rain_mm": 49.25,
+    "soil_moisture": 0.685,
+    "raw_dynamic_score": 8.018,
+    "last_updated": "2026-12-18T21:49:46.970569Z",
+    "last_tweeted_at": "2026-12-18T21:49:46.970569Z",
+    "tweet_id": "2134043508516462657",
     "resolved": false
   }
 }
