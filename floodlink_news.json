@@ -3169,5 +3169,13 @@
             "longitude": -78.5,
             "confidence": 0.7
         }
+    },
+    {
+        "link": null,
+        "date": "2026-12-20",
+        "status": "posted",
+        "tweet": "\ud83c\uddf3\ud83c\uddf1 As of 2026, the Netherlands maintains 3,700 km of primary dikes and levees protecting its low-lying regions from flooding.",
+        "type": "infrastructure",
+        "tweet_id": "2134710505734312186"
     }
 ]
