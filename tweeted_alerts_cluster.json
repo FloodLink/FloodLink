@@ -20831,7 +20831,7 @@
     "rain_mm": 52.31,
     "soil_moisture": 0.562,
     "raw_dynamic_score": 7.934,
-    "last_updated": "2026-12-20T03:07:58.694916Z",
+    "last_updated": "2026-12-20T09:17:14.906415Z",
     "last_tweeted_at": "2026-06-29T17:40:17.392320Z",
     "tweet_id": "2071650759741956352",
     "resolved": false
@@ -33131,7 +33131,7 @@
     "rain_mm": 42.94,
     "soil_moisture": 0.664,
     "raw_dynamic_score": 6.91,
-    "last_updated": "2026-09-10T13:26:42.574480Z",
+    "last_updated": "2026-12-20T09:17:14.906415Z",
     "last_tweeted_at": "2026-09-10T07:53:53.835591Z",
     "tweet_id": "2097956757977084383",
     "resolved": false
@@ -40841,7 +40841,7 @@
     "rain_mm": 58.69,
     "soil_moisture": 0.641,
     "raw_dynamic_score": 9.323,
-    "last_updated": "2026-11-26T11:58:13.824994Z",
+    "last_updated": "2026-12-20T09:17:14.906415Z",
     "last_tweeted_at": "2026-10-20T23:45:26.988093Z",
     "tweet_id": "2112691973161394538",
     "resolved": false
@@ -46433,7 +46433,7 @@
     "rain_mm": 39.88,
     "soil_moisture": 0.713,
     "raw_dynamic_score": 6.593,
-    "last_updated": "2026-11-26T11:58:13.824994Z",
+    "last_updated": "2026-12-20T09:17:14.906415Z",
     "last_tweeted_at": "2026-11-26T01:35:12.079988Z",
     "tweet_id": "2125766081407238645",
     "resolved": false
@@ -48389,22 +48389,6 @@
     "tweet_id": "2133718339516330332",
     "resolved": false
   },
-  "-3.5496,143.6323": {
-    "country": "Papua New Guinea",
-    "name": "Wewak",
-    "risk_level": "None",
-    "tweeted_level": "None",
-    "latitude": -3.54964,
-    "longitude": 143.63229,
-    "rain_mm": 0.0,
-    "soil_moisture": 0.0,
-    "raw_dynamic_score": 0.0,
-    "last_updated": "2026-12-19T03:30:34.610789Z",
-    "last_tweeted_at": "2026-12-19T03:30:34.610789Z",
-    "tweet_id": "2134129305987006670",
-    "resolved": true,
-    "resolved_at": "2026-12-19T03:30:34.610789Z"
-  },
   "-0.7005,100.9774": {
     "country": "Indonesia",
     "name": "Sijunjung",
@@ -50011,7 +49995,7 @@
     "rain_mm": 53.38,
     "soil_moisture": 0.673,
     "raw_dynamic_score": 8.633,
-    "last_updated": "2026-12-20T03:07:58.694916Z",
+    "last_updated": "2026-12-20T09:17:14.906415Z",
     "last_tweeted_at": "2026-12-20T03:07:58.694916Z",
     "tweet_id": "2134485969877508131",
     "resolved": false
@@ -50056,7 +50040,7 @@
     "rain_mm": 35.94,
     "soil_moisture": 1.0,
     "raw_dynamic_score": 6.873,
-    "last_updated": "2026-12-20T03:07:58.694916Z",
+    "last_updated": "2026-12-20T09:17:14.906415Z",
     "last_tweeted_at": "2026-12-20T03:07:58.694916Z",
     "tweet_id": "2134486222391398727",
     "resolved": false
@@ -50089,6 +50073,21 @@
     "last_updated": "2026-12-20T03:07:58.694916Z",
     "last_tweeted_at": "2026-12-20T03:07:58.694916Z",
     "tweet_id": "2134486222391398727",
+    "resolved": false
+  },
+  "-7.6453,112.9075": {
+    "country": "Indonesia",
+    "name": "Pasuruan",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -7.6453,
+    "longitude": 112.9075,
+    "rain_mm": 43.88,
+    "soil_moisture": 0.648,
+    "raw_dynamic_score": 6.998,
+    "last_updated": "2026-12-20T09:17:14.906415Z",
+    "last_tweeted_at": "2026-12-20T09:17:14.906415Z",
+    "tweet_id": "2134578903280726517",
     "resolved": false
   }
 }
