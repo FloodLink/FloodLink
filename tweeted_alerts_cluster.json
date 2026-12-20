@@ -234,7 +234,7 @@
     "rain_mm": 75.38,
     "soil_moisture": 1.0,
     "raw_dynamic_score": 14.415,
-    "last_updated": "2026-12-20T16:47:57.254023Z",
+    "last_updated": "2026-12-20T21:06:32.474551Z",
     "last_tweeted_at": "2026-12-20T16:47:57.254023Z",
     "tweet_id": "2134692834586288590",
     "resolved": false
@@ -3009,7 +3009,7 @@
     "rain_mm": 51.81,
     "soil_moisture": 0.619,
     "raw_dynamic_score": 8.128,
-    "last_updated": "2026-12-20T16:47:57.254023Z",
+    "last_updated": "2026-12-20T21:06:32.474551Z",
     "last_tweeted_at": "2026-01-26T15:36:30.016500Z",
     "tweet_id": "2015811373549371721",
     "resolved": false
@@ -3444,7 +3444,7 @@
     "rain_mm": 47.12,
     "soil_moisture": 0.677,
     "raw_dynamic_score": 7.639,
-    "last_updated": "2026-12-20T16:47:57.254023Z",
+    "last_updated": "2026-12-20T21:06:32.474551Z",
     "last_tweeted_at": "2026-12-20T16:47:57.254023Z",
     "tweet_id": "2134692834586288590",
     "resolved": false
@@ -11244,7 +11244,7 @@
     "rain_mm": 37.38,
     "soil_moisture": 1.0,
     "raw_dynamic_score": 7.148,
-    "last_updated": "2026-12-20T16:47:57.254023Z",
+    "last_updated": "2026-12-20T21:06:32.474551Z",
     "last_tweeted_at": "2026-12-20T16:47:57.254023Z",
     "tweet_id": "2134692834586288590",
     "resolved": false
@@ -41295,22 +41295,6 @@
     "tweet_id": "2113983810173809122",
     "resolved": false
   },
-  "1.3943,97.1675": {
-    "country": "Indonesia",
-    "name": "Lahewa",
-    "risk_level": "Low",
-    "tweeted_level": "High",
-    "latitude": 1.3943,
-    "longitude": 97.1675,
-    "rain_mm": 3.75,
-    "soil_moisture": 1.0,
-    "raw_dynamic_score": 0.717,
-    "last_updated": "2026-12-19T23:49:23.624324Z",
-    "last_tweeted_at": "2026-12-19T21:00:01.887691Z",
-    "tweet_id": "2134393384391315907",
-    "resolved": true,
-    "resolved_at": "2026-12-19T21:00:01.887691Z"
-  },
   "35.4333,133.3333": {
     "country": "Japan",
     "name": "Yonago",
@@ -43455,26 +43439,6 @@
     "last_tweeted_at": "2026-11-08T19:30:12.149589Z",
     "tweet_id": "2119513382407852345",
     "resolved": false
-  },
-  "1.7402,98.7812": {
-    "country": "Indonesia",
-    "name": "Sibolga",
-    "risk_level": "Low",
-    "tweeted_level": "High",
-    "latitude": 1.74016,
-    "longitude": 98.78117,
-    "rain_mm": 0.5,
-    "soil_moisture": 1.0,
-    "raw_dynamic_score": 0.096,
-    "last_updated": "2026-12-19T23:49:23.624324Z",
-    "last_tweeted_at": "2026-12-19T21:00:01.887691Z",
-    "tweet_id": "2134393384391315907",
-    "resolved": true,
-    "resolved_at": "2026-12-19T21:00:01.887691Z",
-    "pending_downgrade": true,
-    "pending_target_level": "Low",
-    "pending_set_at": "2026-12-19T23:49:23.624324Z",
-    "pending_is_region": true
   },
   "-17.0104,-46.0085": {
     "country": "Brazil",
@@ -48333,11 +48297,15 @@
     "rain_mm": 12.25,
     "soil_moisture": 0.71,
     "raw_dynamic_score": 2.022,
-    "last_updated": "2026-12-20T16:47:57.254023Z",
+    "last_updated": "2026-12-20T21:06:32.474551Z",
     "last_tweeted_at": "2026-12-20T16:47:57.254023Z",
     "tweet_id": "2134692834586288590",
     "resolved": true,
-    "resolved_at": "2026-12-20T16:47:57.254023Z"
+    "resolved_at": "2026-12-20T16:47:57.254023Z",
+    "pending_downgrade": true,
+    "pending_target_level": "Low",
+    "pending_set_at": "2026-12-20T21:06:32.474551Z",
+    "pending_is_region": true
   },
   "-2.2265,-80.8581": {
     "country": "Ecuador",
@@ -50031,9 +49999,32 @@
     "rain_mm": 79.38,
     "soil_moisture": 0.564,
     "raw_dynamic_score": 12.058,
-    "last_updated": "2026-12-20T16:47:57.254023Z",
+    "last_updated": "2026-12-20T21:06:32.474551Z",
     "last_tweeted_at": "2026-12-20T16:47:57.254023Z",
     "tweet_id": "2134692329290162203",
+    "resolved": false,
+    "pending_downgrade": true,
+    "pending_target_level": "Low",
+    "pending_set_at": "2026-12-20T21:06:32.474551Z",
+    "pending_is_region": false,
+    "pending_observed_level": "Low",
+    "pending_observed_rain_mm": 29.62,
+    "pending_observed_soil_moisture": 0.615,
+    "pending_observed_raw_dynamic_score": 4.636
+  },
+  "44.8169,15.8708": {
+    "country": "Bosnia and Herzegovina",
+    "name": "Bihać",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": 44.81694,
+    "longitude": 15.87083,
+    "rain_mm": 44.0,
+    "soil_moisture": 0.679,
+    "raw_dynamic_score": 7.138,
+    "last_updated": "2026-12-20T21:06:32.474551Z",
+    "last_tweeted_at": "2026-12-20T21:06:32.474551Z",
+    "tweet_id": "2134757392218763659",
     "resolved": false
   }
 }
