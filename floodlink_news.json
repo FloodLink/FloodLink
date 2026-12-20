@@ -3036,5 +3036,14 @@
             "longitude": -57.5759,
             "confidence": 0.9
         }
+    },
+    {
+        "link": null,
+        "date": "2026-12-20",
+        "status": "posted",
+        "tweet": "Urban pop. exposed to river flooding (% , 2025 proj.):\n1. \ud83c\udde7\ud83c\udde9 Dhaka: 34%\n2. \ud83c\uddfb\ud83c\uddf3 Ho Chi Minh: 29%\n3. \ud83c\udde8\ud83c\uddf3 Shanghai: 27%\n4. \ud83c\uddee\ud83c\uddf3 Kolkata: 24%\n5. \ud83c\uddf9\ud83c\udded Bangkok: 21%",
+        "type": "statistical",
+        "category": "urban areas exposed to river flooding",
+        "tweet_id": "2134546577595236620"
     }
 ]
