@@ -4839,7 +4839,7 @@
     "rain_mm": 46.25,
     "soil_moisture": 0.658,
     "raw_dynamic_score": 7.418,
-    "last_updated": "2026-02-13T12:44:42.816243Z",
+    "last_updated": "2026-12-21T10:07:46.947218Z",
     "last_tweeted_at": "2026-02-13T04:53:45.270375Z",
     "tweet_id": "2022172606548607475",
     "resolved": false
@@ -6264,7 +6264,7 @@
     "rain_mm": 40.38,
     "soil_moisture": 0.701,
     "raw_dynamic_score": 6.63,
-    "last_updated": "2026-03-04T09:38:59.846773Z",
+    "last_updated": "2026-12-21T10:07:46.947218Z",
     "last_tweeted_at": "2026-03-04T06:42:46.895036Z",
     "tweet_id": "2029085167692947746",
     "resolved": false
@@ -13847,16 +13847,16 @@
   "-4.6141,136.6768": {
     "country": "Indonesia",
     "name": "Timika",
-    "risk_level": "Medium",
-    "tweeted_level": "Medium",
+    "risk_level": "High",
+    "tweeted_level": "High",
     "latitude": -4.61407,
     "longitude": 136.67679,
-    "rain_mm": 45.94,
-    "soil_moisture": 0.683,
-    "raw_dynamic_score": 7.471,
-    "last_updated": "2026-06-26T02:47:07.959776Z",
-    "last_tweeted_at": "2026-05-14T17:06:02.761218Z",
-    "tweet_id": "2054971545055899836",
+    "rain_mm": 83.38,
+    "soil_moisture": 0.693,
+    "raw_dynamic_score": 13.634,
+    "last_updated": "2026-12-21T10:07:46.947218Z",
+    "last_tweeted_at": "2026-12-21T10:07:46.947218Z",
+    "tweet_id": "2134953994439049607",
     "resolved": false
   },
   "-3.0091,114.3876": {
@@ -50009,6 +50009,36 @@
     "last_updated": "2026-12-21T00:20:27.299939Z",
     "last_tweeted_at": "2026-12-20T21:06:32.474551Z",
     "tweet_id": "2134757392218763659",
+    "resolved": false
+  },
+  "-3.4345,104.2306": {
+    "country": "Indonesia",
+    "name": "Prabumulih",
+    "risk_level": "High",
+    "tweeted_level": "High",
+    "latitude": -3.43447,
+    "longitude": 104.23056,
+    "rain_mm": 82.25,
+    "soil_moisture": 0.734,
+    "raw_dynamic_score": 13.756,
+    "last_updated": "2026-12-21T10:07:46.947218Z",
+    "last_tweeted_at": "2026-12-21T10:07:46.947218Z",
+    "tweet_id": "2134954247225487633",
+    "resolved": false
+  },
+  "-7.1128,112.1635": {
+    "country": "Indonesia",
+    "name": "Babat",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -7.11282,
+    "longitude": 112.16354,
+    "rain_mm": 56.25,
+    "soil_moisture": 0.701,
+    "raw_dynamic_score": 9.239,
+    "last_updated": "2026-12-21T10:07:46.947218Z",
+    "last_tweeted_at": "2026-12-21T10:07:46.947218Z",
+    "tweet_id": "2134954499852603721",
     "resolved": false
   }
 }
