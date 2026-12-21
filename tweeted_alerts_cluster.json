@@ -13274,22 +13274,6 @@
     "tweet_id": "2052431306143727705",
     "resolved": false
   },
-  "-26.6703,-57.1407": {
-    "country": "Paraguay",
-    "name": "San Juan Bautista",
-    "risk_level": "None",
-    "tweeted_level": "None",
-    "latitude": -26.67028,
-    "longitude": -57.14073,
-    "rain_mm": 0.0,
-    "soil_moisture": 0.542,
-    "raw_dynamic_score": 0.0,
-    "last_updated": "2026-12-19T23:49:23.624324Z",
-    "last_tweeted_at": "2026-12-19T23:49:23.624324Z",
-    "tweet_id": "2134435982912983527",
-    "resolved": true,
-    "resolved_at": "2026-12-19T23:49:23.624324Z"
-  },
   "6.4414,100.1986": {
     "country": "Malaysia",
     "name": "Kangar",
@@ -50022,7 +50006,7 @@
     "rain_mm": 44.0,
     "soil_moisture": 0.679,
     "raw_dynamic_score": 7.138,
-    "last_updated": "2026-12-20T21:06:32.474551Z",
+    "last_updated": "2026-12-21T00:20:27.299939Z",
     "last_tweeted_at": "2026-12-20T21:06:32.474551Z",
     "tweet_id": "2134757392218763659",
     "resolved": false
