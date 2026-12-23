@@ -509,22 +509,6 @@
     "tweet_id": "2010439974840090650",
     "resolved": false
   },
-  "-9.1061,124.8925": {
-    "country": "Indonesia",
-    "name": "Atambua",
-    "risk_level": "Low",
-    "tweeted_level": "High",
-    "latitude": -9.10611,
-    "longitude": 124.8925,
-    "rain_mm": 6.94,
-    "soil_moisture": 0.506,
-    "raw_dynamic_score": 1.017,
-    "last_updated": "2026-12-22T09:56:47.276959Z",
-    "last_tweeted_at": "2026-12-22T02:44:56.135063Z",
-    "tweet_id": "2135205211266548080",
-    "resolved": true,
-    "resolved_at": "2026-12-22T02:44:56.135063Z"
-  },
   "-8.9917,125.2197": {
     "country": "Timor-Leste",
     "name": "Maliana",
@@ -1994,22 +1978,6 @@
     "last_tweeted_at": "2026-01-20T21:18:04.274322Z",
     "tweet_id": "2013722766428774420",
     "resolved": false
-  },
-  "-9.4283,119.2380": {
-    "country": "Indonesia",
-    "name": "Tambolaka",
-    "risk_level": "Low",
-    "tweeted_level": "High",
-    "latitude": -9.4283,
-    "longitude": 119.238,
-    "rain_mm": 4.0,
-    "soil_moisture": 0.519,
-    "raw_dynamic_score": 0.591,
-    "last_updated": "2026-12-22T09:56:47.276959Z",
-    "last_tweeted_at": "2026-12-22T02:44:56.135063Z",
-    "tweet_id": "2135205211266548080",
-    "resolved": true,
-    "resolved_at": "2026-12-22T02:44:56.135063Z"
   },
   "38.2699,16.2961": {
     "country": "Italy",
@@ -4291,22 +4259,6 @@
     "tweet_id": "2020519118819205325",
     "resolved": false
   },
-  "-8.3723,123.4180": {
-    "country": "Indonesia",
-    "name": "Lewoleba",
-    "risk_level": "Low",
-    "tweeted_level": "High",
-    "latitude": -8.3723,
-    "longitude": 123.418,
-    "rain_mm": 14.88,
-    "soil_moisture": 1.0,
-    "raw_dynamic_score": 2.845,
-    "last_updated": "2026-12-23T01:03:50.026971Z",
-    "last_tweeted_at": "2026-12-22T02:44:56.135063Z",
-    "tweet_id": "2135205211266548080",
-    "resolved": true,
-    "resolved_at": "2026-12-22T02:44:56.135063Z"
-  },
   "12.9739,123.9933": {
     "country": "Philippines",
     "name": "Sorsogon",
@@ -4966,22 +4918,6 @@
     "last_tweeted_at": "2026-02-13T21:35:18.911434Z",
     "tweet_id": "2022425159710446083",
     "resolved": false
-  },
-  "-10.1708,123.6069": {
-    "country": "Indonesia",
-    "name": "Kupang",
-    "risk_level": "Low",
-    "tweeted_level": "High",
-    "latitude": -10.17083,
-    "longitude": 123.60694,
-    "rain_mm": 7.5,
-    "soil_moisture": 1.0,
-    "raw_dynamic_score": 1.434,
-    "last_updated": "2026-12-22T09:56:47.276959Z",
-    "last_tweeted_at": "2026-12-22T02:44:56.135063Z",
-    "tweet_id": "2135205211266548080",
-    "resolved": true,
-    "resolved_at": "2026-12-22T02:44:56.135063Z"
   },
   "41.1850,16.6705": {
     "country": "Italy",
@@ -8263,7 +8199,7 @@
     "rain_mm": 52.75,
     "soil_moisture": 0.522,
     "raw_dynamic_score": 7.811,
-    "last_updated": "2026-12-23T01:03:50.026971Z",
+    "last_updated": "2026-12-23T09:49:32.660761Z",
     "last_tweeted_at": "2026-03-23T07:07:58.660398Z",
     "tweet_id": "2035976874955063423",
     "resolved": false
@@ -11338,7 +11274,7 @@
     "rain_mm": 41.38,
     "soil_moisture": 0.671,
     "raw_dynamic_score": 6.682,
-    "last_updated": "2026-12-23T01:03:50.026971Z",
+    "last_updated": "2026-12-23T09:49:32.660761Z",
     "last_tweeted_at": "2026-04-15T21:52:35.106267Z",
     "tweet_id": "2044534658927628361",
     "resolved": false
@@ -38864,7 +38800,7 @@
     "rain_mm": 53.81,
     "soil_moisture": 0.58,
     "raw_dynamic_score": 8.25,
-    "last_updated": "2026-10-09T22:16:39.129043Z",
+    "last_updated": "2026-12-23T09:49:32.660761Z",
     "last_tweeted_at": "2026-10-09T22:16:39.129043Z",
     "tweet_id": "2108683109495615722",
     "resolved": false
@@ -47704,26 +47640,6 @@
     "tweet_id": "2132768613656355005",
     "resolved": false
   },
-  "-8.6114,120.4644": {
-    "country": "Indonesia",
-    "name": "Ruteng",
-    "risk_level": "Low",
-    "tweeted_level": "High",
-    "latitude": -8.61139,
-    "longitude": 120.46444,
-    "rain_mm": 16.5,
-    "soil_moisture": 0.616,
-    "raw_dynamic_score": 2.583,
-    "last_updated": "2026-12-22T09:56:47.276959Z",
-    "last_tweeted_at": "2026-12-22T02:44:56.135063Z",
-    "tweet_id": "2135205211266548080",
-    "resolved": true,
-    "resolved_at": "2026-12-22T02:44:56.135063Z",
-    "pending_downgrade": true,
-    "pending_target_level": "Low",
-    "pending_set_at": "2026-12-22T09:56:47.276959Z",
-    "pending_is_region": true
-  },
   "-20.9628,-42.0408": {
     "country": "Brazil",
     "name": "Porciúncula",
@@ -49625,7 +49541,7 @@
     "rain_mm": 60.44,
     "soil_moisture": 0.416,
     "raw_dynamic_score": 8.369,
-    "last_updated": "2026-12-23T01:03:50.026971Z",
+    "last_updated": "2026-12-23T09:49:32.660761Z",
     "last_tweeted_at": "2026-12-22T18:46:42.083756Z",
     "tweet_id": "2135447245499863366",
     "resolved": false
@@ -49655,9 +49571,24 @@
     "rain_mm": 60.0,
     "soil_moisture": 0.722,
     "raw_dynamic_score": 9.97,
-    "last_updated": "2026-12-23T01:03:50.026971Z",
+    "last_updated": "2026-12-23T09:49:32.660761Z",
     "last_tweeted_at": "2026-12-23T01:03:50.026971Z",
     "tweet_id": "2135541891311505455",
+    "resolved": false
+  },
+  "30.7621,-86.5705": {
+    "country": "United States",
+    "name": "Crestview",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": 30.76213,
+    "longitude": -86.57051,
+    "rain_mm": 47.38,
+    "soil_moisture": 0.555,
+    "raw_dynamic_score": 7.158,
+    "last_updated": "2026-12-23T09:49:32.660761Z",
+    "last_tweeted_at": "2026-12-23T09:49:32.660761Z",
+    "tweet_id": "2135674195686359271",
     "resolved": false
   }
 }
