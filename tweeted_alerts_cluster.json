@@ -4301,7 +4301,7 @@
     "rain_mm": 14.88,
     "soil_moisture": 1.0,
     "raw_dynamic_score": 2.845,
-    "last_updated": "2026-12-22T09:56:47.276959Z",
+    "last_updated": "2026-12-23T01:03:50.026971Z",
     "last_tweeted_at": "2026-12-22T02:44:56.135063Z",
     "tweet_id": "2135205211266548080",
     "resolved": true,
@@ -5593,7 +5593,7 @@
     "rain_mm": 44.88,
     "soil_moisture": 0.627,
     "raw_dynamic_score": 7.072,
-    "last_updated": "2026-12-22T18:46:42.083756Z",
+    "last_updated": "2026-12-23T01:03:50.026971Z",
     "last_tweeted_at": "2026-02-19T09:42:02.919727Z",
     "tweet_id": "2024420748396532046",
     "resolved": false
@@ -8263,7 +8263,7 @@
     "rain_mm": 52.75,
     "soil_moisture": 0.522,
     "raw_dynamic_score": 7.811,
-    "last_updated": "2026-08-17T01:28:39.923827Z",
+    "last_updated": "2026-12-23T01:03:50.026971Z",
     "last_tweeted_at": "2026-03-23T07:07:58.660398Z",
     "tweet_id": "2035976874955063423",
     "resolved": false
@@ -11338,7 +11338,7 @@
     "rain_mm": 41.38,
     "soil_moisture": 0.671,
     "raw_dynamic_score": 6.682,
-    "last_updated": "2026-12-22T18:46:42.083756Z",
+    "last_updated": "2026-12-23T01:03:50.026971Z",
     "last_tweeted_at": "2026-04-15T21:52:35.106267Z",
     "tweet_id": "2044534658927628361",
     "resolved": false
@@ -11833,7 +11833,7 @@
     "rain_mm": 43.5,
     "soil_moisture": 1.0,
     "raw_dynamic_score": 8.319,
-    "last_updated": "2026-12-22T18:46:42.083756Z",
+    "last_updated": "2026-12-23T01:03:50.026971Z",
     "last_tweeted_at": "2026-04-21T19:09:26.640297Z",
     "tweet_id": "2046667680321560584",
     "resolved": false
@@ -49419,22 +49419,6 @@
     "tweet_id": "2134578903280726517",
     "resolved": false
   },
-  "-2.7249,18.1476": {
-    "country": "The Democratic Republic of the Congo",
-    "name": "Kutu",
-    "risk_level": "None",
-    "tweeted_level": "None",
-    "latitude": -2.7249,
-    "longitude": 18.14756,
-    "rain_mm": 0.0,
-    "soil_moisture": 0.469,
-    "raw_dynamic_score": 0.0,
-    "last_updated": "2026-12-21T20:52:23.548102Z",
-    "last_tweeted_at": "2026-12-21T20:52:23.548102Z",
-    "tweet_id": "2135116488914686015",
-    "resolved": true,
-    "resolved_at": "2026-12-21T20:52:23.548102Z"
-  },
   "44.8169,15.8708": {
     "country": "Bosnia and Herzegovina",
     "name": "Bihać",
@@ -49611,7 +49595,7 @@
     "rain_mm": 47.81,
     "soil_moisture": 0.728,
     "raw_dynamic_score": 7.97,
-    "last_updated": "2026-12-22T18:46:42.083756Z",
+    "last_updated": "2026-12-23T01:03:50.026971Z",
     "last_tweeted_at": "2026-12-22T18:46:42.083756Z",
     "tweet_id": "2135446992990146695",
     "resolved": false
@@ -49641,7 +49625,7 @@
     "rain_mm": 60.44,
     "soil_moisture": 0.416,
     "raw_dynamic_score": 8.369,
-    "last_updated": "2026-12-22T18:46:42.083756Z",
+    "last_updated": "2026-12-23T01:03:50.026971Z",
     "last_tweeted_at": "2026-12-22T18:46:42.083756Z",
     "tweet_id": "2135447245499863366",
     "resolved": false
@@ -49656,9 +49640,24 @@
     "rain_mm": 65.12,
     "soil_moisture": 0.521,
     "raw_dynamic_score": 9.637,
-    "last_updated": "2026-12-22T18:46:42.083756Z",
+    "last_updated": "2026-12-23T01:03:50.026971Z",
     "last_tweeted_at": "2026-12-22T18:46:42.083756Z",
     "tweet_id": "2135447497925710009",
+    "resolved": false
+  },
+  "-21.6969,-45.2533": {
+    "country": "Brazil",
+    "name": "Três Corações",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -21.69694,
+    "longitude": -45.25333,
+    "rain_mm": 60.0,
+    "soil_moisture": 0.722,
+    "raw_dynamic_score": 9.97,
+    "last_updated": "2026-12-23T01:03:50.026971Z",
+    "last_tweeted_at": "2026-12-23T01:03:50.026971Z",
+    "tweet_id": "2135541891311505455",
     "resolved": false
   }
 }
