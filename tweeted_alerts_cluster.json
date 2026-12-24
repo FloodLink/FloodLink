@@ -534,7 +534,7 @@
     "rain_mm": 43.25,
     "soil_moisture": 0.658,
     "raw_dynamic_score": 6.936,
-    "last_updated": "2026-11-26T11:58:13.824994Z",
+    "last_updated": "2026-12-24T01:09:56.787711Z",
     "last_tweeted_at": "2026-01-12T01:17:34.088172Z",
     "tweet_id": "2010521541419893179",
     "resolved": false
@@ -7839,7 +7839,7 @@
     "rain_mm": 57.19,
     "soil_moisture": 0.58,
     "raw_dynamic_score": 8.768,
-    "last_updated": "2026-03-21T12:38:08.071273Z",
+    "last_updated": "2026-12-24T01:09:56.787711Z",
     "last_tweeted_at": "2026-03-21T01:22:45.570565Z",
     "tweet_id": "2035165475261276659",
     "resolved": false
@@ -13089,7 +13089,7 @@
     "rain_mm": 40.56,
     "soil_moisture": 0.667,
     "raw_dynamic_score": 6.539,
-    "last_updated": "2026-12-22T09:56:47.276959Z",
+    "last_updated": "2026-12-24T01:09:56.787711Z",
     "last_tweeted_at": "2026-05-07T08:29:37.357196Z",
     "tweet_id": "2052304865968238797",
     "resolved": false
@@ -13783,22 +13783,6 @@
     "last_tweeted_at": "2026-05-14T13:59:12.070039Z",
     "tweet_id": "2054924784237170757",
     "resolved": false
-  },
-  "-4.6141,136.6768": {
-    "country": "Indonesia",
-    "name": "Timika",
-    "risk_level": "Low",
-    "tweeted_level": "Low",
-    "latitude": -4.61407,
-    "longitude": 136.67679,
-    "rain_mm": 0.56,
-    "soil_moisture": 0.57,
-    "raw_dynamic_score": 0.086,
-    "last_updated": "2026-12-22T18:46:42.083756Z",
-    "last_tweeted_at": "2026-12-22T18:46:42.083756Z",
-    "tweet_id": "2135447750812832121",
-    "resolved": true,
-    "resolved_at": "2026-12-22T18:46:42.083756Z"
   },
   "-3.0091,114.3876": {
     "country": "Indonesia",
@@ -47159,7 +47143,7 @@
     "rain_mm": 43.44,
     "soil_moisture": 0.541,
     "raw_dynamic_score": 6.507,
-    "last_updated": "2026-12-15T09:23:50.004580Z",
+    "last_updated": "2026-12-24T01:09:56.787711Z",
     "last_tweeted_at": "2026-12-06T22:21:07.116053Z",
     "tweet_id": "2129702977350889907",
     "resolved": false
@@ -49354,22 +49338,6 @@
     "tweet_id": "2134757392218763659",
     "resolved": false
   },
-  "-3.4345,104.2306": {
-    "country": "Indonesia",
-    "name": "Prabumulih",
-    "risk_level": "None",
-    "tweeted_level": "None",
-    "latitude": -3.43447,
-    "longitude": 104.23056,
-    "rain_mm": 0.0,
-    "soil_moisture": 0.646,
-    "raw_dynamic_score": 0.0,
-    "last_updated": "2026-12-22T18:46:42.083756Z",
-    "last_tweeted_at": "2026-12-22T18:46:42.083756Z",
-    "tweet_id": "2135448003704222202",
-    "resolved": true,
-    "resolved_at": "2026-12-22T18:46:42.083756Z"
-  },
   "-7.1128,112.1635": {
     "country": "Indonesia",
     "name": "Babat",
@@ -49395,7 +49363,7 @@
     "rain_mm": 50.0,
     "soil_moisture": 0.487,
     "raw_dynamic_score": 7.246,
-    "last_updated": "2026-12-22T02:44:56.135063Z",
+    "last_updated": "2026-12-24T01:09:56.787711Z",
     "last_tweeted_at": "2026-12-21T20:52:23.548102Z",
     "tweet_id": "2135116236186853456",
     "resolved": false
@@ -49605,9 +49573,39 @@
     "rain_mm": 50.75,
     "soil_moisture": 0.556,
     "raw_dynamic_score": 7.671,
-    "last_updated": "2026-12-23T18:43:18.839184Z",
+    "last_updated": "2026-12-24T01:09:56.787711Z",
     "last_tweeted_at": "2026-12-23T18:43:18.839184Z",
     "tweet_id": "2135808777194487903",
+    "resolved": false
+  },
+  "-33.5189,-53.3681": {
+    "country": "Brazil",
+    "name": "Santa Vitória do Palmar",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -33.51889,
+    "longitude": -53.36806,
+    "rain_mm": 58.25,
+    "soil_moisture": 0.608,
+    "raw_dynamic_score": 9.075,
+    "last_updated": "2026-12-24T01:09:56.787711Z",
+    "last_tweeted_at": "2026-12-24T01:09:56.787711Z",
+    "tweet_id": "2135905818339910128",
+    "resolved": false
+  },
+  "-5.1312,15.0541": {
+    "country": "The Democratic Republic of the Congo",
+    "name": "Inkisi",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -5.13122,
+    "longitude": 15.0541,
+    "rain_mm": 45.62,
+    "soil_moisture": 0.742,
+    "raw_dynamic_score": 7.664,
+    "last_updated": "2026-12-24T01:09:56.787711Z",
+    "last_tweeted_at": "2026-12-24T01:09:56.787711Z",
+    "tweet_id": "2135906071264870406",
     "resolved": false
   }
 }
