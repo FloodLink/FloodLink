@@ -8199,10 +8199,18 @@
     "rain_mm": 99.25,
     "soil_moisture": 0.639,
     "raw_dynamic_score": 15.747,
-    "last_updated": "2026-12-24T09:52:20.518485Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-12-24T09:52:20.518485Z",
     "tweet_id": "2136037775556088269",
-    "resolved": false
+    "resolved": false,
+    "pending_downgrade": true,
+    "pending_target_level": "None",
+    "pending_set_at": "2026-12-24T18:20:28.755657Z",
+    "pending_is_region": false,
+    "pending_observed_level": "None",
+    "pending_observed_rain_mm": 0.0,
+    "pending_observed_soil_moisture": 0.531,
+    "pending_observed_raw_dynamic_score": 0.0
   },
   "-30.9053,-55.5508": {
     "country": "Uruguay",
@@ -8229,7 +8237,7 @@
     "rain_mm": 55.44,
     "soil_moisture": 0.437,
     "raw_dynamic_score": 7.783,
-    "last_updated": "2026-07-19T10:31:47.166370Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-03-23T10:02:57.634658Z",
     "tweet_id": "2036021409068032304",
     "resolved": false
@@ -11274,7 +11282,7 @@
     "rain_mm": 41.38,
     "soil_moisture": 0.671,
     "raw_dynamic_score": 6.682,
-    "last_updated": "2026-12-24T09:52:20.518485Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-04-15T21:52:35.106267Z",
     "tweet_id": "2044534658927628361",
     "resolved": false
@@ -13104,7 +13112,7 @@
     "rain_mm": 42.69,
     "soil_moisture": 0.629,
     "raw_dynamic_score": 6.734,
-    "last_updated": "2026-12-24T09:52:20.518485Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-05-07T08:29:37.357196Z",
     "tweet_id": "2052305623371460929",
     "resolved": false
@@ -22719,7 +22727,7 @@
     "rain_mm": 58.94,
     "soil_moisture": 0.66,
     "raw_dynamic_score": 9.461,
-    "last_updated": "2026-11-27T03:34:25.424151Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-07-06T12:50:05.327027Z",
     "tweet_id": "2074114205674790997",
     "resolved": false
@@ -26604,7 +26612,7 @@
     "rain_mm": 42.94,
     "soil_moisture": 0.706,
     "raw_dynamic_score": 7.073,
-    "last_updated": "2026-11-27T03:34:25.424151Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-07-29T11:27:51.572588Z",
     "tweet_id": "2082428168963825885",
     "resolved": false
@@ -33429,7 +33437,7 @@
     "rain_mm": 47.62,
     "soil_moisture": 0.521,
     "raw_dynamic_score": 7.046,
-    "last_updated": "2026-09-13T18:02:29.608294Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-09-13T13:45:44.731052Z",
     "tweet_id": "2099133226862227780",
     "resolved": false
@@ -46438,7 +46446,7 @@
     "rain_mm": 58.0,
     "soil_moisture": 0.692,
     "raw_dynamic_score": 9.48,
-    "last_updated": "2026-11-28T01:05:14.494344Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-11-27T16:04:49.077835Z",
     "tweet_id": "2126347050488897591",
     "resolved": false
@@ -49483,11 +49491,15 @@
     "rain_mm": 2.69,
     "soil_moisture": 0.672,
     "raw_dynamic_score": 0.434,
-    "last_updated": "2026-12-24T09:52:20.518485Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-12-24T09:52:20.518485Z",
     "tweet_id": "2136037270176125218",
     "resolved": true,
-    "resolved_at": "2026-12-24T09:52:20.518485Z"
+    "resolved_at": "2026-12-24T09:52:20.518485Z",
+    "pending_downgrade": true,
+    "pending_target_level": "Low",
+    "pending_set_at": "2026-12-24T18:20:28.755657Z",
+    "pending_is_region": true
   },
   "-5.0060,119.5727": {
     "country": "Indonesia",
@@ -49499,7 +49511,7 @@
     "rain_mm": 3.31,
     "soil_moisture": 0.666,
     "raw_dynamic_score": 0.534,
-    "last_updated": "2026-12-24T09:52:20.518485Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-12-24T09:52:20.518485Z",
     "tweet_id": "2136037270176125218",
     "resolved": true,
@@ -49590,7 +49602,7 @@
     "rain_mm": 58.25,
     "soil_moisture": 0.608,
     "raw_dynamic_score": 9.075,
-    "last_updated": "2026-12-24T01:09:56.787711Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-12-24T01:09:56.787711Z",
     "tweet_id": "2135905818339910128",
     "resolved": false
@@ -49620,7 +49632,7 @@
     "rain_mm": 39.94,
     "soil_moisture": 0.743,
     "raw_dynamic_score": 6.71,
-    "last_updated": "2026-12-24T09:52:20.518485Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-12-24T09:52:20.518485Z",
     "tweet_id": "2136037270176125218",
     "resolved": false
@@ -49635,7 +49647,7 @@
     "rain_mm": 82.19,
     "soil_moisture": 0.748,
     "raw_dynamic_score": 13.85,
-    "last_updated": "2026-12-24T09:52:20.518485Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-12-24T09:52:20.518485Z",
     "tweet_id": "2136037270176125218",
     "resolved": false
@@ -49650,9 +49662,54 @@
     "rain_mm": 49.88,
     "soil_moisture": 0.406,
     "raw_dynamic_score": 6.864,
-    "last_updated": "2026-12-24T09:52:20.518485Z",
+    "last_updated": "2026-12-24T18:20:28.755657Z",
     "last_tweeted_at": "2026-12-24T09:52:20.518485Z",
     "tweet_id": "2136037522828382719",
+    "resolved": false
+  },
+  "-24.8065,-65.4200": {
+    "country": "Argentina",
+    "name": "Salta",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -24.80645,
+    "longitude": -65.41999,
+    "rain_mm": 66.44,
+    "soil_moisture": 0.452,
+    "raw_dynamic_score": 9.421,
+    "last_updated": "2026-12-24T18:20:28.755657Z",
+    "last_tweeted_at": "2026-12-24T18:20:28.755657Z",
+    "tweet_id": "2136165165036982646",
+    "resolved": false
+  },
+  "-2.1291,106.1138": {
+    "country": "Indonesia",
+    "name": "Pangkalpinang",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -2.12914,
+    "longitude": 106.11377,
+    "rain_mm": 43.44,
+    "soil_moisture": 0.554,
+    "raw_dynamic_score": 6.558,
+    "last_updated": "2026-12-24T18:20:28.755657Z",
+    "last_tweeted_at": "2026-12-24T18:20:28.755657Z",
+    "tweet_id": "2136165417504686404",
+    "resolved": false
+  },
+  "-2.0672,105.1623": {
+    "country": "Indonesia",
+    "name": "Muntok",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -2.06719,
+    "longitude": 105.16228,
+    "rain_mm": 61.94,
+    "soil_moisture": 0.615,
+    "raw_dynamic_score": 9.692,
+    "last_updated": "2026-12-24T18:20:28.755657Z",
+    "last_tweeted_at": "2026-12-24T18:20:28.755657Z",
+    "tweet_id": "2136165417504686404",
     "resolved": false
   }
 }
