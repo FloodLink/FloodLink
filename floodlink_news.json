@@ -3874,5 +3874,14 @@
         "tweet": "\ud83c\uddf3\ud83c\uddf1 Netherlands flood defenses total 3,650 km of dikes and levees as of 2026, protecting land below sea level where 9 million people live.",
         "type": "infrastructure",
         "tweet_id": "2136082000465596595"
+    },
+    {
+        "link": null,
+        "date": "2026-12-24",
+        "status": "posted",
+        "tweet": "1.81 billion people worldwide live in areas exposed to 1-in-100-year floods from extreme rainfall and storm surges, according to 2022 global analysis.",
+        "type": "statistical",
+        "category": "population living in floodplains",
+        "tweet_id": "2136179507048419519"
     }
 ]
