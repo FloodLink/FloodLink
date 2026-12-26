@@ -2649,7 +2649,7 @@
     "rain_mm": 51.62,
     "soil_moisture": 0.654,
     "raw_dynamic_score": 8.261,
-    "last_updated": "2026-12-26T00:59:29.893115Z",
+    "last_updated": "2026-12-26T09:24:56.952890Z",
     "last_tweeted_at": "2026-01-23T01:12:20.697464Z",
     "tweet_id": "2014506747650834627",
     "resolved": false
@@ -3414,7 +3414,7 @@
     "rain_mm": 47.12,
     "soil_moisture": 0.677,
     "raw_dynamic_score": 7.639,
-    "last_updated": "2026-12-20T21:06:32.474551Z",
+    "last_updated": "2026-12-26T09:24:56.952890Z",
     "last_tweeted_at": "2026-12-20T16:47:57.254023Z",
     "tweet_id": "2134692834586288590",
     "resolved": false
@@ -10974,7 +10974,7 @@
     "rain_mm": 36.69,
     "soil_moisture": 1.0,
     "raw_dynamic_score": 7.016,
-    "last_updated": "2026-07-04T19:09:44.348912Z",
+    "last_updated": "2026-12-26T09:24:56.952890Z",
     "last_tweeted_at": "2026-04-13T10:36:23.148282Z",
     "tweet_id": "2043639702238925196",
     "resolved": false
@@ -13104,7 +13104,7 @@
     "rain_mm": 42.69,
     "soil_moisture": 0.629,
     "raw_dynamic_score": 6.734,
-    "last_updated": "2026-12-26T00:59:29.893115Z",
+    "last_updated": "2026-12-26T09:24:56.952890Z",
     "last_tweeted_at": "2026-05-07T08:29:37.357196Z",
     "tweet_id": "2052305623371460929",
     "resolved": false
@@ -13164,18 +13164,18 @@
     "rain_mm": 88.75,
     "soil_moisture": 0.651,
     "raw_dynamic_score": 14.179,
-    "last_updated": "2026-12-26T00:59:29.893115Z",
+    "last_updated": "2026-12-26T09:24:56.952890Z",
     "last_tweeted_at": "2026-12-25T18:19:37.963254Z",
     "tweet_id": "2136527596418404752",
     "resolved": false,
     "pending_downgrade": true,
-    "pending_target_level": "Medium",
-    "pending_set_at": "2026-12-26T00:59:29.893115Z",
+    "pending_target_level": "None",
+    "pending_set_at": "2026-12-26T09:24:56.952890Z",
     "pending_is_region": false,
-    "pending_observed_level": "Medium",
-    "pending_observed_rain_mm": 48.88,
-    "pending_observed_soil_moisture": 0.664,
-    "pending_observed_raw_dynamic_score": 7.865
+    "pending_observed_level": "None",
+    "pending_observed_rain_mm": 0.0,
+    "pending_observed_soil_moisture": 0.612,
+    "pending_observed_raw_dynamic_score": 0.0
   },
   "21.3996,105.2222": {
     "country": "Viet Nam",
@@ -46372,22 +46372,6 @@
     "tweet_id": "2126346797643637099",
     "resolved": false
   },
-  "-2.9167,104.7458": {
-    "country": "Indonesia",
-    "name": "Palembang",
-    "risk_level": "Low",
-    "tweeted_level": "Low",
-    "latitude": -2.91673,
-    "longitude": 104.7458,
-    "rain_mm": 1.38,
-    "soil_moisture": 0.669,
-    "raw_dynamic_score": 0.222,
-    "last_updated": "2026-12-25T01:11:11.049759Z",
-    "last_tweeted_at": "2026-12-25T01:11:11.049759Z",
-    "tweet_id": "2136268515351109843",
-    "resolved": true,
-    "resolved_at": "2026-12-25T01:11:11.049759Z"
-  },
   "-3.2525,104.6756": {
     "country": "Indonesia",
     "name": "Indralaya",
@@ -48199,7 +48183,7 @@
     "rain_mm": 55.75,
     "soil_moisture": 0.717,
     "raw_dynamic_score": 9.24,
-    "last_updated": "2026-12-19T16:30:05.835091Z",
+    "last_updated": "2026-12-26T09:24:56.952890Z",
     "last_tweeted_at": "2026-12-19T11:35:03.870238Z",
     "tweet_id": "2134251456371032528",
     "resolved": false
@@ -49654,14 +49638,10 @@
     "rain_mm": 78.56,
     "soil_moisture": 0.707,
     "raw_dynamic_score": 12.95,
-    "last_updated": "2026-12-25T18:19:37.963254Z",
+    "last_updated": "2026-12-26T09:24:56.952890Z",
     "last_tweeted_at": "2026-12-25T09:51:46.039265Z",
     "tweet_id": "2136400016784703944",
-    "resolved": false,
-    "pending_downgrade": true,
-    "pending_target_level": "Low",
-    "pending_set_at": "2026-12-25T18:19:37.963254Z",
-    "pending_is_region": true
+    "resolved": false
   },
   "-1.8162,-80.2343": {
     "country": "Ecuador",
@@ -49733,7 +49713,7 @@
     "rain_mm": 51.94,
     "soil_moisture": 0.551,
     "raw_dynamic_score": 7.826,
-    "last_updated": "2026-12-26T00:59:29.893115Z",
+    "last_updated": "2026-12-26T09:24:56.952890Z",
     "last_tweeted_at": "2026-12-26T00:59:29.893115Z",
     "tweet_id": "2136627962787275007",
     "resolved": false
@@ -49748,9 +49728,24 @@
     "rain_mm": 71.44,
     "soil_moisture": 0.594,
     "raw_dynamic_score": 11.042,
-    "last_updated": "2026-12-26T00:59:29.893115Z",
+    "last_updated": "2026-12-26T09:24:56.952890Z",
     "last_tweeted_at": "2026-12-26T00:59:29.893115Z",
     "tweet_id": "2136628215284400181",
+    "resolved": false
+  },
+  "6.6858,80.4036": {
+    "country": "Sri Lanka",
+    "name": "Ratnapura",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": 6.6858,
+    "longitude": 80.4036,
+    "rain_mm": 65.5,
+    "soil_moisture": 0.673,
+    "raw_dynamic_score": 10.591,
+    "last_updated": "2026-12-26T09:24:56.952890Z",
+    "last_tweeted_at": "2026-12-26T09:24:56.952890Z",
+    "tweet_id": "2136755160198078809",
     "resolved": false
   }
 }
