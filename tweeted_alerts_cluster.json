@@ -2649,7 +2649,7 @@
     "rain_mm": 51.62,
     "soil_moisture": 0.654,
     "raw_dynamic_score": 8.261,
-    "last_updated": "2026-04-07T13:09:57.082563Z",
+    "last_updated": "2026-12-26T00:59:29.893115Z",
     "last_tweeted_at": "2026-01-23T01:12:20.697464Z",
     "tweet_id": "2014506747650834627",
     "resolved": false
@@ -8199,7 +8199,7 @@
     "rain_mm": 71.94,
     "soil_moisture": 0.652,
     "raw_dynamic_score": 11.499,
-    "last_updated": "2026-12-25T18:19:37.963254Z",
+    "last_updated": "2026-12-26T00:59:29.893115Z",
     "last_tweeted_at": "2026-12-25T18:19:37.963254Z",
     "tweet_id": "2136527849494307101",
     "resolved": false
@@ -13104,7 +13104,7 @@
     "rain_mm": 42.69,
     "soil_moisture": 0.629,
     "raw_dynamic_score": 6.734,
-    "last_updated": "2026-12-24T18:20:28.755657Z",
+    "last_updated": "2026-12-26T00:59:29.893115Z",
     "last_tweeted_at": "2026-05-07T08:29:37.357196Z",
     "tweet_id": "2052305623371460929",
     "resolved": false
@@ -13164,10 +13164,18 @@
     "rain_mm": 88.75,
     "soil_moisture": 0.651,
     "raw_dynamic_score": 14.179,
-    "last_updated": "2026-12-25T18:19:37.963254Z",
+    "last_updated": "2026-12-26T00:59:29.893115Z",
     "last_tweeted_at": "2026-12-25T18:19:37.963254Z",
     "tweet_id": "2136527596418404752",
-    "resolved": false
+    "resolved": false,
+    "pending_downgrade": true,
+    "pending_target_level": "Medium",
+    "pending_set_at": "2026-12-26T00:59:29.893115Z",
+    "pending_is_region": false,
+    "pending_observed_level": "Medium",
+    "pending_observed_rain_mm": 48.88,
+    "pending_observed_soil_moisture": 0.664,
+    "pending_observed_raw_dynamic_score": 7.865
   },
   "21.3996,105.2222": {
     "country": "Viet Nam",
@@ -49496,7 +49504,7 @@
     "rain_mm": 58.25,
     "soil_moisture": 0.608,
     "raw_dynamic_score": 9.075,
-    "last_updated": "2026-12-24T18:20:28.755657Z",
+    "last_updated": "2026-12-26T00:59:29.893115Z",
     "last_tweeted_at": "2026-12-24T01:09:56.787711Z",
     "tweet_id": "2135905818339910128",
     "resolved": false
@@ -49710,9 +49718,39 @@
     "rain_mm": 51.38,
     "soil_moisture": 1.0,
     "raw_dynamic_score": 9.825,
-    "last_updated": "2026-12-25T18:19:37.963254Z",
+    "last_updated": "2026-12-26T00:59:29.893115Z",
     "last_tweeted_at": "2026-12-25T18:19:37.963254Z",
     "tweet_id": "2136527343602573743",
+    "resolved": false
+  },
+  "-32.4846,-58.2322": {
+    "country": "Argentina",
+    "name": "Concepción del Uruguay",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -32.48463,
+    "longitude": -58.23217,
+    "rain_mm": 51.94,
+    "soil_moisture": 0.551,
+    "raw_dynamic_score": 7.826,
+    "last_updated": "2026-12-26T00:59:29.893115Z",
+    "last_tweeted_at": "2026-12-26T00:59:29.893115Z",
+    "tweet_id": "2136627962787275007",
+    "resolved": false
+  },
+  "-34.4800,-54.3306": {
+    "country": "Uruguay",
+    "name": "Rocha",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -34.47995,
+    "longitude": -54.33064,
+    "rain_mm": 71.44,
+    "soil_moisture": 0.594,
+    "raw_dynamic_score": 11.042,
+    "last_updated": "2026-12-26T00:59:29.893115Z",
+    "last_tweeted_at": "2026-12-26T00:59:29.893115Z",
+    "tweet_id": "2136628215284400181",
     "resolved": false
   }
 }
