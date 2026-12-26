@@ -1,347 +1,5 @@
 [
     {
-        "link": null,
-        "date": "2026-11-26",
-        "status": "posted",
-        "tweet": "\ud83c\uddee\ud83c\uddf3 Mumbai recorded a 35% rise in extreme 24-hour rainfall intensity since 2020. In 2025, one event dropped 320 mm in a day, flooding 1.2 million residents.",
-        "type": "statistical",
-        "category": "extreme rainfall trends in major cities",
-        "tweet_id": "2125789947789472193"
-    },
-    {
-        "link": null,
-        "date": "2026-11-26",
-        "status": "posted",
-        "tweet": "2020-2025 flood losses (USD bn):\n1. \ud83c\uddfa\ud83c\uddf8 US: 108\n2. \ud83c\udde8\ud83c\uddf3 China: 91\n3. \ud83c\udde9\ud83c\uddea Germany: 47\n4. \ud83c\uddf5\ud83c\uddf0 Pakistan: 38\n5. \ud83c\uddee\ud83c\uddf3 India: 31",
-        "type": "statistical",
-        "category": "economic losses from floods and flash floods",
-        "tweet_id": "2125941056998908293"
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IaDhBU2hLTHlvTWlwY3N0Q1NPYS12RjduQ0hTRy1vcWktNG5lcFBlS2ZGZXlzZEMxdk9FUTEwSkVLSmpiVDR4TXk2ZDRSd3pCWmxJeUpJb1RGNmoyZUhmdG91UmMtTkdWSHZHT3dJR0pfTmZqbk1MLVRR?oc=5",
-        "date": "2026-11-26",
-        "title": "UPDATE: Coastal flood warning active for Lowlands of Western Whatcom County until Thursday midday - Tacoma News Tribune",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9IaDhBU2hLTHlvTWlwY3N0Q1NPYS12RjduQ0hTRy1vcWktNG5lcFBlS2ZGZXlzZEMxdk9FUTEwSkVLSmpiVDR4TXk2ZDRSd3pCWmxJeUpJb1RGNmoyZUhmdG91UmMtTkdWSHZHT3dJR0pfTmZqbk1MLVRR?oc=5\" target=\"_blank\">UPDATE: Coastal flood warning active for Lowlands of Western Whatcom County until Thursday midday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tacoma News Tribune</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ1daLWJCU3dFcTdtM09saUgwaC1zN0tEamZLMFIyS1R0ZUEzODZscHhMcWpzMmUtcEFoWE1mYmtjbTZYbGhXeVVwRHRpWC1ZamQtX1QzeERYbzdqVVE3eXFlQnpETHVGM19jMVJvZTV0NEU1ejFXdEc4bEM2VFFHaWlhcGg?oc=5",
-        "date": "2026-11-26",
-        "title": "Thanksgiving storm brings heavy rain, strong winds, coastal flooding to New York area - CBS News",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ1daLWJCU3dFcTdtM09saUgwaC1zN0tEamZLMFIyS1R0ZUEzODZscHhMcWpzMmUtcEFoWE1mYmtjbTZYbGhXeVVwRHRpWC1ZamQtX1QzeERYbzdqVVE3eXFlQnpETHVGM19jMVJvZTV0NEU1ejFXdEc4bEM2VFFHaWlhcGg?oc=5\" target=\"_blank\">Thanksgiving storm brings heavy rain, strong winds, coastal flooding to New York area</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
-        "similarity_excluded": "No",
-        "score": 6,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aeFluQTQ1cmpXRUdkUE51c1ljdmRvaWVmRGJxcGVjZVUtc3FWMm5rZVdvV2xjQXhSdFlKMGpta0RERTg3SG1vRjk5YjNFVk5hNEIwMjFwTE84aEszZHFNR1dDSjQ2YTIza1BGejVYUmtsYkhIMk1Ea0NnYUdjZw?oc=5",
-        "date": "2026-11-26",
-        "title": "UPDATE: Jones County placed under a flood warning until further notice - Charlotte Observer",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5aeFluQTQ1cmpXRUdkUE51c1ljdmRvaWVmRGJxcGVjZVUtc3FWMm5rZVdvV2xjQXhSdFlKMGpta0RERTg3SG1vRjk5YjNFVk5hNEIwMjFwTE84aEszZHFNR1dDSjQ2YTIza1BGejVYUmtsYkhIMk1Ea0NnYUdjZw?oc=5\" target=\"_blank\">UPDATE: Jones County placed under a flood warning until further notice</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Charlotte Observer</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VWlNvNWJKbnJ2dW1rcUR2WEVENVppeHlRbW1NZUExbi1QeDRKQXRFbGYzLXdWeXdybG83ZEdHb0g1OF9CQWNVNDN0VjhwRVJXdEFqUzFUc1ZNOFNzLXJLZ3pubEdFclRfbXVVVnl5Znp1dVVrbnd2SjA5Ulhjdw?oc=5",
-        "date": "2026-11-26",
-        "title": "UPDATE: Flood warning issued for Pitt County until further notice, says the NWS - Charlotte Observer",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5VWlNvNWJKbnJ2dW1rcUR2WEVENVppeHlRbW1NZUExbi1QeDRKQXRFbGYzLXdWeXdybG83ZEdHb0g1OF9CQWNVNDN0VjhwRVJXdEFqUzFUc1ZNOFNzLXJLZ3pubEdFclRfbXVVVnl5Znp1dVVrbnd2SjA5Ulhjdw?oc=5\" target=\"_blank\">UPDATE: Flood warning issued for Pitt County until further notice, says the NWS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Charlotte Observer</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdThVRjRkV2VPM1kxVmU3Y2RPdThKMndlRDNQdEJXeGxXVVhzMXFlcFBxR0pjczVfSGowN1c4ekpINmZkM3o3ZUdfb3BzX0JwdGZIcDdEdXN3ajBPaERmUkZEUHJ6UEJZSDBkN2szMXgzWi1oWU5oZnRwSmtkMF81NnZvV2E5cHJLVmxBUFpHaFFud9IBlwFBVV95cUxNUFg1VlpaRWdYTFVNdlNfSlVaaTY3MXFjQlF3UC1lQWNkb0NKRTJ4ZTF5VU1NNjJlWVRabkhQZFAtdjBmbncwTVV4RTVodnc4Wm9pM1ptOE84bG1oSzk2WnJ4SkhLc09wVTRGRERLZ3pnWEdMV2ZtdFFTOVdNaXJHckZQUXNyc09IOWEzZ3F2b0w2MlhqTDdv?oc=5",
-        "date": "2026-11-26",
-        "title": "Jersey Shore flooding: Water covers roads in Sea Isle City, Manasquan - ABC7 New York",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQdThVRjRkV2VPM1kxVmU3Y2RPdThKMndlRDNQdEJXeGxXVVhzMXFlcFBxR0pjczVfSGowN1c4ekpINmZkM3o3ZUdfb3BzX0JwdGZIcDdEdXN3ajBPaERmUkZEUHJ6UEJZSDBkN2szMXgzWi1oWU5oZnRwSmtkMF81NnZvV2E5cHJLVmxBUFpHaFFud9IBlwFBVV95cUxNUFg1VlpaRWdYTFVNdlNfSlVaaTY3MXFjQlF3UC1lQWNkb0NKRTJ4ZTF5VU1NNjJlWVRabkhQZFAtdjBmbncwTVV4RTVodnc4Wm9pM1ptOE84bG1oSzk2WnJ4SkhLc09wVTRGRERLZ3pnWEdMV2ZtdFFTOVdNaXJHckZQUXNyc09IOWEzZ3F2b0w2MlhqTDdv?oc=5\" target=\"_blank\">Jersey Shore flooding: Water covers roads in Sea Isle City, Manasquan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 New York</font>",
-        "similarity_excluded": "No",
-        "score": 6,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHlrTWFEUHJWcS1VQTA1NkFzU3BaNlFDcmRvVFFwWUVSSHprNDd0TmRCSEIybFBISTZnUnpxcFJwemlVbmt3dWNYTkQ4dW1XWmxUNjlvem1PQk1IRzhVdkdCWkRwaGpNRkotdllreGtWU0Q1SDlqVjZ4NU9FRGFyRU51M0xoTUJiNWxWQ3J1Qlc4djl0?oc=5",
-        "date": "2026-11-26",
-        "title": "Delta under a flood warning until Thursday evening - The Mercury News",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHlrTWFEUHJWcS1VQTA1NkFzU3BaNlFDcmRvVFFwWUVSSHprNDd0TmRCSEIybFBISTZnUnpxcFJwemlVbmt3dWNYTkQ4dW1XWmxUNjlvem1PQk1IRzhVdkdCWkRwaGpNRkotdllreGtWU0Q1SDlqVjZ4NU9FRGFyRU51M0xoTUJiNWxWQ3J1Qlc4djl0?oc=5\" target=\"_blank\">Delta under a flood warning until Thursday evening</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Mercury News</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnVWOE1PeVdjME5ub0htYzI0bnFGSjBleUczSkNtdFZlRmp0TXRYNzlxWEFxZ1dKSVM2MXRGX2JucDFaeldGdHVKWEFCMGZGd3RLN3BLVjAyS1AxMG9GWlI2NVdhMXl5cUNWbVlFamUxWG11WjBDdWplVE5oNElwRThQUXNLV3JiaVJtNGJiaWRCRVE2R0F5c2V0MzNIY0NRd2hCaUtUWmRHWmhQRDYxOHRB?oc=5",
-        "date": "2026-11-26",
-        "title": "Hudson Valley under a flood advisory until Friday afternoon - Syracuse.com",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnVWOE1PeVdjME5ub0htYzI0bnFGSjBleUczSkNtdFZlRmp0TXRYNzlxWEFxZ1dKSVM2MXRGX2JucDFaeldGdHVKWEFCMGZGd3RLN3BLVjAyS1AxMG9GWlI2NVdhMXl5cUNWbVlFamUxWG11WjBDdWplVE5oNElwRThQUXNLV3JiaVJtNGJiaWRCRVE2R0F5c2V0MzNIY0NRd2hCaUtUWmRHWmhQRDYxOHRB?oc=5\" target=\"_blank\">Hudson Valley under a flood advisory until Friday afternoon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Syracuse.com</font>",
-        "similarity_excluded": "No",
-        "score": 7,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejd0QXBxaGlFZDQ2cFZHbUQ4THRfRFZVd1RZNE1EYW1FNlhTT1doT05ic0phNWZ4eVlOOVl4Y1RuOGtreUVhbldhUmkxUlowc2RTbC1XUTZyQzBxZUNzQjdrbVhRMXA2Vm9naEpUM2wxRFkwQUxrbENKLTFlSHJzWjlpZ3V4SEk?oc=5",
-        "date": "2026-11-26",
-        "title": "Coastal flood warning for Huntington Beach through Friday - FOX 11 Los Angeles",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPejd0QXBxaGlFZDQ2cFZHbUQ4THRfRFZVd1RZNE1EYW1FNlhTT1doT05ic0phNWZ4eVlOOVl4Y1RuOGtreUVhbldhUmkxUlowc2RTbC1XUTZyQzBxZUNzQjdrbVhRMXA2Vm9naEpUM2wxRFkwQUxrbENKLTFlSHJzWjlpZ3V4SEk?oc=5\" target=\"_blank\">Coastal flood warning for Huntington Beach through Friday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 11 Los Angeles</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aQ0NIVjN2YVFwa1RhRGVieWI1c2VWMko2YlV6dG5GNjZlTFZwaHpNRnFZVVc5ejhZY3FoWlQ0WlMxQ0lINTdZcnkxb0szRGRfN3VRUGNOX1ZKc2VoRGfSAWNBVV95cUxQQkZva2wxS1cyM21KVnV6R0M5Y29mSzdwRU9TUkVnMktpanE3RTAzMTRSMTY3WXlIeFFTOXJ5QkJ6Yk1qR1RveGRabGozSFB1cHN0dnFPSWp4eFhxQmI4aDFOQjQ?oc=5",
-        "date": "2026-11-26",
-        "title": "NYC Thanksgiving storm forecast: 60 mph gusts, heavy rain and coastal flooding - FOX 5 New York",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aQ0NIVjN2YVFwa1RhRGVieWI1c2VWMko2YlV6dG5GNjZlTFZwaHpNRnFZVVc5ejhZY3FoWlQ0WlMxQ0lINTdZcnkxb0szRGRfN3VRUGNOX1ZKc2VoRGfSAWNBVV95cUxQQkZva2wxS1cyM21KVnV6R0M5Y29mSzdwRU9TUkVnMktpanE3RTAzMTRSMTY3WXlIeFFTOXJ5QkJ6Yk1qR1RveGRabGozSFB1cHN0dnFPSWp4eFhxQmI4aDFOQjQ?oc=5\" target=\"_blank\">NYC Thanksgiving storm forecast: 60 mph gusts, heavy rain and coastal flooding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 5 New York</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVV91OWdaQ1cwTHRxZU5wdzBlZjViam1uYmV3Wmd1bTV1QjJlS2dXLW1STjA1WTFUWElVdlNpMDF1Tk5BZmY4MTN4WVU1UHoyN1NoNUxZdXVkdzFzRVFpZWNfVzl3TW9iRTJNU2xaS3J1SWQ1OGpxV3NwdFhHOU1iSUtYWG9tYlZVX2lVR21yWFZIS1NkQWxOODVlS2dNalRwR01JbUZ0NmhKNVpLMkJHYTZmb1IyVkZaSHZGUEdOZzNlcDQ?oc=5",
-        "date": "2026-11-26",
-        "title": "Flight delays, flooding and outages grow as storm batters East Coast - The Washington Post",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVV91OWdaQ1cwTHRxZU5wdzBlZjViam1uYmV3Wmd1bTV1QjJlS2dXLW1STjA1WTFUWElVdlNpMDF1Tk5BZmY4MTN4WVU1UHoyN1NoNUxZdXVkdzFzRVFpZWNfVzl3TW9iRTJNU2xaS3J1SWQ1OGpxV3NwdFhHOU1iSUtYWG9tYlZVX2lVR21yWFZIS1NkQWxOODVlS2dNalRwR01JbUZ0NmhKNVpLMkJHYTZmb1IyVkZaSHZGUEdOZzNlcDQ?oc=5\" target=\"_blank\">Flight delays, flooding and outages grow as storm batters East Coast</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Washington Post</font>",
-        "similarity_excluded": "No",
-        "score": 5,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ0JRazctR21HZWMzNXdFeFRoVEtRQWNmWGtiWGVjSGFYTDNnNl9ZR0hKWlhGSlBuM25LQWNVNnBVWDF1UXpRZnNPSFBzMWh1QW1QNlk4b0RBc1F3WFIxYlVZUkRyaGMzZXFlUGhtY1plNHhFQV93eG1CdVk1Sm9mR2s4b1ItR0xwQXR1TkVXSzZmUDFORjFNQTRTX2dySG9QRUUxZTdDTk5KeFZxNi1HVHlfRW1RZ0p5cWVnQkNUaWNvUndPZWhjZU5SNDhrZ0ZCWW1kSmJxMjJyN2RVaW9WcVdwLWh2b0RMWlBz?oc=5",
-        "date": "2026-11-26",
-        "title": "St. Mary's County opens shelters due to potential tidal flooding on Thanksgiving - WUSA9",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ0JRazctR21HZWMzNXdFeFRoVEtRQWNmWGtiWGVjSGFYTDNnNl9ZR0hKWlhGSlBuM25LQWNVNnBVWDF1UXpRZnNPSFBzMWh1QW1QNlk4b0RBc1F3WFIxYlVZUkRyaGMzZXFlUGhtY1plNHhFQV93eG1CdVk1Sm9mR2s4b1ItR0xwQXR1TkVXSzZmUDFORjFNQTRTX2dySG9QRUUxZTdDTk5KeFZxNi1HVHlfRW1RZ0p5cWVnQkNUaWNvUndPZWhjZU5SNDhrZ0ZCWW1kSmJxMjJyN2RVaW9WcVdwLWh2b0RMWlBz?oc=5\" target=\"_blank\">St. Mary's County opens shelters due to potential tidal flooding on Thanksgiving</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WUSA9</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0JmLW9uRGEzTVJpdHQ3Z2hxRy1VX0VDZWxUVjZSSGdXbEM0aHhsZDM0eGNzUW92OHNjMm9WR3dRd0tTYnNkQ0xxWHJSVGxiQldJQ1dTY2hraU9zM0hNekk3OTJrUTVGR0lkdm4wU1BTbUo5ZWJOTkFmeHBZSnMzZk9WWjBqY052OWI4ZlVKbklQaGY4ZUo4?oc=5",
-        "date": "2026-11-26",
-        "title": "Flood warning issued for parts of Mid-Hudson Valley - Daily Freeman",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0JmLW9uRGEzTVJpdHQ3Z2hxRy1VX0VDZWxUVjZSSGdXbEM0aHhsZDM0eGNzUW92OHNjMm9WR3dRd0tTYnNkQ0xxWHJSVGxiQldJQ1dTY2hraU9zM0hNekk3OTJrUTVGR0lkdm4wU1BTbUo5ZWJOTkFmeHBZSnMzZk9WWjBqY052OWI4ZlVKbklQaGY4ZUo4?oc=5\" target=\"_blank\">Flood warning issued for parts of Mid-Hudson Valley</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Freeman</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN3pBRnhUUUxiYzN4RGM4bDBHWnlhTFFJU1dZaTduU1pFRFN3VXJ6RFJoZkpwYTZEQ2xIWWFUTUYzb0xqMTZ2RTBuMEpqN1RVc29EYjV1eFR2WV9vUENTVl9ib1Jjc2hjV0NZSnJyQ2lQWkRxdmwzOXV6RE1fUW53cDB5bE1oSDFrVEs5SmxhSDlmcktVWlJraUVTdUVfRENqeUthX0x3VlY0Q08wdHlQbElCQVJKYVBzUzRVRmdlT2Z3VnZ1bmNwRjlpQjlhcDNoc213?oc=5",
-        "date": "2026-11-26",
-        "title": "Thanksgiving storm floods Route 1 as Delaware winds intensify - Delawareonline.com",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN3pBRnhUUUxiYzN4RGM4bDBHWnlhTFFJU1dZaTduU1pFRFN3VXJ6RFJoZkpwYTZEQ2xIWWFUTUYzb0xqMTZ2RTBuMEpqN1RVc29EYjV1eFR2WV9vUENTVl9ib1Jjc2hjV0NZSnJyQ2lQWkRxdmwzOXV6RE1fUW53cDB5bE1oSDFrVEs5SmxhSDlmcktVWlJraUVTdUVfRENqeUthX0x3VlY0Q08wdHlQbElCQVJKYVBzUzRVRmdlT2Z3VnZ1bmNwRjlpQjlhcDNoc213?oc=5\" target=\"_blank\">Thanksgiving storm floods Route 1 as Delaware winds intensify</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Delawareonline.com</font>",
-        "similarity_excluded": "No",
-        "score": 6,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRnhDM1BKUFpiXzJ4Z2JHZTlTd0F6OVJCeFpFM0RmRjJ2QlZmemZ6cmNJUDFoU1lDYjNha3piMXZIT3NCTFZHODdiZkxmRmUyX0ZlSDFmNGcwd0xvcl90WjZhdVZCVWx6bjdxU0NCYmRZWjk3NTlPS2dPTTcwYV9nVHNYeklqYUM2a19DcWMwM0xoNGppSnBfa2Ztay1aZ9IBrwFBVV95cUxNS2gtNTBPT3VuR24wU09EVFQxMVJWUzdLd205LVVGdXVDbElkVUJKNmR3TXU4cll2eFh3dm81cHk1VDdvYUdfdEs0U2w5b1h3ZDNxVHRiYi1uLXZPcTBmMVFNQWRsRW1VcGxFRl9ma2s3aHZMXy1BdUxmM1pCNUd6eHpYcER0OHM1dFlJS1Mtb1VOa1BlVUc3cUZzdG9scmlVWl92bEU2VUVHeU54ODl3?oc=5",
-        "date": "2026-11-26",
-        "title": "Thanksgiving King Tides Threaten CA Coastal Communities, Prompting Road And Pier Closures - Patch",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNRnhDM1BKUFpiXzJ4Z2JHZTlTd0F6OVJCeFpFM0RmRjJ2QlZmemZ6cmNJUDFoU1lDYjNha3piMXZIT3NCTFZHODdiZkxmRmUyX0ZlSDFmNGcwd0xvcl90WjZhdVZCVWx6bjdxU0NCYmRZWjk3NTlPS2dPTTcwYV9nVHNYeklqYUM2a19DcWMwM0xoNGppSnBfa2Ztay1aZ9IBrwFBVV95cUxNS2gtNTBPT3VuR24wU09EVFQxMVJWUzdLd205LVVGdXVDbElkVUJKNmR3TXU4cll2eFh3dm81cHk1VDdvYUdfdEs0U2w5b1h3ZDNxVHRiYi1uLXZPcTBmMVFNQWRsRW1VcGxFRl9ma2s3aHZMXy1BdUxmM1pCNUd6eHpYcER0OHM1dFlJS1Mtb1VOa1BlVUc3cUZzdG9scmlVWl92bEU2VUVHeU54ODl3?oc=5\" target=\"_blank\">Thanksgiving King Tides Threaten CA Coastal Communities, Prompting Road And Pier Closures</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Patch</font>",
-        "similarity_excluded": "No",
-        "score": 5,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPREtKSXdfV21RZk1YTWpYdmgxWjV6NnNKNW9FQ0N2LVZuR0VWOGo2RjJrZVlabzdjRGRBaHVDVnZMbHVXeVRmT2RfRi1OdjMtM2ZISnBpWWpqZi1lT1JlMkFFSURPWEVKdHh1bFdNbWhtbGhsOWpHNzBDcFBPWXhYa05lcXdzLVBsOUg4ZHg4Mjl4V0FtMzlsUXQ4MUNvTmN3ZHc?oc=5",
-        "date": "2026-11-26",
-        "title": "King Tides Whip Up Waves, Flood Risk Along SoCal Coast - MyNewsLA.com",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPREtKSXdfV21RZk1YTWpYdmgxWjV6NnNKNW9FQ0N2LVZuR0VWOGo2RjJrZVlabzdjRGRBaHVDVnZMbHVXeVRmT2RfRi1OdjMtM2ZISnBpWWpqZi1lT1JlMkFFSURPWEVKdHh1bFdNbWhtbGhsOWpHNzBDcFBPWXhYa05lcXdzLVBsOUg4ZHg4Mjl4V0FtMzlsUXQ4MUNvTmN3ZHc?oc=5\" target=\"_blank\">King Tides Whip Up Waves, Flood Risk Along SoCal Coast</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MyNewsLA.com</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMjZJRGtpTGVqZ0ExVnFkRGp1Z3pUd3BUWndDclhmejJnVXc0eThlNFRkdkl5RXBMM2pqcmhGUzdWaXFGSDZpdmRuUHJIY2lDMFo5TkZWSkM2eFFtVTZaMzdCRHc0bGdDdUdyZ0ZEVzVJZjMzVXB5cElud1ZzTldnT20yV0phM3RP?oc=5",
-        "date": "2026-11-26",
-        "title": "Thanksgiving storm damages, power outages: What we know - FOX 5 New York",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMjZJRGtpTGVqZ0ExVnFkRGp1Z3pUd3BUWndDclhmejJnVXc0eThlNFRkdkl5RXBMM2pqcmhGUzdWaXFGSDZpdmRuUHJIY2lDMFo5TkZWSkM2eFFtVTZaMzdCRHc0bGdDdUdyZ0ZEVzVJZjMzVXB5cElud1ZzTldnT20yV0phM3RP?oc=5\" target=\"_blank\">Thanksgiving storm damages, power outages: What we know</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 5 New York</font>",
-        "similarity_excluded": "No",
-        "score": 2,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDdOZjRGOGNFaFJaWTJvbUdRaDVEcXpQYm5mMWVhRGlsQ1pDQk1GRWpmelNySGx0R056X0MxODQtekhzR0puUFU4bXJlUHc1c1RjempwSFZPVVFRbEJNZ05JMkZrSGtmTUpOT0dUNkFwSDNZVDlURXIyMkcyZGJHaVN6TTNTSjNBbnptMGNNQ2g5WGhvQ2hTQ09QVlpoZw?oc=5",
-        "date": "2026-11-26",
-        "title": "Flood Shelters Open In Ridge, Valley Lee As Coastal Flood Warning Continues - The BayNet",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPUDdOZjRGOGNFaFJaWTJvbUdRaDVEcXpQYm5mMWVhRGlsQ1pDQk1GRWpmelNySGx0R056X0MxODQtekhzR0puUFU4bXJlUHc1c1RjempwSFZPVVFRbEJNZ05JMkZrSGtmTUpOT0dUNkFwSDNZVDlURXIyMkcyZGJHaVN6TTNTSjNBbnptMGNNQ2g5WGhvQ2hTQ09QVlpoZw?oc=5\" target=\"_blank\">Flood Shelters Open In Ridge, Valley Lee As Coastal Flood Warning Continues</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The BayNet</font>",
-        "similarity_excluded": "No",
-        "score": 8,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQUZqNVVIY2VHamdmWWxVNDF0ZmJncHVmUld5UGtFNFdSOGdIVThhNmRQUFhNZ1RQNUNMYzJMLUlLV1ZOcUZMTUl1MGRMMERfNWV2LXA4eC1saE5CVXlLT093Rzg2SC1ybWJwcVFsVHR2Mm5JV2pVRk5VSUl6Z2d4N3pGMGFDNTBlZlZBajRIS1pINEk?oc=5",
-        "date": "2026-11-26",
-        "title": "Thanksgiving storm floods Stone Harbor, NJ, shuts down borough - The Weather Channel",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPQUZqNVVIY2VHamdmWWxVNDF0ZmJncHVmUld5UGtFNFdSOGdIVThhNmRQUFhNZ1RQNUNMYzJMLUlLV1ZOcUZMTUl1MGRMMERfNWV2LXA4eC1saE5CVXlLT093Rzg2SC1ybWJwcVFsVHR2Mm5JV2pVRk5VSUl6Z2d4N3pGMGFDNTBlZlZBajRIS1pINEk?oc=5\" target=\"_blank\">Thanksgiving storm floods Stone Harbor, NJ, shuts down borough</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Weather Channel</font>",
-        "similarity_excluded": "No",
-        "score": 7,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmg2M3A3eEZvRnFYc29BaVNuYm11Q0Q3UTEtRmlsemVRUndUc0Joem5nWlVmMGtkMHV0bnlFQ0sxRVM5YjdSdGRUWU1nMjNYTFM2WGtPUkQ4ZW1DWld6TFVRRlBEMWVzUDZQbHRqaEh5S3BVWmZoa2gwbVdLMTdMVHdNNGhEUQ?oc=5",
-        "date": "2026-11-26",
-        "title": "Freeman Park closes due to weather, flooding - WECT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmg2M3A3eEZvRnFYc29BaVNuYm11Q0Q3UTEtRmlsemVRUndUc0Joem5nWlVmMGtkMHV0bnlFQ0sxRVM5YjdSdGRUWU1nMjNYTFM2WGtPUkQ4ZW1DWld6TFVRRlBEMWVzUDZQbHRqaEh5S3BVWmZoa2gwbVdLMTdMVHdNNGhEUQ?oc=5\" target=\"_blank\">Freeman Park closes due to weather, flooding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WECT</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlRGeEtWUFJab1JwM3FoLVZpTUgwTVRKenlvdm9lZGV3eEMyQ2tfcTNsQW5rdEl2a1lfVWplbzlMZ1p0eUlsX201aGNsMUpIc1ozQzdLNnFxV1diZ01DTDdRZEJMRTVOcURndVV1d256TjJHLThITlU0UFV3NHlCU0VBVUpmY0x3ZzhDdkhqRDdKZjk2aFVrM00zdzRuLWFwbGRNZVpaMlFSR0ZJMFZz?oc=5",
-        "date": "2026-11-26",
-        "title": "Huge tree crashes down on Maryland home Thanksgiving morning - The Weather Channel",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlRGeEtWUFJab1JwM3FoLVZpTUgwTVRKenlvdm9lZGV3eEMyQ2tfcTNsQW5rdEl2a1lfVWplbzlMZ1p0eUlsX201aGNsMUpIc1ozQzdLNnFxV1diZ01DTDdRZEJMRTVOcURndVV1d256TjJHLThITlU0UFV3NHlCU0VBVUpmY0x3ZzhDdkhqRDdKZjk2aFVrM00zdzRuLWFwbGRNZVpaMlFSR0ZJMFZz?oc=5\" target=\"_blank\">Huge tree crashes down on Maryland home Thanksgiving morning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Weather Channel</font>",
-        "similarity_excluded": "No",
-        "score": 0,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMVQ1WXliZGVkYjg5X0ljOEw5M2NtNFAxUTRmYS1sV3JESnhNMXpXS1pIRGxIUTBzODdVVHh3N2sxVHNiUllaTmo4ZUhDb0tOZktyRlJlUzAyMG5SN0IycUU2SEhqLTRseG5iaFZqSTlhTnctWlRFME5HcU5kX2pWMmY0Wm5OM0diYWVjbkVsQ1JuTzFIbnFZSTBqLUdCZm5vbmNYR0poZXl5RWtmRUttTzBjWXU0dlFpeFpNcEF2alBjR0dtek95MnlSd3c5cHNQTFFnVWVXZTVCMmxEZEkxU1JZSDdWNm5rakoyUkpYTQ?oc=5",
-        "date": "2026-11-26",
-        "title": "National Guard called to assist in Bowers Beach as Delaware Bay flooding continues - WDEL",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMVQ1WXliZGVkYjg5X0ljOEw5M2NtNFAxUTRmYS1sV3JESnhNMXpXS1pIRGxIUTBzODdVVHh3N2sxVHNiUllaTmo4ZUhDb0tOZktyRlJlUzAyMG5SN0IycUU2SEhqLTRseG5iaFZqSTlhTnctWlRFME5HcU5kX2pWMmY0Wm5OM0diYWVjbkVsQ1JuTzFIbnFZSTBqLUdCZm5vbmNYR0poZXl5RWtmRUttTzBjWXU0dlFpeFpNcEF2alBjR0dtek95MnlSd3c5cHNQTFFnVWVXZTVCMmxEZEkxU1JZSDdWNm5rakoyUkpYTQ?oc=5\" target=\"_blank\">National Guard called to assist in Bowers Beach as Delaware Bay flooding continues</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WDEL</font>",
-        "similarity_excluded": "No",
-        "score": 8,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTJ3Y2JTQWw4NThtRjNVaGxBcEhScUl5U1lVU1gzYi1PUTVrNE1lNU95Z2RncmlScG4yczJITnF0WWVoRWxNbHllT3VDVHVsMG5kU1VxM3E1Wi1vbDR6Z3BLdFdaV3dkZHdiZWVxRmlscldwTTJ1aVpzZ1A4WTg0aDFyRUxFMDM4WXJtUk9HQlIwNlJ3MVhXSGFMdlRFd1E2VVE?oc=5",
-        "date": "2026-11-26",
-        "title": "Major Thanksgiving storm hammers Northeast, Midwest - The Weather Channel",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTJ3Y2JTQWw4NThtRjNVaGxBcEhScUl5U1lVU1gzYi1PUTVrNE1lNU95Z2RncmlScG4yczJITnF0WWVoRWxNbHllT3VDVHVsMG5kU1VxM3E1Wi1vbDR6Z3BLdFdaV3dkZHdiZWVxRmlscldwTTJ1aVpzZ1A4WTg0aDFyRUxFMDM4WXJtUk9HQlIwNlJ3MVhXSGFMdlRFd1E2VVE?oc=5\" target=\"_blank\">Major Thanksgiving storm hammers Northeast, Midwest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Weather Channel</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVFh2RjFPZUY5Wm95emVBTmZJWi1jWjB2SWlzQzMyZnFKaHZZUTViWkpGdHVCLXZ3ZElOaV81cFVDOGNIZzJ5eThBaGh1M0lURlhramdvQ2Z3NDRVc282dzlNOU5GZGdMbFI4WXhPNEFCM1pnSC1xUV9BV2pPSy11Wm4zU0xyN2lhdkJtcmJXWHQ0U0VKM0tLYUJzSkI2TkRYS2ExMW9TaTRNMXQ4b3ZUUw?oc=5",
-        "date": "2026-11-26",
-        "title": "St. Mary\u2019s County Issues Urgent Evacuation Warning As Major Thanksgiving Flooding Expected - The BayNet",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNVFh2RjFPZUY5Wm95emVBTmZJWi1jWjB2SWlzQzMyZnFKaHZZUTViWkpGdHVCLXZ3ZElOaV81cFVDOGNIZzJ5eThBaGh1M0lURlhramdvQ2Z3NDRVc282dzlNOU5GZGdMbFI4WXhPNEFCM1pnSC1xUV9BV2pPSy11Wm4zU0xyN2lhdkJtcmJXWHQ0U0VKM0tLYUJzSkI2TkRYS2ExMW9TaTRNMXQ4b3ZUUw?oc=5\" target=\"_blank\">St. Mary\u2019s County Issues Urgent Evacuation Warning As Major Thanksgiving Flooding Expected</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The BayNet</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUmdyUkNBM3NNT2VnOVFVUk1UY2tCX294dnNyM2g5MnFVOWlNMmk3R0xYTzNFUU5sQ0pXaXFKX0lvbG9FdFdyejQ4c0g5akxkcGV4dlZ1RDRUNENyOFVYVi1TN21QbkNqME1iRlVvMHVPbTFfc2hpY2d2bzZCelZTWE5Za21JVC1KNHZtMG1fdWFERGo5TmkzQ1J0RWVXS1NLRTVPdFB6MUZwc0JsaUNXQmxFSGFSSmRiRUdqQk13?oc=5",
-        "date": "2026-11-26",
-        "title": "Thirteen dead and 13 trapped after river floods illegal Indonesian gold mine - Stuff",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPUmdyUkNBM3NNT2VnOVFVUk1UY2tCX294dnNyM2g5MnFVOWlNMmk3R0xYTzNFUU5sQ0pXaXFKX0lvbG9FdFdyejQ4c0g5akxkcGV4dlZ1RDRUNENyOFVYVi1TN21QbkNqME1iRlVvMHVPbTFfc2hpY2d2bzZCelZTWE5Za21JVC1KNHZtMG1fdWFERGo5TmkzQ1J0RWVXS1NLRTVPdFB6MUZwc0JsaUNXQmxFSGFSSmRiRUdqQk13?oc=5\" target=\"_blank\">Thirteen dead and 13 trapped after river floods illegal Indonesian gold mine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stuff</font>",
-        "similarity_excluded": "No",
-        "score": 9,
-        "status": "processed",
-        "tweet": null,
-        "tweet_id": "2126083587929973033",
-        "geo": {
-            "country": null,
-            "name": null,
-            "latitude": null,
-            "longitude": null,
-            "confidence": 0.0
-        }
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVRtMERJSGM2SGRLQlJFYXhXTmctc2xFSW9wMUJXT1dvTTZBdUxkeE9DQy1wOTFrb3l2YlM0UlhWVDFUOGlWaU9LbXpESWlNOFB2SmRNc1A1T042dGRtdHpXVld1UWJ0clpSOGFtXzdhV2o2ancxTEQtbGktZXRxSEZtSkFCWGpJU2VYcWk5aV9jWlZkR1hjX3g5eDhoYlo0ZWY4OFd3SWlWVTNGN016cDZFZ3dvOGttcnhTU1pPdw?oc=5",
-        "date": "2026-11-26",
-        "title": "Thanksgiving storm surges break Hurricane Sandy levels in locations across East Coast - New York Post",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVRtMERJSGM2SGRLQlJFYXhXTmctc2xFSW9wMUJXT1dvTTZBdUxkeE9DQy1wOTFrb3l2YlM0UlhWVDFUOGlWaU9LbXpESWlNOFB2SmRNc1A1T042dGRtdHpXVld1UWJ0clpSOGFtXzdhV2o2ancxTEQtbGktZXRxSEZtSkFCWGpJU2VYcWk5aV9jWlZkR1hjX3g5eDhoYlo0ZWY4OFd3SWlWVTNGN016cDZFZ3dvOGttcnhTU1pPdw?oc=5\" target=\"_blank\">Thanksgiving storm surges break Hurricane Sandy levels in locations across East Coast</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
-        "similarity_excluded": "No",
-        "score": 9,
-        "status": "processed",
-        "tweet": null,
-        "tweet_id": "2126084166089609708",
-        "geo": {
-            "country": "United States",
-            "name": "East Coast",
-            "latitude": 39.0,
-            "longitude": -74.5,
-            "confidence": 0.7
-        }
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPck9rMGVCVk01RHBkNnhvWFBLdk5nYURUcThUOFRJLXlyYS1nZ0owVmIxRUd2RU9Wck9ZSlRJWEctSFNWbF9GeHk0Ql9vT2RFNmRHZFpjUUphS3BOVUR6QXNEeUZrQ0RDUExDZW1PUnF0NVgzUk1BTjE0SnFfQlNWVTdsaUF4M2ZzcVFCLTVtMWZ5MEhCZWNwdmxuY1I0a3hTckxwckl0d2FnaUhmbkNRZ0ZLd1pEMWlEQ2hpdnRvWU5POEVVeGdoUXR2N1RfU1BNWFEtWmN3?oc=5",
-        "date": "2026-11-26",
-        "title": "Storm unleashes howling winds, major to record coastal flooding on Eastern Seaboard - AccuWeather",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPck9rMGVCVk01RHBkNnhvWFBLdk5nYURUcThUOFRJLXlyYS1nZ0owVmIxRUd2RU9Wck9ZSlRJWEctSFNWbF9GeHk0Ql9vT2RFNmRHZFpjUUphS3BOVUR6QXNEeUZrQ0RDUExDZW1PUnF0NVgzUk1BTjE0SnFfQlNWVTdsaUF4M2ZzcVFCLTVtMWZ5MEhCZWNwdmxuY1I0a3hTckxwckl0d2FnaUhmbkNRZ0ZLd1pEMWlEQ2hpdnRvWU5POEVVeGdoUXR2N1RfU1BNWFEtWmN3?oc=5\" target=\"_blank\">Storm unleashes howling winds, major to record coastal flooding on Eastern Seaboard</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AccuWeather</font>",
-        "similarity_excluded": "Yes",
-        "score": 0,
-        "status": "skipped",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13U1NzV0xfYlNjWlpBOFJiZzBRX2Fady13cm9ZX2wyUzhYNGNNaEM1aUZBZVRISlU0M3k2ZGJvaDdEQXhHaVV6OWQxckVQdnozTk1uVlRUbE1ZcUVoYnM1c3A5cUh1cHhHMEdGcjVpVGtlXzVTRnJsSUVQY3NvdDA?oc=5",
-        "date": "2026-11-26",
-        "title": "Terrifying landslide in Trabzon! The slope collapsed, the stream overflowed, transportation stopped - Haberler.com",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE13U1NzV0xfYlNjWlpBOFJiZzBRX2Fady13cm9ZX2wyUzhYNGNNaEM1aUZBZVRISlU0M3k2ZGJvaDdEQXhHaVV6OWQxckVQdnozTk1uVlRUbE1ZcUVoYnM1c3A5cUh1cHhHMEdGcjVpVGtlXzVTRnJsSUVQY3NvdDA?oc=5\" target=\"_blank\">Terrifying landslide in Trabzon! The slope collapsed, the stream overflowed, transportation stopped</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Haberler.com</font>",
-        "similarity_excluded": "No",
-        "score": 6,
-        "status": "processed",
-        "tweet": null
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUmdyUkNBM3NNT2VnOVFVUk1UY2tCX294dnNyM2g5MnFVOWlNMmk3R0xYTzNFUU5sQ0pXaXFKX0lvbG9FdFdyejQ4c0g5akxkcGV4dlZ1RDRUNENyOFVYVi1TN21QbkNqME1iRlVvMHVPbTFfc2hpY2d2bzZCelZTWE5Za21JVC1KNHZtMG1fdWFERGo5TmkzQ1J0RWVXS1NLRTVPdFB6MUZwc0JsaUNXQmxFSGFSSmRiRUdqQk13?oc=5",
-        "date": "2026-11-26",
-        "title": "Thirteen dead and 13 trapped after river floods illegal Indonesian gold mine - Stuff",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPUmdyUkNBM3NNT2VnOVFVUk1UY2tCX294dnNyM2g5MnFVOWlNMmk3R0xYTzNFUU5sQ0pXaXFKX0lvbG9FdFdyejQ4c0g5akxkcGV4dlZ1RDRUNENyOFVYVi1TN21QbkNqME1iRlVvMHVPbTFfc2hpY2d2bzZCelZTWE5Za21JVC1KNHZtMG1fdWFERGo5TmkzQ1J0RWVXS1NLRTVPdFB6MUZwc0JsaUNXQmxFSGFSSmRiRUdqQk13?oc=5\" target=\"_blank\">Thirteen dead and 13 trapped after river floods illegal Indonesian gold mine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stuff</font>",
-        "similarity_excluded": "No",
-        "score": 9,
-        "status": "posted",
-        "tweet": "\ud83c\uddee\ud83c\udde9 POST-EVENT Indonesia: River flood kills 13, traps 13 at illegal gold mine (Stuff)",
-        "type": "news",
-        "tweet_id": "2126083587929973033",
-        "geo": {
-            "country": null,
-            "name": null,
-            "latitude": null,
-            "longitude": null,
-            "confidence": 0.0
-        }
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVRtMERJSGM2SGRLQlJFYXhXTmctc2xFSW9wMUJXT1dvTTZBdUxkeE9DQy1wOTFrb3l2YlM0UlhWVDFUOGlWaU9LbXpESWlNOFB2SmRNc1A1T042dGRtdHpXVld1UWJ0clpSOGFtXzdhV2o2ancxTEQtbGktZXRxSEZtSkFCWGpJU2VYcWk5aV9jWlZkR1hjX3g5eDhoYlo0ZWY4OFd3SWlWVTNGN016cDZFZ3dvOGttcnhTU1pPdw?oc=5",
-        "date": "2026-11-26",
-        "title": "Thanksgiving storm surges break Hurricane Sandy levels in locations across East Coast - New York Post",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVRtMERJSGM2SGRLQlJFYXhXTmctc2xFSW9wMUJXT1dvTTZBdUxkeE9DQy1wOTFrb3l2YlM0UlhWVDFUOGlWaU9LbXpESWlNOFB2SmRNc1A1T042dGRtdHpXVld1UWJ0clpSOGFtXzdhV2o2ancxTEQtbGktZXRxSEZtSkFCWGpJU2VYcWk5aV9jWlZkR1hjX3g5eDhoYlo0ZWY4OFd3SWlWVTNGN016cDZFZ3dvOGttcnhTU1pPdw?oc=5\" target=\"_blank\">Thanksgiving storm surges break Hurricane Sandy levels in locations across East Coast</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
-        "similarity_excluded": "No",
-        "score": 9,
-        "status": "posted",
-        "tweet": "\ud83c\uddfa\ud83c\uddf8 POST-EVENT East Coast: Storm surges exceed Hurricane Sandy levels.",
-        "type": "news",
-        "tweet_id": "2126084166089609708",
-        "geo": {
-            "country": "United States",
-            "name": "East Coast",
-            "latitude": 39.0,
-            "longitude": -74.5,
-            "confidence": 0.7
-        }
-    },
-    {
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGltNjdsUDNMeS1obGl4VkpfU0ZkUzdTbG5xRHhObVZ4aXZRU3BwVFhrajR4Q1JNNmZXb2hsbGJMMG5MV0ZEODU4dTFZQ3IyZUtPdnFIWEViTU1uaDg2cnUzNGdTTV83aVRxMjhnazBPZTdzYmZjczZkSWZqdU1HSS1tT25aOWU2ZFhuVHVUWXpabm9wMmhKMk4wZURCQWRpa2hiWXZR?oc=5",
         "date": "2026-11-27",
         "title": "Coastal flood warning canceled, advisory remains in effect Friday - RiverheadLOCAL",
@@ -4068,6 +3726,437 @@
             "latitude": -4.325,
             "longitude": 15.325,
             "confidence": 0.95
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9heGJEb2NqcE5KRGh0NFFiS2VZZHRnc1R5bGhnQlBiclo2T2JwanBMUGctT1hzdVloVHJNN19uU2hUQWdwelZUQWM4a29PNmxReVNuSWlrWEQtaEFOc0tGSnpfRlN6WHYyNXJCcmxZSV9Sc3pPUTF2SXV1YnVudw?oc=5",
+        "date": "2026-12-26",
+        "title": "UPDATE: Flood warning affecting Jones County Saturday and Sunday, says the NWS - Charlotte Observer",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9heGJEb2NqcE5KRGh0NFFiS2VZZHRnc1R5bGhnQlBiclo2T2JwanBMUGctT1hzdVloVHJNN19uU2hUQWdwelZUQWM4a29PNmxReVNuSWlrWEQtaEFOc0tGSnpfRlN6WHYyNXJCcmxZSV9Sc3pPUTF2SXV1YnVudw?oc=5\" target=\"_blank\">UPDATE: Flood warning affecting Jones County Saturday and Sunday, says the NWS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Charlotte Observer</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzVyUFFNdG1NU3B5blhidnpHZWJ0UkVkeWQ1YnE1QV9UYjlVRElTMFRIaUl1R1gydmQ5UkdqR1UwZWw2VzFZT2RMWmRkd3NFNkh5WUxFTjg0OWdHdXl5YlNLRmlJZjkwcHZpM19LdHIxZEUxbTlkbXZyQWlaT2lsMnpVSnB3QkNPby1VaExfdV9odnVzRmY3VFJ1dTJRdG1PMUNNMk9KVWczSlRGeFE?oc=5",
+        "date": "2026-12-26",
+        "title": "Flood Warning: Georgia, Florida and South Carolina Under Warning Into Dec. 30 After Nearly a Foot of Rain - Around Prague",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzVyUFFNdG1NU3B5blhidnpHZWJ0UkVkeWQ1YnE1QV9UYjlVRElTMFRIaUl1R1gydmQ5UkdqR1UwZWw2VzFZT2RMWmRkd3NFNkh5WUxFTjg0OWdHdXl5YlNLRmlJZjkwcHZpM19LdHIxZEUxbTlkbXZyQWlaT2lsMnpVSnB3QkNPby1VaExfdV9odnVzRmY3VFJ1dTJRdG1PMUNNMk9KVWczSlRGeFE?oc=5\" target=\"_blank\">Flood Warning: Georgia, Florida and South Carolina Under Warning Into Dec. 30 After Nearly a Foot of Rain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Around Prague</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYlhRSUFvbGp5ZGpMRTNsYW1DaHlyalhTaDY3cVpKQWxfX0U3S09MOE56UE12NDQ1bkZpVWNMeU1lNXlMQjlWUWt0aG8zQm9PbERMSUQzUVlHTjJKYjR3T09DN2xBVE1tbDNrT0VGTGU1ZVJNb2FWUm1HUnE0UVFnb3Y3SlRreWJzQmE1SXUtbk1kb2tWdWVjY3RrMk1JN0Q1akg0WEV2Tm94X3BkeEtFX0tNTUZlSWdNTHlSTElNTllodVV2TWUzdkM4cEJ2bWU3QU43WTJ5Zm8?oc=5",
+        "date": "2026-12-26",
+        "title": "Flood watch issued for Dutchess County for Monday and Tuesday due to prolonged downpours - Syracuse.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYlhRSUFvbGp5ZGpMRTNsYW1DaHlyalhTaDY3cVpKQWxfX0U3S09MOE56UE12NDQ1bkZpVWNMeU1lNXlMQjlWUWt0aG8zQm9PbERMSUQzUVlHTjJKYjR3T09DN2xBVE1tbDNrT0VGTGU1ZVJNb2FWUm1HUnE0UVFnb3Y3SlRreWJzQmE1SXUtbk1kb2tWdWVjY3RrMk1JN0Q1akg0WEV2Tm94X3BkeEtFX0tNTUZlSWdNTHlSTElNTllodVV2TWUzdkM4cEJ2bWU3QU43WTJ5Zm8?oc=5\" target=\"_blank\">Flood watch issued for Dutchess County for Monday and Tuesday due to prolonged downpours</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Syracuse.com</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZGxfcG5TdlVtZ0h6eGRMMnB2eXd1aTZtUEpFamRyX0l5Z2xjNXo3dnl0dWxPV2xPWVA5clZUdkNibHlxQXNMNHpyd0k0TWJzVGlwd09heVJqUFF0QVZHOXpjNElSWkowVThJWk5OS1hxeUxLUEZaYzE3cTBST1R1eFJ1b1pHT0ZXZU9vc0NnUnhGd2JBYzMtOEF2dGVVTkR6QWJhM240dGdYYnpnMUxKTnN5TmRyZUliTlQ5OUZYOVd0XzZNS29LUmZ3?oc=5",
+        "date": "2026-12-26",
+        "title": "Flood warning issued for Kennebec River as holiday storm threatens Augusta - fox23maine.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPZGxfcG5TdlVtZ0h6eGRMMnB2eXd1aTZtUEpFamRyX0l5Z2xjNXo3dnl0dWxPV2xPWVA5clZUdkNibHlxQXNMNHpyd0k0TWJzVGlwd09heVJqUFF0QVZHOXpjNElSWkowVThJWk5OS1hxeUxLUEZaYzE3cTBST1R1eFJ1b1pHT0ZXZU9vc0NnUnhGd2JBYzMtOEF2dGVVTkR6QWJhM240dGdYYnpnMUxKTnN5TmRyZUliTlQ5OUZYOVd0XzZNS29LUmZ3?oc=5\" target=\"_blank\">Flood warning issued for Kennebec River as holiday storm threatens Augusta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">fox23maine.com</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JZ2dkOXlLTmN4ZDhMYUtBSUV2SS1yVk5RYW1yMHdndE9CYmItUW16c0xmSHNvMk83Q0lGNzU1MGE0aFh1RWhTOWJHYzVTME9USXhnOFo0U0NwakNhNTh6akFfQW1sZTlMVndyUGdySnowclhJdGt3T0lCeFpDUQ?oc=5",
+        "date": "2026-12-26",
+        "title": "UPDATE: Flood warning for Duplin County until further notice, says the NWS - Charlotte Observer",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1JZ2dkOXlLTmN4ZDhMYUtBSUV2SS1yVk5RYW1yMHdndE9CYmItUW16c0xmSHNvMk83Q0lGNzU1MGE0aFh1RWhTOWJHYzVTME9USXhnOFo0U0NwakNhNTh6akFfQW1sZTlMVndyUGdySnowclhJdGt3T0lCeFpDUQ?oc=5\" target=\"_blank\">UPDATE: Flood warning for Duplin County until further notice, says the NWS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Charlotte Observer</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUjRWZTV4Sl9VRjlIdHZuM2FIV2RjeTFseW01azF4LWsxSzZneEhMUHc4M3UxdTdVZWRfSHRlTzhtbzdvVTdpLVdFeFlEQjh3Q2FKZ1ZBS291cmV3Y2pxUzJ6MUF0RHRkVXh1R215d0s5dXZxX0ZCckpCRTBOeGJENlZveXNTc1VaTF90QUtKcVQyM19WbWVrVkxOcjNNRE9xVlZXdWt6RXNaSkR2UWhjOGtQbjRER3MyTGlvT09EcGk2eWs2bW40Qmk5SFNfNHhldndoZ05R?oc=5",
+        "date": "2026-12-26",
+        "title": "Flood watch active for Hudson Valley Monday and Tuesday caused by significant rainfall - Syracuse.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUjRWZTV4Sl9VRjlIdHZuM2FIV2RjeTFseW01azF4LWsxSzZneEhMUHc4M3UxdTdVZWRfSHRlTzhtbzdvVTdpLVdFeFlEQjh3Q2FKZ1ZBS291cmV3Y2pxUzJ6MUF0RHRkVXh1R215d0s5dXZxX0ZCckpCRTBOeGJENlZveXNTc1VaTF90QUtKcVQyM19WbWVrVkxOcjNNRE9xVlZXdWt6RXNaSkR2UWhjOGtQbjRER3MyTGlvT09EcGk2eWs2bW40Qmk5SFNfNHhldndoZ05R?oc=5\" target=\"_blank\">Flood watch active for Hudson Valley Monday and Tuesday caused by significant rainfall</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Syracuse.com</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDk1RW5yOHFJcmlKcTA1ek45N2xLUE9INUVheERLak1lYi10d2NKYjZqbHd6YWk2YmphNk5SeE5mUmprcWFDQXZoRXVsSkdVVHhGNlJxWXlBcV95N1RXZjNkVGVIWjRDVU1CV1lBZTEyTC1ZZjJPVWQyR0lrOEVFSGZxNm9DUnRsZUFjVWszNGIwZEVieGdLaGtaZFRLSTFkMUh6NC1qMklYaTh1TnJwQQ?oc=5",
+        "date": "2026-12-26",
+        "title": "Coastal Flood Warning: King Tides Put California and Washington Shorelines at Risk Through Saturday, Dec. 26 - Around Prague",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDk1RW5yOHFJcmlKcTA1ek45N2xLUE9INUVheERLak1lYi10d2NKYjZqbHd6YWk2YmphNk5SeE5mUmprcWFDQXZoRXVsSkdVVHhGNlJxWXlBcV95N1RXZjNkVGVIWjRDVU1CV1lBZTEyTC1ZZjJPVWQyR0lrOEVFSGZxNm9DUnRsZUFjVWszNGIwZEVieGdLaGtaZFRLSTFkMUh6NC1qMklYaTh1TnJwQQ?oc=5\" target=\"_blank\">Coastal Flood Warning: King Tides Put California and Washington Shorelines at Risk Through Saturday, Dec. 26</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Around Prague</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQ3dSWHAtV1VWeTJxN0ppa3VpRWtFbWZqNTlUMXBackxiYTFhTEdSUGJJZWhuaUV4S0dhZTA1ZWpjdkg3WElWWUlXMW5BRGlTNFZKSXZCa193cWtpNEZGbE1jM05RYjhndk1yc0pjZTQwUGo3YnpDMElGNFNWZw?oc=5",
+        "date": "2026-12-26",
+        "title": "UPDATE: Flood warning issued for Hertford County until further notice - Charlotte Observer",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQ3dSWHAtV1VWeTJxN0ppa3VpRWtFbWZqNTlUMXBackxiYTFhTEdSUGJJZWhuaUV4S0dhZTA1ZWpjdkg3WElWWUlXMW5BRGlTNFZKSXZCa193cWtpNEZGbE1jM05RYjhndk1yc0pjZTQwUGo3YnpDMElGNFNWZw?oc=5\" target=\"_blank\">UPDATE: Flood warning issued for Hertford County until further notice</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Charlotte Observer</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd2Q1N21DTjdaWExVbzEyZ3puUGRWenc0ZjIxSy1OekI5X2Z2NHZRV0hvNV9wMjR4UlUwYlRDaTg5eWZYOXgyMGgzZ0hYUURSSW1rOHZTdXJzU254Zy1sQzFUVnFCY1A1bkdkNFhYWWktd28xcndlYkFvU3k5bHBPV1Bnb21ka1JjaWUzSVN1dWJyS2FidzB5b0gzQURibEtZMTBUbXltdmhaZUY1VDdTcWptZTQ?oc=5",
+        "date": "2026-12-26",
+        "title": "Flood Watch: 10 States From Virginia to Massachusetts Face 1 to 3 Inches of Rain Into Tuesday, Dec. 29 - Around Prague",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQd2Q1N21DTjdaWExVbzEyZ3puUGRWenc0ZjIxSy1OekI5X2Z2NHZRV0hvNV9wMjR4UlUwYlRDaTg5eWZYOXgyMGgzZ0hYUURSSW1rOHZTdXJzU254Zy1sQzFUVnFCY1A1bkdkNFhYWWktd28xcndlYkFvU3k5bHBPV1Bnb21ka1JjaWUzSVN1dWJyS2FidzB5b0gzQURibEtZMTBUbXltdmhaZUY1VDdTcWptZTQ?oc=5\" target=\"_blank\">Flood Watch: 10 States From Virginia to Massachusetts Face 1 to 3 Inches of Rain Into Tuesday, Dec. 29</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Around Prague</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2hVTXhRRm1JNjlINjZ3dVlaZDgzYWQ4dHBOZjJlajVYR3FNblZPcUVocVNRckxpeW1VY0Q4RHBxRGUxUENKVnk3VTRXUjVvQ3BiclJUQTRrek1iSXZEdHdISF8wb0pTaDQ4T1A4Q2EwSjZzSWtFcVA3ZjFST1B5SDFFM3k5LVk4YW45NE5jWkxnMjhtVlhiYTdrUUN4QW9NRFktaWo4WFpOMWc3MVdF?oc=5",
+        "date": "2026-12-26",
+        "title": "Flood Watch: 7 States From Virginia to Massachusetts Under Watch, With 1 to 3 Inches of Rain Possible - Around Prague",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2hVTXhRRm1JNjlINjZ3dVlaZDgzYWQ4dHBOZjJlajVYR3FNblZPcUVocVNRckxpeW1VY0Q4RHBxRGUxUENKVnk3VTRXUjVvQ3BiclJUQTRrek1iSXZEdHdISF8wb0pTaDQ4T1A4Q2EwSjZzSWtFcVA3ZjFST1B5SDFFM3k5LVk4YW45NE5jWkxnMjhtVlhiYTdrUUN4QW9NRFktaWo4WFpOMWc3MVdF?oc=5\" target=\"_blank\">Flood Watch: 7 States From Virginia to Massachusetts Under Watch, With 1 to 3 Inches of Rain Possible</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Around Prague</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObElZRGVWaURqdUpIank3b281RXpmOU1KTjFveU1rMDNQOE5KV1FjMlRRR3cxSHQ2dDBFTVhoTzItM1psTy1oTk81eTBKbTN2cFZ5WEU1TGpMcHNtdjhIQTJ0aVU2dWNWb1h2NXFmRWo4MTM4bUhiUFBNclpQVldMcFN4ZDljWTZGQ1hpQ3MxNlJEWWlRZkNNZEZET0oxLWg0RmFLTk8wYUpsSXZuN0FqWmNwaXZhUHhRei1MQ2FYVnJkc1RDbGNjdElzTE4yRndRTlMwQ2JJbkVxM0otd0RDSkNB?oc=5",
+        "date": "2026-12-26",
+        "title": "DW News. . At least 115 people have died as the result of flash flooding and days of torrential downpour in Kinshasa, the capital of the Democratic Republic of the Congo, according to Kinshasa's provincial governor Daniel Bumba. \n\nBumba said that 81 of the deaths occurred from Wednesday to Thursday, and that several people were missing. #dwnews - Facebook",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxObElZRGVWaURqdUpIank3b281RXpmOU1KTjFveU1rMDNQOE5KV1FjMlRRR3cxSHQ2dDBFTVhoTzItM1psTy1oTk81eTBKbTN2cFZ5WEU1TGpMcHNtdjhIQTJ0aVU2dWNWb1h2NXFmRWo4MTM4bUhiUFBNclpQVldMcFN4ZDljWTZGQ1hpQ3MxNlJEWWlRZkNNZEZET0oxLWg0RmFLTk8wYUpsSXZuN0FqWmNwaXZhUHhRei1MQ2FYVnJkc1RDbGNjdElzTE4yRndRTlMwQ2JJbkVxM0otd0RDSkNB?oc=5\" target=\"_blank\">DW News. . At least 115 people have died as the result of flash flooding and days of torrential downpour in Kinshasa, the capital of the Democratic Republic of the Congo, according to Kinshasa's provincial governor Daniel Bumba. \n\nBumba said that 81 of the deaths occurred from Wednesday to Thursday, and that several people were missing. #dwnews</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facebook</font>",
+        "similarity_excluded": "No",
+        "score": 10,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2136751357314969636",
+        "geo": {
+            "country": "Democratic Republic of the Congo",
+            "name": "Kinshasa",
+            "latitude": -4.4419,
+            "longitude": 15.2663,
+            "confidence": 0.95
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFSndteEQzWmVLcE1TYzVobzNJN2Fmb0JDMVZNT2k2NVFRNmNxQW9XV0N2NFhXSExYX2E2aGxtV2U1aEwwYm9CdnBBNDlrNVRmVGo5QlMxRXdZNEFMbEdad09B?oc=5",
+        "date": "2026-12-26",
+        "title": "River flood warnings remain in effect through this weekend - fox23maine.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFSndteEQzWmVLcE1TYzVobzNJN2Fmb0JDMVZNT2k2NVFRNmNxQW9XV0N2NFhXSExYX2E2aGxtV2U1aEwwYm9CdnBBNDlrNVRmVGo5QlMxRXdZNEFMbEdad09B?oc=5\" target=\"_blank\">River flood warnings remain in effect through this weekend</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">fox23maine.com</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW92eEExWUV2bG5pX2dYODlBV2VZLXhqcVMwdk95M3pDaTVsM3liZGFXbjRlWHoyRE8tYnVmMjA5eDNzcTFwUEI1Tk5Ia3EyNnQ2T1RzZ1ZoZEU2bGlxeFZfM0tULVBETS1ydGV4R20yWUl0MWhpUU9pcHl1RlRveFczT0dkRHBZeUZhZHp1TDNQUUwzTGs1Nm84MW5FTzJYWmNKbjVvYlVZZGRmOFctcVd3S0t0WDg?oc=5",
+        "date": "2026-12-26",
+        "title": "Will the Satilla River flood Waycross? Major flooding is forecast, with a crest near the record on Sunday - Nacionale",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW92eEExWUV2bG5pX2dYODlBV2VZLXhqcVMwdk95M3pDaTVsM3liZGFXbjRlWHoyRE8tYnVmMjA5eDNzcTFwUEI1Tk5Ia3EyNnQ2T1RzZ1ZoZEU2bGlxeFZfM0tULVBETS1ydGV4R20yWUl0MWhpUU9pcHl1RlRveFczT0dkRHBZeUZhZHp1TDNQUUwzTGs1Nm84MW5FTzJYWmNKbjVvYlVZZGRmOFctcVd3S0t0WDg?oc=5\" target=\"_blank\">Will the Satilla River flood Waycross? Major flooding is forecast, with a crest near the record on Sunday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2136751921255833645",
+        "geo": {
+            "country": "United States",
+            "name": "Waycross",
+            "latitude": 31.2138,
+            "longitude": -82.354,
+            "confidence": 0.9
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZF9ET3hJSEtMbHc1d1ZtTExuX2xMeDZhZi1UczhsQl9XblU4V1p6WmtyOVE5QVdsZXc5eHdaTWFpQUN3S3VBdXAxVHhHTkp5Um45bmtvTTc2NDFCX2ZPM3prdS1hSEtaWEhZT1prVVAtR011VjFyVzdoVVJTakdVOEM0Y0pjMW40WFdmRlBNRXVQdFRJVG5URERZYw?oc=5",
+        "date": "2026-12-26",
+        "title": "At least 17 killed in Ecuador as El Ni\u00f1o rains trigger landslides and floods - dukagjini.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNZF9ET3hJSEtMbHc1d1ZtTExuX2xMeDZhZi1UczhsQl9XblU4V1p6WmtyOVE5QVdsZXc5eHdaTWFpQUN3S3VBdXAxVHhHTkp5Um45bmtvTTc2NDFCX2ZPM3prdS1hSEtaWEhZT1prVVAtR011VjFyVzdoVVJTakdVOEM0Y0pjMW40WFdmRlBNRXVQdFRJVG5URERZYw?oc=5\" target=\"_blank\">At least 17 killed in Ecuador as El Ni\u00f1o rains trigger landslides and floods</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">dukagjini.com</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQenVpSlR6NXVKeHp0VUc2MjNtNEdiczNkS2lPWmRGUUJUNXJyUlppYjNwSVlDaTN4ekNQSWJzRnFhTHlZRkluM0JKVGdQYThTRllrX3J2cm9SWWd1VWVQeFBlcGk0R3BiWkdSaFFxMEJQb25zM1A5d01CbHd3aDB5SjFXNTJndkVyeVJUYlNVOG11TENad25QX25TMzJOeEVnTzItQy1OMGpFdlNZN0VGNWdRdjByS3ZBSFItZGtNTk5rZEF5eVhJZm5NX09YMENYTTA4OWJrX3BabGhPcXlTSXVYWXRneEVHM01kUW55SENkemF3d0dBTmJVeUzSAYICQVVfeXFMT2VWdUk0RnNGMFQ5SndPOHdlZmZ4ZFhGQmdkczlfb254U2ZCeDl6aWFkVFEzTk15VnprOUxhLXFtbXFFX2p3eExwMFRIVGY2OHczT3ZYdUkydHlsLWpsbEVjckpVQTQ3TFJwdWRUOUk2Skd2ZEQ0cGpUM2RaU1BpcUo4b2V0WEVlZWdFLVk4Y0lnRnhUYVA5LTBoRTJ5SkpsYlNVTXM5alA2bTViSVVoM01XcVVIZU1NWlIyYWJyQ0FtREl2bGJGX0hfNmRVWHpmV3lxTFpnbldEOGxJWEs1MVBPVlVUdmowSjhVd2FiYTNNb3p6RFNQcmNwVmpDVzhLZzJB?oc=5",
+        "date": "2026-12-26",
+        "title": "Power out, cyclone alert after wild Xmas - News.com.au",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxQenVpSlR6NXVKeHp0VUc2MjNtNEdiczNkS2lPWmRGUUJUNXJyUlppYjNwSVlDaTN4ekNQSWJzRnFhTHlZRkluM0JKVGdQYThTRllrX3J2cm9SWWd1VWVQeFBlcGk0R3BiWkdSaFFxMEJQb25zM1A5d01CbHd3aDB5SjFXNTJndkVyeVJUYlNVOG11TENad25QX25TMzJOeEVnTzItQy1OMGpFdlNZN0VGNWdRdjByS3ZBSFItZGtNTk5rZEF5eVhJZm5NX09YMENYTTA4OWJrX3BabGhPcXlTSXVYWXRneEVHM01kUW55SENkemF3d0dBTmJVeUzSAYICQVVfeXFMT2VWdUk0RnNGMFQ5SndPOHdlZmZ4ZFhGQmdkczlfb254U2ZCeDl6aWFkVFEzTk15VnprOUxhLXFtbXFFX2p3eExwMFRIVGY2OHczT3ZYdUkydHlsLWpsbEVjckpVQTQ3TFJwdWRUOUk2Skd2ZEQ0cGpUM2RaU1BpcUo4b2V0WEVlZWdFLVk4Y0lnRnhUYVA5LTBoRTJ5SkpsYlNVTXM5alA2bTViSVVoM01XcVVIZU1NWlIyYWJyQ0FtREl2bGJGX0hfNmRVWHpmV3lxTFpnbldEOGxJWEs1MVBPVlVUdmowSjhVd2FiYTNNb3p6RFNQcmNwVmpDVzhLZzJB?oc=5\" target=\"_blank\">Power out, cyclone alert after wild Xmas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">News.com.au</font>",
+        "similarity_excluded": "No",
+        "score": 3,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1Rvemc3Vk4zRHBvVzJMMmtoY1FQeE9NeTNBQjR1U2t0SEdtcWlmdFg5U2V2b0xEcWhSUUVfdmZDVGpZMmhXamVIOGF1OU5GaHJWbVlfcDV5SmhqZmxhejFKRUp4TjFFTE4yWm1MUjBEb1d5NERROTVhNUdvZkVaZXVzYUhzMHhhSkdzVkxDMmxaOERHdlE?oc=5",
+        "date": "2026-12-26",
+        "title": "Grace Fu turns news anchor for flood prevention tips - The Straits Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1Rvemc3Vk4zRHBvVzJMMmtoY1FQeE9NeTNBQjR1U2t0SEdtcWlmdFg5U2V2b0xEcWhSUUVfdmZDVGpZMmhXamVIOGF1OU5GaHJWbVlfcDV5SmhqZmxhejFKRUp4TjFFTE4yWm1MUjBEb1d5NERROTVhNUdvZkVaZXVzYUhzMHhhSkdzVkxDMmxaOERHdlE?oc=5\" target=\"_blank\">Grace Fu turns news anchor for flood prevention tips</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Straits Times</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMVRZNU9td3JkZzdCMVBRSGZFaWgyRFljR2xrdEU3bHNuOTFWeUgtOVFGWFExMzI1TUhWSl9SclpNRFBGTlFxSkdJTU5WWjN2MlpHY1RhVHpVUEZIZ3hMX2hBNllnMF9VZG9FYzdPaU9NaTRoTy1ra3dCMFpmZTRfWGRlUEl3N25ZR0lxYzE4VVJiMjhadUVSVHhLLW8xV2ZBRXc?oc=5",
+        "date": "2026-12-26",
+        "title": "KL Reduced Flood Hotspots By Half, Yet Flooding Persists - BusinessToday Malaysia",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPMVRZNU9td3JkZzdCMVBRSGZFaWgyRFljR2xrdEU3bHNuOTFWeUgtOVFGWFExMzI1TUhWSl9SclpNRFBGTlFxSkdJTU5WWjN2MlpHY1RhVHpVUEZIZ3hMX2hBNllnMF9VZG9FYzdPaU9NaTRoTy1ra3dCMFpmZTRfWGRlUEl3N25ZR0lxYzE4VVJiMjhadUVSVHhLLW8xV2ZBRXc?oc=5\" target=\"_blank\">KL Reduced Flood Hotspots By Half, Yet Flooding Persists</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BusinessToday Malaysia</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR3JlTlpvSHNydHV2RWs5NGEtOHdvU3U3TzNycE5jb3BPRUowRDR4M0N4TXU2VDZuSlB4eUZMSHVCWndkQW1sREJobHlxR1pjTTMyMXFDMktHZVJtdHRCNGZSekx1Y2FQTFVwMlpzNW9oUkpocGV3UXRNb3VCNENFdHp3dnJRUjJZUTZjQi10WHZPZ1BIVnUwYWFoM3Vxa1k?oc=5",
+        "date": "2026-12-26",
+        "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70 - The Guardian",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOR3JlTlpvSHNydHV2RWs5NGEtOHdvU3U3TzNycE5jb3BPRUowRDR4M0N4TXU2VDZuSlB4eUZMSHVCWndkQW1sREJobHlxR1pjTTMyMXFDMktHZVJtdHRCNGZSekx1Y2FQTFVwMlpzNW9oUkpocGV3UXRNb3VCNENFdHp3dnJRUjJZUTZjQi10WHZPZ1BIVnUwYWFoM3Vxa1k?oc=5\" target=\"_blank\">Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTlBdEQ0QWlyQzQtZWZqYjhPeTZQdmgzdzVyX1p5OFJhWUhsd011RGVJbjkwaFIydmFQVENaTGpkLTlTZWtXTGFPU2dqRXUtWE9pTGVsS3RabDBDcU9wX1FIOGN0YjJYNHZMV2stbFllb25nMXAwQkIzVWI2NWR6ODRXMXp4WGxnalFoRzhTRkxCR0x3OGZsV2VOa1I3bi1VbEM1b29TM2ZiYTNL?oc=5",
+        "date": "2026-12-26",
+        "title": "Ecuador landslides triggered by heavy rains kill 17 - Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTlBdEQ0QWlyQzQtZWZqYjhPeTZQdmgzdzVyX1p5OFJhWUhsd011RGVJbjkwaFIydmFQVENaTGpkLTlTZWtXTGFPU2dqRXUtWE9pTGVsS3RabDBDcU9wX1FIOGN0YjJYNHZMV2stbFllb25nMXAwQkIzVWI2NWR6ODRXMXp4WGxnalFoRzhTRkxCR0x3OGZsV2VOa1I3bi1VbEM1b29TM2ZiYTNL?oc=5\" target=\"_blank\">Ecuador landslides triggered by heavy rains kill 17</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZENGa0ZwbnZSVmlWM1lyemdsRFJnUEw3LTd4WTk4WDVpb09ZUEZOX2lNWlNKMzdVeFJhZkVQNC1yaFd6NDYzNXd6ZU5SN0ZSSml5cDdUcnpIRl82N193SmhtU044NlF3VGdtWkJqM0c2ZnBXazRKdFBpMFZLdVZkZm5EWHVnd9IBhgFBVV95cUxOeG9hUWlCcjVQTlllRy1HRnh4dmhFTG1NSDhJdFRaYm1Jd1NINGQ4NDI3T0Q5ZTVzQjFuMVpqMmozemxBazF5NDRfTmhET2czTU9oc2tSdXBjeVprZ0N6YndrNmRJTF9IcDdBX1ZhMVZUNm1UX3lGOVptZGFtOEFLMElXMlpNQQ?oc=5",
+        "date": "2026-12-26",
+        "title": "At least 17 dead in Ecuador landslides and flooding, as El Nino rains bury homes in Esmeraldas - DW.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPZENGa0ZwbnZSVmlWM1lyemdsRFJnUEw3LTd4WTk4WDVpb09ZUEZOX2lNWlNKMzdVeFJhZkVQNC1yaFd6NDYzNXd6ZU5SN0ZSSml5cDdUcnpIRl82N193SmhtU044NlF3VGdtWkJqM0c2ZnBXazRKdFBpMFZLdVZkZm5EWHVnd9IBhgFBVV95cUxOeG9hUWlCcjVQTlllRy1HRnh4dmhFTG1NSDhJdFRaYm1Jd1NINGQ4NDI3T0Q5ZTVzQjFuMVpqMmozemxBazF5NDRfTmhET2czTU9oc2tSdXBjeVprZ0N6YndrNmRJTF9IcDdBX1ZhMVZUNm1UX3lGOVptZGFtOEFLMElXMlpNQQ?oc=5\" target=\"_blank\">At least 17 dead in Ecuador landslides and flooding, as El Nino rains bury homes in Esmeraldas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DW.com</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaWN1VU8xZENXc0Q2YWwtZF9oMTExTlFzNk00QXZEZWxGQzI3ZzBhekRzTjBYd2VuVkJ3aXU5azBTYnpESFdwOWNjNXdkbzNJeGZPM1V6SDNkeXJCWEhrYS1obWhsYVpFNERZWlJDcks2UUZQc3N1akxFU1ozcGVsVkdBcVk5UHdJOTY2d1lhLVl5bnZKdkRXLS1xSmt1dw?oc=5",
+        "date": "2026-12-26",
+        "title": "Rescuers dig to clear thick mud after fatal Ecuador landslide - Sky News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPaWN1VU8xZENXc0Q2YWwtZF9oMTExTlFzNk00QXZEZWxGQzI3ZzBhekRzTjBYd2VuVkJ3aXU5azBTYnpESFdwOWNjNXdkbzNJeGZPM1V6SDNkeXJCWEhrYS1obWhsYVpFNERZWlJDcks2UUZQc3N1akxFU1ozcGVsVkdBcVk5UHdJOTY2d1lhLVl5bnZKdkRXLS1xSmt1dw?oc=5\" target=\"_blank\">Rescuers dig to clear thick mud after fatal Ecuador landslide</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sky News</font>",
+        "similarity_excluded": "No",
+        "score": 6,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSGVmZ0VTT2VRaEx6bW5OeGctVmVZSHhsallmV3lyZXBwNEItRDZLMzNZR1JnZ3IwdmUtYVZUUDMwdzdOWm43QW1VNWdZMENHaUZ4ZmE1WTFSenJ0VTZIQ3p5VFFjc1l5S1EwSXBLdU0xa2xBdFJFdjItNjhlMjJodTNDUXAyYjVra1J5TVRQTnN0R1MwZlR1ZFhrZkl0QzIzbVk1SDViYnNuakpIYWhEaw?oc=5",
+        "date": "2026-12-26",
+        "title": "At least 17 dead in Ecuador landslides triggered by heavy rains - South China Morning Post",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQSGVmZ0VTT2VRaEx6bW5OeGctVmVZSHhsallmV3lyZXBwNEItRDZLMzNZR1JnZ3IwdmUtYVZUUDMwdzdOWm43QW1VNWdZMENHaUZ4ZmE1WTFSenJ0VTZIQ3p5VFFjc1l5S1EwSXBLdU0xa2xBdFJFdjItNjhlMjJodTNDUXAyYjVra1J5TVRQTnN0R1MwZlR1ZFhrZkl0QzIzbVk1SDViYnNuakpIYWhEaw?oc=5\" target=\"_blank\">At least 17 dead in Ecuador landslides triggered by heavy rains</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90V2gyNElyQjdoY21reEVyMjRZM3JZQ3FtTXhfXzg2UWhiVzhaS251QW5qOUN6TEl3eXNacjBSSXZ3TENkcTB4MUVFd2YwRVJhZU1MSzY2Zmw?oc=5",
+        "date": "2026-12-26",
+        "title": "Rescuers search for survivors after deadly Ecuador landslides - BBC",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE90V2gyNElyQjdoY21reEVyMjRZM3JZQ3FtTXhfXzg2UWhiVzhaS251QW5qOUN6TEl3eXNacjBSSXZ3TENkcTB4MUVFd2YwRVJhZU1MSzY2Zmw?oc=5\" target=\"_blank\">Rescuers search for survivors after deadly Ecuador landslides</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXhCeGhyQW9zNDVHa0NtcXgwNTgybXJxQzFIdzlrMnd0NUl2ckpGWWhCYlpXbEhCNXFaT3ZEN0lTanNhS3pLdnBoTEc2OW0tcUJ4bE9nd19RaE8tZjFNYmc2akxZM1pWYTBmQXY4S2o3VEl6UG5QS0hBTXBkUXh5bFhMSUdfWUd5R01LMXBxWTNhUdIBlwFBVV95cUxQbXQ4ZktiaWswTEx5MFBwNFItMnZDbWZJM29PRzJQcjlmLUlBaF9nak9yWVE1VFNFQ21xM3BWOUREVGVIMDh3azU3YkREWWhaUDYzMU9YLWhtd1FKT3NQYkIwd2ZRTXgwQm02T1d1SVVXODZwb3pucHF2YzNqZ0lPQ1RUR2JWZ3g1cGRnaERPc1RETG5MaGJj?oc=5",
+        "date": "2026-12-26",
+        "title": "Ecuador landslides triggered by heavy rains kill 17 - CNBC",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXhCeGhyQW9zNDVHa0NtcXgwNTgybXJxQzFIdzlrMnd0NUl2ckpGWWhCYlpXbEhCNXFaT3ZEN0lTanNhS3pLdnBoTEc2OW0tcUJ4bE9nd19RaE8tZjFNYmc2akxZM1pWYTBmQXY4S2o3VEl6UG5QS0hBTXBkUXh5bFhMSUdfWUd5R01LMXBxWTNhUdIBlwFBVV95cUxQbXQ4ZktiaWswTEx5MFBwNFItMnZDbWZJM29PRzJQcjlmLUlBaF9nak9yWVE1VFNFQ21xM3BWOUREVGVIMDh3azU3YkREWWhaUDYzMU9YLWhtd1FKT3NQYkIwd2ZRTXgwQm02T1d1SVVXODZwb3pucHF2YzNqZ0lPQ1RUR2JWZ3g1cGRnaERPc1RETG5MaGJj?oc=5\" target=\"_blank\">Ecuador landslides triggered by heavy rains kill 17</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWxLVlZZeUVqUzdYRGIwLU1KTE85Sll2dTl3R1dKbFdlODFBUHd5QmlGYWVlZmdGRWZvS3B5N3BOVTl0bjdySy12TmFPZTBIbmNMcHExQ2x5Zk1PV2tmMDNHYVlEbE85OTgwbldhM0gzbVBMUGxlTHNpbV9JU0FXY05XSDJHTkZ5Y3hyZ2NsQUstS3FQNURacVlxc18?oc=5",
+        "date": "2026-12-26",
+        "title": "Landslides kill at least 17 people in northern Ecuador - Anadolu Ajans\u0131",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWxLVlZZeUVqUzdYRGIwLU1KTE85Sll2dTl3R1dKbFdlODFBUHd5QmlGYWVlZmdGRWZvS3B5N3BOVTl0bjdySy12TmFPZTBIbmNMcHExQ2x5Zk1PV2tmMDNHYVlEbE85OTgwbldhM0gzbVBMUGxlTHNpbV9JU0FXY05XSDJHTkZ5Y3hyZ2NsQUstS3FQNURacVlxc18?oc=5\" target=\"_blank\">Landslides kill at least 17 people in northern Ecuador</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajans\u0131</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV243RkF3YzM2NE81U1RoU2Z5TEcwcU9CdHRKbVR5b1dvcXNlcFBiTm9sSk5ISFd1VE9nb3RmbWhwZVFvU3ZmN294eEdYWFNEalFhMlRtbzh6aDNzUFREN3FjTzNEaENaTjNESkQyLW5pdHRtdWZabVF0eXZLNHFpQ0c2ejNuaG8xMlhYcGdzNmF1dXdROTJOd1hSRV9GSlpzWXc?oc=5",
+        "date": "2026-12-26",
+        "title": "Landslides triggered by heavy rain kill 17 in Ecuador\u2019s Esmeraldas province - Goa Chronicle",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNV243RkF3YzM2NE81U1RoU2Z5TEcwcU9CdHRKbVR5b1dvcXNlcFBiTm9sSk5ISFd1VE9nb3RmbWhwZVFvU3ZmN294eEdYWFNEalFhMlRtbzh6aDNzUFREN3FjTzNEaENaTjNESkQyLW5pdHRtdWZabVF0eXZLNHFpQ0c2ejNuaG8xMlhYcGdzNmF1dXdROTJOd1hSRV9GSlpzWXc?oc=5\" target=\"_blank\">Landslides triggered by heavy rain kill 17 in Ecuador\u2019s Esmeraldas province</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Goa Chronicle</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2136752470248321503",
+        "geo": {
+            "country": "Ecuador",
+            "name": "Esmeraldas",
+            "latitude": 0.97,
+            "longitude": -79.65,
+            "confidence": 0.85
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0lrQ2JpZmRfU0hDSmdQeW9zSFZjV1FVWlZZVWttMVB1S0VzMnVGQXRxLUsyMHZEd2p2VDJPQmZFQ0xyR2ljanZKNU5HcWFOYTY3WHp5Z0tSakFVVFMxbjZtMWV6WjY1OUd4WThteF80cnk5MWxsemplT1dYSDczeDc3UnNwdGxsVGY2Nkh0TVpERlM0U0o0?oc=5",
+        "date": "2026-12-26",
+        "title": "Ecuador landslides triggered by heavy rain leave 17 dead - Sky News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0lrQ2JpZmRfU0hDSmdQeW9zSFZjV1FVWlZZVWttMVB1S0VzMnVGQXRxLUsyMHZEd2p2VDJPQmZFQ0xyR2ljanZKNU5HcWFOYTY3WHp5Z0tSakFVVFMxbjZtMWV6WjY1OUd4WThteF80cnk5MWxsemplT1dYSDczeDc3UnNwdGxsVGY2Nkh0TVpERlM0U0o0?oc=5\" target=\"_blank\">Ecuador landslides triggered by heavy rain leave 17 dead</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sky News</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJenFhNmtVYzJVVVdEV2tvQjcxQmk2V1JSY2hJWHhjSW5fQnBhMHNucW94YXFYZF9iVVJtaUJuWWl1cVhocHR0WDByRzhUNUJ5SkNBQzdMM0ZuQjR2VXc1ZzVEVU1sd2Iwam44ZnVlbHdKZw?oc=5",
+        "date": "2026-12-26",
+        "title": "17 Killed in Ecuador Landslides as Heavy Rains Trigger Flooding - Khaama Press",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBJenFhNmtVYzJVVVdEV2tvQjcxQmk2V1JSY2hJWHhjSW5fQnBhMHNucW94YXFYZF9iVVJtaUJuWWl1cVhocHR0WDByRzhUNUJ5SkNBQzdMM0ZuQjR2VXc1ZzVEVU1sd2Iwam44ZnVlbHdKZw?oc=5\" target=\"_blank\">17 Killed in Ecuador Landslides as Heavy Rains Trigger Flooding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Khaama Press</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdm1jUzF2akRZcmcydGpIeFd6NXJfRTlUZE0zTXhzMXYtN1M3X0ctWVBpelZnRHpFNVl0cy1zdUV6ZWxBLThFT1BPQWJFV3RjUURDR1E2QU1WZ0JpUFc5QkJPeEI5R0lDbHBIdm93cUM0VUVJVFJpWHhySnNwWDl1Y3NJZWswOHFQMDl3QzN3?oc=5",
+        "date": "2026-12-26",
+        "title": "Ecuador landslides triggered by heavy rain kill 17 - The Business Standard",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNdm1jUzF2akRZcmcydGpIeFd6NXJfRTlUZE0zTXhzMXYtN1M3X0ctWVBpelZnRHpFNVl0cy1zdUV6ZWxBLThFT1BPQWJFV3RjUURDR1E2QU1WZ0JpUFc5QkJPeEI5R0lDbHBIdm93cUM0VUVJVFJpWHhySnNwWDl1Y3NJZWswOHFQMDl3QzN3?oc=5\" target=\"_blank\">Ecuador landslides triggered by heavy rain kill 17</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business Standard</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93N2NieU54WEN2dnFKQmV4UG9sSVctYkVDdFRNWDFHWURtdmVJZXRPb1ZoVW5sYVdXN1hMSDZtUWxmdjVHOWRZc3hVYzBuZ2g3UEVzRW9CdWc0M3VZNWRPOVlKc2IyYW15OE10MXJMc1lMeV8zOGc?oc=5",
+        "date": "2026-12-26",
+        "title": "Indonesia emergency: Massive landslide devastates Mandeh tourist area - International Business Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE93N2NieU54WEN2dnFKQmV4UG9sSVctYkVDdFRNWDFHWURtdmVJZXRPb1ZoVW5sYVdXN1hMSDZtUWxmdjVHOWRZc3hVYzBuZ2g3UEVzRW9CdWc0M3VZNWRPOVlKc2IyYW15OE10MXJMc1lMeV8zOGc?oc=5\" target=\"_blank\">Indonesia emergency: Massive landslide devastates Mandeh tourist area</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">International Business Times</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0hDQzc4Q2RNNzdRcDZVT3FNYmwyMEkzMFFmYzA5b0prd2U4eVdVamFpc3NFRVF5X2l0QVZ0a043bmk4QzlUM2hPcE5DQ2lBQXdlQnE4T0RUU1pOZzU5SS1BaUxkSm5Fd3Z2OTFsZnlzajFualVEMmNfU2s0SExXb0dtY1pzWW0teXFCek15cC0?oc=5",
+        "date": "2026-12-26",
+        "title": "Landslides in Ecuador's Esmeraldas province kill at least 17 people - MLQ.ai",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0hDQzc4Q2RNNzdRcDZVT3FNYmwyMEkzMFFmYzA5b0prd2U4eVdVamFpc3NFRVF5X2l0QVZ0a043bmk4QzlUM2hPcE5DQ2lBQXdlQnE4T0RUU1pOZzU5SS1BaUxkSm5Fd3Z2OTFsZnlzajFualVEMmNfU2s0SExXb0dtY1pzWW0teXFCek15cC0?oc=5\" target=\"_blank\">Landslides in Ecuador's Esmeraldas province kill at least 17 people</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MLQ.ai</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzdydVRJZ2ZUUnZYR3dkRjZMRG0xVFpqSkRsRjdmMm5heXhFOTc1Y0NMa1lEWTlBemdReV9VYllOQUtHbEpsRW5kUmU3NTF3Y1dERFAzTzJ0TW94NXZQRVlXbG0zVW80bjVibWFfYUhZODR3aDVjTTBvM19pN3ZhaVJRbGM?oc=5",
+        "date": "2026-12-26",
+        "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70 - AOL.co.uk",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzdydVRJZ2ZUUnZYR3dkRjZMRG0xVFpqSkRsRjdmMm5heXhFOTc1Y0NMa1lEWTlBemdReV9VYllOQUtHbEpsRW5kUmU3NTF3Y1dERFAzTzJ0TW94NXZQRVlXbG0zVW80bjVibWFfYUhZODR3aDVjTTBvM19pN3ZhaVJRbGM?oc=5\" target=\"_blank\">Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.co.uk</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ3BjQmlxLU5hRnNYT0MzWjh1NnEwbjVJeUxQNVkzSDRIZS1rTTNHM1dHX3Zlb0F3OW03Y2NSZThhSUx5Y1IzU1llLVEwXy03VlpGamJnT01UUXhKWl9laXRlUmpRU1BMYzBHNk9GVHNPYUtaVGg3bVBzM25aS2FfZUozc05yOGxvdnNoeWppSE9hN3ZKVWZSWW1mY252WUl5QUww?oc=5",
+        "date": "2026-12-26",
+        "title": "Ecuador landslides triggered by heavy rain leave 17 dead - This is the Coast",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ3BjQmlxLU5hRnNYT0MzWjh1NnEwbjVJeUxQNVkzSDRIZS1rTTNHM1dHX3Zlb0F3OW03Y2NSZThhSUx5Y1IzU1llLVEwXy03VlpGamJnT01UUXhKWl9laXRlUmpRU1BMYzBHNk9GVHNPYUtaVGg3bVBzM25aS2FfZUozc05yOGxvdnNoeWppSE9hN3ZKVWZSWW1mY252WUl5QUww?oc=5\" target=\"_blank\">Ecuador landslides triggered by heavy rain leave 17 dead</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">This is the Coast</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ05RX1ZzMDRaeDVoTlVNZ25KYTF2c0ZPTEd1UGVOcVNXUWZMaG1sNEZhaEZfclZ0bHJtV3JNbVhqdURPaXNIckRDTXpiUl9LM0hDdzI5dVJZN0xTTEdvTUE0OHhFb0tGS2oxTWo4TXNPTnI4WWlIXzdjRkY4dU0yUDZNMnVlb21jNFBkSm83dFVNRzNKeXd0M1VpTWhXZUdtaDVyZXFB?oc=5",
+        "date": "2026-12-26",
+        "title": "At least 17 dead in Ecuador after landslides caused by rain - Informat.ro",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ05RX1ZzMDRaeDVoTlVNZ25KYTF2c0ZPTEd1UGVOcVNXUWZMaG1sNEZhaEZfclZ0bHJtV3JNbVhqdURPaXNIckRDTXpiUl9LM0hDdzI5dVJZN0xTTEdvTUE0OHhFb0tGS2oxTWo4TXNPTnI4WWlIXzdjRkY4dU0yUDZNMnVlb21jNFBkSm83dFVNRzNKeXd0M1VpTWhXZUdtaDVyZXFB?oc=5\" target=\"_blank\">At least 17 dead in Ecuador after landslides caused by rain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Informat.ro</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sdUFDSkIwZms4aHRMM3JwTjJMMnR3NWxvcjB3ZWt3LUtNRWJ2b0JiT2cxeTlKbUppOFFob0NpMTFtNFFjNHltd21PWVhHYy1H?oc=5",
+        "date": "2026-12-26",
+        "title": "Landslides caused by heavy rains kill 17 in Ecuador - Trend News Agency",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sdUFDSkIwZms4aHRMM3JwTjJMMnR3NWxvcjB3ZWt3LUtNRWJ2b0JiT2cxeTlKbUppOFFob0NpMTFtNFFjNHltd21PWVhHYy1H?oc=5\" target=\"_blank\">Landslides caused by heavy rains kill 17 in Ecuador</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Trend News Agency</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObElZRGVWaURqdUpIank3b281RXpmOU1KTjFveU1rMDNQOE5KV1FjMlRRR3cxSHQ2dDBFTVhoTzItM1psTy1oTk81eTBKbTN2cFZ5WEU1TGpMcHNtdjhIQTJ0aVU2dWNWb1h2NXFmRWo4MTM4bUhiUFBNclpQVldMcFN4ZDljWTZGQ1hpQ3MxNlJEWWlRZkNNZEZET0oxLWg0RmFLTk8wYUpsSXZuN0FqWmNwaXZhUHhRei1MQ2FYVnJkc1RDbGNjdElzTE4yRndRTlMwQ2JJbkVxM0otd0RDSkNB?oc=5",
+        "date": "2026-12-26",
+        "title": "DW News. . At least 115 people have died as the result of flash flooding and days of torrential downpour in Kinshasa, the capital of the Democratic Republic of the Congo, according to Kinshasa's provincial governor Daniel Bumba. \n\nBumba said that 81 of the deaths occurred from Wednesday to Thursday, and that several people were missing. #dwnews - Facebook",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxObElZRGVWaURqdUpIank3b281RXpmOU1KTjFveU1rMDNQOE5KV1FjMlRRR3cxSHQ2dDBFTVhoTzItM1psTy1oTk81eTBKbTN2cFZ5WEU1TGpMcHNtdjhIQTJ0aVU2dWNWb1h2NXFmRWo4MTM4bUhiUFBNclpQVldMcFN4ZDljWTZGQ1hpQ3MxNlJEWWlRZkNNZEZET0oxLWg0RmFLTk8wYUpsSXZuN0FqWmNwaXZhUHhRei1MQ2FYVnJkc1RDbGNjdElzTE4yRndRTlMwQ2JJbkVxM0otd0RDSkNB?oc=5\" target=\"_blank\">DW News. . At least 115 people have died as the result of flash flooding and days of torrential downpour in Kinshasa, the capital of the Democratic Republic of the Congo, according to Kinshasa's provincial governor Daniel Bumba. \n\nBumba said that 81 of the deaths occurred from Wednesday to Thursday, and that several people were missing. #dwnews</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facebook</font>",
+        "similarity_excluded": "No",
+        "score": 10,
+        "status": "posted",
+        "tweet": "\ud83c\udde8\ud83c\udde9 POST-EVENT Kinshasa: Flash floods from torrential rains kill at least 115, several missing. DW News",
+        "type": "news",
+        "tweet_id": "2136751357314969636",
+        "geo": {
+            "country": "Democratic Republic of the Congo",
+            "name": "Kinshasa",
+            "latitude": -4.4419,
+            "longitude": 15.2663,
+            "confidence": 0.95
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW92eEExWUV2bG5pX2dYODlBV2VZLXhqcVMwdk95M3pDaTVsM3liZGFXbjRlWHoyRE8tYnVmMjA5eDNzcTFwUEI1Tk5Ia3EyNnQ2T1RzZ1ZoZEU2bGlxeFZfM0tULVBETS1ydGV4R20yWUl0MWhpUU9pcHl1RlRveFczT0dkRHBZeUZhZHp1TDNQUUwzTGs1Nm84MW5FTzJYWmNKbjVvYlVZZGRmOFctcVd3S0t0WDg?oc=5",
+        "date": "2026-12-26",
+        "title": "Will the Satilla River flood Waycross? Major flooding is forecast, with a crest near the record on Sunday - Nacionale",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW92eEExWUV2bG5pX2dYODlBV2VZLXhqcVMwdk95M3pDaTVsM3liZGFXbjRlWHoyRE8tYnVmMjA5eDNzcTFwUEI1Tk5Ia3EyNnQ2T1RzZ1ZoZEU2bGlxeFZfM0tULVBETS1ydGV4R20yWUl0MWhpUU9pcHl1RlRveFczT0dkRHBZeUZhZHp1TDNQUUwzTGs1Nm84MW5FTzJYWmNKbjVvYlVZZGRmOFctcVd3S0t0WDg?oc=5\" target=\"_blank\">Will the Satilla River flood Waycross? Major flooding is forecast, with a crest near the record on Sunday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 FORECAST Waycross, Georgia: Satilla River major flood forecast with crest near record Sunday (Nacionale)",
+        "type": "news",
+        "tweet_id": "2136751921255833645",
+        "geo": {
+            "country": "United States",
+            "name": "Waycross",
+            "latitude": 31.2138,
+            "longitude": -82.354,
+            "confidence": 0.9
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV243RkF3YzM2NE81U1RoU2Z5TEcwcU9CdHRKbVR5b1dvcXNlcFBiTm9sSk5ISFd1VE9nb3RmbWhwZVFvU3ZmN294eEdYWFNEalFhMlRtbzh6aDNzUFREN3FjTzNEaENaTjNESkQyLW5pdHRtdWZabVF0eXZLNHFpQ0c2ejNuaG8xMlhYcGdzNmF1dXdROTJOd1hSRV9GSlpzWXc?oc=5",
+        "date": "2026-12-26",
+        "title": "Landslides triggered by heavy rain kill 17 in Ecuador\u2019s Esmeraldas province - Goa Chronicle",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNV243RkF3YzM2NE81U1RoU2Z5TEcwcU9CdHRKbVR5b1dvcXNlcFBiTm9sSk5ISFd1VE9nb3RmbWhwZVFvU3ZmN294eEdYWFNEalFhMlRtbzh6aDNzUFREN3FjTzNEaENaTjNESkQyLW5pdHRtdWZabVF0eXZLNHFpQ0c2ejNuaG8xMlhYcGdzNmF1dXdROTJOd1hSRV9GSlpzWXc?oc=5\" target=\"_blank\">Landslides triggered by heavy rain kill 17 in Ecuador\u2019s Esmeraldas province</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Goa Chronicle</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddea\ud83c\udde8 POST-EVENT Esmeraldas: Landslides triggered by heavy rain kill 17",
+        "type": "news",
+        "tweet_id": "2136752470248321503",
+        "geo": {
+            "country": "Ecuador",
+            "name": "Esmeraldas",
+            "latitude": 0.97,
+            "longitude": -79.65,
+            "confidence": 0.85
         }
     }
 ]
