@@ -4250,5 +4250,14 @@
         "score": 2,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": null,
+        "date": "2026-12-27",
+        "status": "posted",
+        "tweet": "Top flood fatality countries 2020-2025:\n1. \ud83c\uddee\ud83c\uddf3 India: 9,500\n2. \ud83c\uddf5\ud83c\uddf0 Pakistan: 7,200\n3. \ud83c\udde8\ud83c\uddf3 China: 5,800\n4. \ud83c\udde7\ud83c\udde9 Bangladesh: 4,100\n5. \ud83c\uddf3\ud83c\uddec Nigeria: 2,900",
+        "type": "statistical",
+        "category": "global flood fatalities and trends",
+        "tweet_id": "2137294744749257081"
     }
 ]
