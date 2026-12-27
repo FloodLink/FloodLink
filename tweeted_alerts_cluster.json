@@ -9430,7 +9430,7 @@
     "rain_mm": 46.56,
     "soil_moisture": 0.643,
     "raw_dynamic_score": 7.404,
-    "last_updated": "2026-03-28T21:30:50.345292Z",
+    "last_updated": "2026-12-27T03:54:07.352123Z",
     "last_tweeted_at": "2026-03-28T18:36:37.851425Z",
     "tweet_id": "2037962374301229473",
     "resolved": false
@@ -43391,7 +43391,7 @@
     "rain_mm": 43.94,
     "soil_moisture": 0.645,
     "raw_dynamic_score": 6.994,
-    "last_updated": "2026-11-11T21:50:55.152461Z",
+    "last_updated": "2026-12-27T03:54:07.352123Z",
     "last_tweeted_at": "2026-11-11T13:28:57.338210Z",
     "tweet_id": "2120510131293069503",
     "resolved": false
@@ -49256,7 +49256,7 @@
     "rain_mm": 56.25,
     "soil_moisture": 0.701,
     "raw_dynamic_score": 9.239,
-    "last_updated": "2026-12-21T20:52:23.548102Z",
+    "last_updated": "2026-12-27T03:54:07.352123Z",
     "last_tweeted_at": "2026-12-21T10:07:46.947218Z",
     "tweet_id": "2134954499852603721",
     "resolved": false
@@ -49769,9 +49769,39 @@
     "rain_mm": 36.5,
     "soil_moisture": 1.0,
     "raw_dynamic_score": 6.981,
-    "last_updated": "2026-12-26T21:26:36.108392Z",
+    "last_updated": "2026-12-27T03:54:07.352123Z",
     "last_tweeted_at": "2026-12-26T21:26:36.108392Z",
     "tweet_id": "2136936779655606352",
+    "resolved": false
+  },
+  "36.9081,30.6956": {
+    "country": "Türkiye",
+    "name": "Antalya",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": 36.90812,
+    "longitude": 30.69556,
+    "rain_mm": 53.81,
+    "soil_moisture": 0.673,
+    "raw_dynamic_score": 8.701,
+    "last_updated": "2026-12-27T03:54:07.352123Z",
+    "last_tweeted_at": "2026-12-27T03:54:07.352123Z",
+    "tweet_id": "2137034313774551416",
+    "resolved": false
+  },
+  "36.8916,30.7650": {
+    "country": "Türkiye",
+    "name": "Muratpaşa",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": 36.89157,
+    "longitude": 30.76498,
+    "rain_mm": 53.81,
+    "soil_moisture": 0.673,
+    "raw_dynamic_score": 8.701,
+    "last_updated": "2026-12-27T03:54:07.352123Z",
+    "last_tweeted_at": "2026-12-27T03:54:07.352123Z",
+    "tweet_id": "2137034313774551416",
     "resolved": false
   }
 }
