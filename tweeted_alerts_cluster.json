@@ -9430,7 +9430,7 @@
     "rain_mm": 46.56,
     "soil_moisture": 0.643,
     "raw_dynamic_score": 7.404,
-    "last_updated": "2026-12-27T03:54:07.352123Z",
+    "last_updated": "2026-12-27T12:37:40.361482Z",
     "last_tweeted_at": "2026-03-28T18:36:37.851425Z",
     "tweet_id": "2037962374301229473",
     "resolved": false
@@ -43391,7 +43391,7 @@
     "rain_mm": 43.94,
     "soil_moisture": 0.645,
     "raw_dynamic_score": 6.994,
-    "last_updated": "2026-12-27T03:54:07.352123Z",
+    "last_updated": "2026-12-27T12:37:40.361482Z",
     "last_tweeted_at": "2026-11-11T13:28:57.338210Z",
     "tweet_id": "2120510131293069503",
     "resolved": false
@@ -49256,7 +49256,7 @@
     "rain_mm": 56.25,
     "soil_moisture": 0.701,
     "raw_dynamic_score": 9.239,
-    "last_updated": "2026-12-27T03:54:07.352123Z",
+    "last_updated": "2026-12-27T12:37:40.361482Z",
     "last_tweeted_at": "2026-12-21T10:07:46.947218Z",
     "tweet_id": "2134954499852603721",
     "resolved": false
@@ -49784,7 +49784,7 @@
     "rain_mm": 53.81,
     "soil_moisture": 0.673,
     "raw_dynamic_score": 8.701,
-    "last_updated": "2026-12-27T03:54:07.352123Z",
+    "last_updated": "2026-12-27T12:37:40.361482Z",
     "last_tweeted_at": "2026-12-27T03:54:07.352123Z",
     "tweet_id": "2137034313774551416",
     "resolved": false
@@ -49802,6 +49802,21 @@
     "last_updated": "2026-12-27T03:54:07.352123Z",
     "last_tweeted_at": "2026-12-27T03:54:07.352123Z",
     "tweet_id": "2137034313774551416",
+    "resolved": false
+  },
+  "36.0751,32.8369": {
+    "country": "Türkiye",
+    "name": "Anamur",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": 36.07508,
+    "longitude": 32.83691,
+    "rain_mm": 37.56,
+    "soil_moisture": 1.0,
+    "raw_dynamic_score": 7.184,
+    "last_updated": "2026-12-27T12:37:40.361482Z",
+    "last_tweeted_at": "2026-12-27T12:37:40.361482Z",
+    "tweet_id": "2137166054421881148",
     "resolved": false
   }
 }
