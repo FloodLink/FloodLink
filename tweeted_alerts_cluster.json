@@ -13139,22 +13139,6 @@
     "tweet_id": "2052345894519918853",
     "resolved": false
   },
-  "-34.1003,-56.2148": {
-    "country": "Uruguay",
-    "name": "Florida",
-    "risk_level": "None",
-    "tweeted_level": "None",
-    "latitude": -34.10032,
-    "longitude": -56.21477,
-    "rain_mm": 0.0,
-    "soil_moisture": 0.574,
-    "raw_dynamic_score": 0.0,
-    "last_updated": "2026-12-26T21:26:36.108392Z",
-    "last_tweeted_at": "2026-12-26T21:26:36.108392Z",
-    "tweet_id": "2136937032504991839",
-    "resolved": true,
-    "resolved_at": "2026-12-26T21:26:36.108392Z"
-  },
   "21.3996,105.2222": {
     "country": "Viet Nam",
     "name": "Phú Thọ",
