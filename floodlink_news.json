@@ -3835,5 +3835,269 @@
         "tweet": "\ud83c\uddf3\ud83c\uddf1 The Netherlands maintains 3,700 km of primary levees and dikes protecting areas below sea level.",
         "type": "infrastructure",
         "tweet_id": "2138151345538383943"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzdqN0huenZCLS0zbVgxcE0tVVMxOHB1Nnh3STlCbVNObmQxM2ZUbUVOY1FPeXlNczJ5amFyQWhrSkZGTWdfZ0pLd0ZTNDIwRmdVQXFXM3lfSW50cTJsMU1ybk1tRHFFa3hhOWJ5dUZrZGZYR29rVVlZdUVTTHN5NUE1NktGNXhnR2huTXdYMk1jZnI3bTFrSnNPaw?oc=5",
+        "date": "2026-12-30",
+        "title": "Flash flood warning issued for Monterey County and Santa Cruz County - KSBW",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzdqN0huenZCLS0zbVgxcE0tVVMxOHB1Nnh3STlCbVNObmQxM2ZUbUVOY1FPeXlNczJ5amFyQWhrSkZGTWdfZ0pLd0ZTNDIwRmdVQXFXM3lfSW50cTJsMU1ybk1tRHFFa3hhOWJ5dUZrZGZYR29rVVlZdUVTTHN5NUE1NktGNXhnR2huTXdYMk1jZnI3bTFrSnNPaw?oc=5\" target=\"_blank\">Flash flood warning issued for Monterey County and Santa Cruz County</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KSBW</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZWVQUG5XU1F0UHdfVVdBWnJaWE9QUXNXZmdjUTZpemJpLVJqU0pDY25RQ1JxUlZrMnA0OG9PTkhJWTI4QWVUYlJCNjZXT3U3SFg1YWsySkQ0c1ZZYlJwUTVoT3RMNFZJaEQ1NzAtVVlVc050TjBjYkgweWlkTkdJRzdvY0dwdjRwNVRvYVE3RUNYUDBVcGFfanV5VTRDcUZlZEZNLUdlRHpPMG9aWjJHM240aDRpXzFZY1lmdWhRQ2hyYkE3a2NmR2d2VEV0ajRGV2FDVU44OERTTkp2VF9oa21YYw?oc=5",
+        "date": "2026-12-30",
+        "title": "Storm live updates: Evacuation orders issued for Marin, Santa Cruz counties due to flooding - ABC7 Bay Area",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZWVQUG5XU1F0UHdfVVdBWnJaWE9QUXNXZmdjUTZpemJpLVJqU0pDY25RQ1JxUlZrMnA0OG9PTkhJWTI4QWVUYlJCNjZXT3U3SFg1YWsySkQ0c1ZZYlJwUTVoT3RMNFZJaEQ1NzAtVVlVc050TjBjYkgweWlkTkdJRzdvY0dwdjRwNVRvYVE3RUNYUDBVcGFfanV5VTRDcUZlZEZNLUdlRHpPMG9aWjJHM240aDRpXzFZY1lmdWhRQ2hyYkE3a2NmR2d2VEV0ajRGV2FDVU44OERTTkp2VF9oa21YYw?oc=5\" target=\"_blank\">Storm live updates: Evacuation orders issued for Marin, Santa Cruz counties due to flooding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Bay Area</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2138271624436605027",
+        "geo": {
+            "country": "United States",
+            "name": "Marin and Santa Cruz counties, California",
+            "latitude": 37.9,
+            "longitude": -122.4,
+            "confidence": 0.9
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lRWRJMmFxbU4wTHhDOVlSQWktSXJZeWNHdWZIbU1EWk5HZTNZMEMxVU9Sc2xnYjRFcVlGem1JLU1QMXF4MTVPbmZ0MkZBcmotMlNqVXlHRnhYelptaVRCM3RqQ19leVFLVFlHeGxQRQ?oc=5",
+        "date": "2026-12-30",
+        "title": "UPDATE: Flash flood warning affecting Monterey County early Wednesday morning - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5lRWRJMmFxbU4wTHhDOVlSQWktSXJZeWNHdWZIbU1EWk5HZTNZMEMxVU9Sc2xnYjRFcVlGem1JLU1QMXF4MTVPbmZ0MkZBcmotMlNqVXlHRnhYelptaVRCM3RqQ19leVFLVFlHeGxQRQ?oc=5\" target=\"_blank\">UPDATE: Flash flood warning affecting Monterey County early Wednesday morning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFZHNhZnZLbjZ0TTZCeG5RcGJEaTUzNDJQOEZxemNMd0RDbVFrR1lkRjZ5UXFwNVo2aTFOVVYxNXRqeGk3YmRuaWhSRVg4cDdHMVZSQTdVNms5cFluY3lRcUtnRDhIdmpzWG1qZWI0NA?oc=5",
+        "date": "2026-12-30",
+        "title": "UPDATE: Flash flood warning affecting Santa Cruz County Wednesday morning - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBFZHNhZnZLbjZ0TTZCeG5RcGJEaTUzNDJQOEZxemNMd0RDbVFrR1lkRjZ5UXFwNVo2aTFOVVYxNXRqeGk3YmRuaWhSRVg4cDdHMVZSQTdVNms5cFluY3lRcUtnRDhIdmpzWG1qZWI0NA?oc=5\" target=\"_blank\">UPDATE: Flash flood warning affecting Santa Cruz County Wednesday morning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWdBT3J3djdtZnJtNElOS2JuLVEtNGFWZmFlOEw0ZDlnNGxJLW1PX01qdVM4ejlQYzJEWmUtUVdDQ2N6Zy1EeTducW1KM1BGUDVaeVlCTFB4VzZrU3FJUHAxa3RZQzV2dDNYcGx0NFFwWUdtWlR4S1ZQY055c0dWd0luTklDTGY0bngtVDNfYmxnVEZKM1dWYVhSLUtuTXdiVktuYjh1NmZDSkwyZXBiRFMwWDI0bDV0c1YxNi1RVTJ1QQ?oc=5",
+        "date": "2026-12-30",
+        "title": "National Weather Service issues flood watch for Lucas Fire burn area due to winter storms - Lake County News,California",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWdBT3J3djdtZnJtNElOS2JuLVEtNGFWZmFlOEw0ZDlnNGxJLW1PX01qdVM4ejlQYzJEWmUtUVdDQ2N6Zy1EeTducW1KM1BGUDVaeVlCTFB4VzZrU3FJUHAxa3RZQzV2dDNYcGx0NFFwWUdtWlR4S1ZQY055c0dWd0luTklDTGY0bngtVDNfYmxnVEZKM1dWYVhSLUtuTXdiVktuYjh1NmZDSkwyZXBiRFMwWDI0bDV0c1YxNi1RVTJ1QQ?oc=5\" target=\"_blank\">National Weather Service issues flood watch for Lucas Fire burn area due to winter storms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lake County News,California</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43WllxZlJ3LVB0MDhzbGRoN1J5RlQ2OFFoUFRaNEFEcWxXVExRcXY4b05SR3lHdlFmQ1A5UmcxeXlyX0gwSjJ4WmhoMk4zbHVPczAyOFpncDd2cnhubmlMenYyVXQ4WnowY2JJZzIyMA?oc=5",
+        "date": "2026-12-30",
+        "title": "UPDATE: The current flash flood warning for Marin County will expire at 1 a.m. - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE43WllxZlJ3LVB0MDhzbGRoN1J5RlQ2OFFoUFRaNEFEcWxXVExRcXY4b05SR3lHdlFmQ1A5UmcxeXlyX0gwSjJ4WmhoMk4zbHVPczAyOFpncDd2cnhubmlMenYyVXQ4WnowY2JJZzIyMA?oc=5\" target=\"_blank\">UPDATE: The current flash flood warning for Marin County will expire at 1 a.m.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSSUhneTB4MGFyWDF6SmlmUzRndzEzVXYyM2VhZUJlUGMyQi1wZ2hyRXBicHp3d3pPV0RXSVZGVWdaSi1NZ1AyQ2ZUTkJtVXMzYUZtdWltM3IxQmNwbGZDTk9meHI5S2Z2TUZ5Y1MyQQ?oc=5",
+        "date": "2026-12-30",
+        "title": "UPDATE: Flood warning for Santa Cruz County until early Wednesday evening - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBSSUhneTB4MGFyWDF6SmlmUzRndzEzVXYyM2VhZUJlUGMyQi1wZ2hyRXBicHp3d3pPV0RXSVZGVWdaSi1NZ1AyQ2ZUTkJtVXMzYUZtdWltM3IxQmNwbGZDTk9meHI5S2Z2TUZ5Y1MyQQ?oc=5\" target=\"_blank\">UPDATE: Flood warning for Santa Cruz County until early Wednesday evening</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JSFByd2JYOU1NbHpnU2tWaThpc2d0UzJZUEV1X0FGODk3WHhqeHJEdmhOM3BFRThtbVlwSGNZT3RQU1pMT1QyWUxuRW10XzY0aDNyR0VzbFhjTmdYanl0cHpjZkJ6OU5mQjZJUndPUQ?oc=5",
+        "date": "2026-12-30",
+        "title": "UPDATE: Flood warning issued for Monterey County until further notice - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5JSFByd2JYOU1NbHpnU2tWaThpc2d0UzJZUEV1X0FGODk3WHhqeHJEdmhOM3BFRThtbVlwSGNZT3RQU1pMT1QyWUxuRW10XzY0aDNyR0VzbFhjTmdYanl0cHpjZkJ6OU5mQjZJUndPUQ?oc=5\" target=\"_blank\">UPDATE: Flood warning issued for Monterey County until further notice</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2ZYQldMUTJ2MXdUQzZ1ekY2R0ZSbU82VDVzaVVYSl9YX29EejYwc0xLblMycEp5aFZxOXRXd1c3MmVQZ1RiRlo0RDczVnY5WVd3ZUYzSXdfa2VvRE10MkVGbjEwQnlfbVNZeUpwZ1JNaVhIY09VMEo4VXdXZHhkOGFXMzdjWDVTU3FXMmRVbFZuN2U3RTBNRjJiSXAteS03VEZYdlA4MEVqVXJ3TWZHZl9yTkNNWFo0dm5kcGlyQdIBxAFBVV95cUxOR3g1VTMwbGtHMVRHOHFiU21OQ3BhdlBPSWtubEdVQm1LN1pLMXZ3MU5qWnFPUUpQUi1POE9hQVJnRzBOT0xBSENnS0UyUHBkOWdlRDZySkN5ZDU0OGFrUU9BVnBwNUl5MWs0RWdkNnpQSC1vNDVVcFRnM2lBWjhHV1NTTFd4RGx3UXpkYzB5UjFIUDZVdi1KNjNVSFRpRndqV3FqODEzeWU5YTZNZ3I2ejM1MG5nSGZXbkJvVEFWQ1ZpQ0R1?oc=5",
+        "date": "2026-12-30",
+        "title": "Intense atmospheric river slams California with dangerous flash flooding, feet of snow and blizzard conditions - FOX Weather",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2ZYQldMUTJ2MXdUQzZ1ekY2R0ZSbU82VDVzaVVYSl9YX29EejYwc0xLblMycEp5aFZxOXRXd1c3MmVQZ1RiRlo0RDczVnY5WVd3ZUYzSXdfa2VvRE10MkVGbjEwQnlfbVNZeUpwZ1JNaVhIY09VMEo4VXdXZHhkOGFXMzdjWDVTU3FXMmRVbFZuN2U3RTBNRjJiSXAteS03VEZYdlA4MEVqVXJ3TWZHZl9yTkNNWFo0dm5kcGlyQdIBxAFBVV95cUxOR3g1VTMwbGtHMVRHOHFiU21OQ3BhdlBPSWtubEdVQm1LN1pLMXZ3MU5qWnFPUUpQUi1POE9hQVJnRzBOT0xBSENnS0UyUHBkOWdlRDZySkN5ZDU0OGFrUU9BVnBwNUl5MWs0RWdkNnpQSC1vNDVVcFRnM2lBWjhHV1NTTFd4RGx3UXpkYzB5UjFIUDZVdi1KNjNVSFRpRndqV3FqODEzeWU5YTZNZ3I2ejM1MG5nSGZXbkJvVEFWQ1ZpQ0R1?oc=5\" target=\"_blank\">Intense atmospheric river slams California with dangerous flash flooding, feet of snow and blizzard conditions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX Weather</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2138272178445431185",
+        "geo": {
+            "country": "United States",
+            "name": "California",
+            "latitude": 37.0,
+            "longitude": -120.0,
+            "confidence": 0.9
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNUNjS3BTVXVUVW9BUU1rbENRbTRmTGx4RHFtN3phSE0xSy04bTdVamhFY25talNwVE9rOTlmcnRoc3BnU2M5WUdsSllNUDE0WlhKUThJRkFaRUxrdV9yaGNlN1N5dW1pd1RLajN1eWJBRWxFSWk2dW1jRXdEUmR3QjVaak9nX1I0V0l0ZXo4V1FLX1JUSUVXRXEtenltNGxNbkZkNUxyOTlpckdTcDFiTkI4V1lPVFoxNzkyR3RaN2Y4ZkZ4S2dR?oc=5",
+        "date": "2026-12-30",
+        "title": "Flood watch issued for Apple/Lucerne Valleys from Thursday to Saturday due to substantial rain - San Bernardino Sun",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNNUNjS3BTVXVUVW9BUU1rbENRbTRmTGx4RHFtN3phSE0xSy04bTdVamhFY25talNwVE9rOTlmcnRoc3BnU2M5WUdsSllNUDE0WlhKUThJRkFaRUxrdV9yaGNlN1N5dW1pd1RLajN1eWJBRWxFSWk2dW1jRXdEUmR3QjVaak9nX1I0V0l0ZXo4V1FLX1JUSUVXRXEtenltNGxNbkZkNUxyOTlpckdTcDFiTkI4V1lPVFoxNzkyR3RaN2Y4ZkZ4S2dR?oc=5\" target=\"_blank\">Flood watch issued for Apple/Lucerne Valleys from Thursday to Saturday due to substantial rain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">San Bernardino Sun</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54b2E0TG1ocU1JTWhJZmYtMUwzZ19JamJxT0JaUEFvOFBTQTlPMWp5TkdIX2JUazdHNWRwSXZsaU1NeHZBREZXdXNLNUh5SDY5SjdlMUM0VGV5cUdSSDVFdElQTEVPbXR5ZGFNMVNOY3UtLWk0S0x0TWo5SQ?oc=5",
+        "date": "2026-12-30",
+        "title": "A huge El Ni\u00f1o-fueled storm system is moving in SoCal. Here's the latest - LAist",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE54b2E0TG1ocU1JTWhJZmYtMUwzZ19JamJxT0JaUEFvOFBTQTlPMWp5TkdIX2JUazdHNWRwSXZsaU1NeHZBREZXdXNLNUh5SDY5SjdlMUM0VGV5cUdSSDVFdElQTEVPbXR5ZGFNMVNOY3UtLWk0S0x0TWo5SQ?oc=5\" target=\"_blank\">A huge El Ni\u00f1o-fueled storm system is moving in SoCal. Here's the latest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LAist</font>",
+        "similarity_excluded": "No",
+        "score": 4,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUFZRc2syelNjb1JRb1ZrQTlsMzVCNGkxSXA3d055S1JMQmgzVlcwb3dQYVo2OGM1d241RVB6ZWtpZ0xPTzRJcDg1SjZJWWZVQ2ZOcmNZM1B4QmV2RGVRS2tFOXBUdDRBRVZIZTkyeUxYYmdLVkhEUnZFaE5iSmNJZXNLZw?oc=5",
+        "date": "2026-12-30",
+        "title": "Flooding tonight into Wednesday morning - KSBW",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPUFZRc2syelNjb1JRb1ZrQTlsMzVCNGkxSXA3d055S1JMQmgzVlcwb3dQYVo2OGM1d241RVB6ZWtpZ0xPTzRJcDg1SjZJWWZVQ2ZOcmNZM1B4QmV2RGVRS2tFOXBUdDRBRVZIZTkyeUxYYmdLVkhEUnZFaE5iSmNJZXNLZw?oc=5\" target=\"_blank\">Flooding tonight into Wednesday morning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KSBW</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObG1MY2NfRnlPMWxKTXMyeXZ1SG05QTR5TkZqVXlTc05mQ3RIYUZ4VUV0N1ZJYVRVMllhdEU3aTdUUVhUTWp6d05RVE44VTlOT09EVzhGZkNkVThhRDdxTTBGeE9kdDJPRDhqME5QOElaZEM5TVUzQy1feVR4Tkhyci1NdEJhUU5hdTFONFMzNjRYX21lUDBUZFB4WlRMeWlU?oc=5",
+        "date": "2026-12-30",
+        "title": "Flash flooding after heavy rainfall in California - CNN",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxObG1MY2NfRnlPMWxKTXMyeXZ1SG05QTR5TkZqVXlTc05mQ3RIYUZ4VUV0N1ZJYVRVMllhdEU3aTdUUVhUTWp6d05RVE44VTlOT09EVzhGZkNkVThhRDdxTTBGeE9kdDJPRDhqME5QOElaZEM5TVUzQy1feVR4Tkhyci1NdEJhUU5hdTFONFMzNjRYX21lUDBUZFB4WlRMeWlU?oc=5\" target=\"_blank\">Flash flooding after heavy rainfall in California</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjI3bnFkeGRDS2R1WFNzd0xqTHkyeVp3S21PQTd6M0Z5SXkzY1lyZHBhMy1wcUdWNHF4VkEyZHU4dnVFMkswQVQ3ZmljdlFrQkFqSExNbDlpcVlsNjZ6UWZXek92a19OQ2hwXzB0Q1VvZDB0RFRyRmVQNVpvUGFZVi1DUGFVaFFUT0pjRlRrVklUcFZhc25jeG1mOVpDZS1NaWRWWVl5WmJfbFUyWEJvcGh0OXlrc3VVMF9MZHB6bw?oc=5",
+        "date": "2026-12-30",
+        "title": "Rare \u2018high risk\u2019 warning issued for L.A. area Friday as massive storm forecast worsens - Los Angeles Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjI3bnFkeGRDS2R1WFNzd0xqTHkyeVp3S21PQTd6M0Z5SXkzY1lyZHBhMy1wcUdWNHF4VkEyZHU4dnVFMkswQVQ3ZmljdlFrQkFqSExNbDlpcVlsNjZ6UWZXek92a19OQ2hwXzB0Q1VvZDB0RFRyRmVQNVpvUGFZVi1DUGFVaFFUT0pjRlRrVklUcFZhc25jeG1mOVpDZS1NaWRWWVl5WmJfbFUyWEJvcGh0OXlrc3VVMF9MZHB6bw?oc=5\" target=\"_blank\">Rare \u2018high risk\u2019 warning issued for L.A. area Friday as massive storm forecast worsens</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xVjhsQmdNYU9LMzVWbGd3bzZJbkpJLTNxWWM3Zm5mTFBoYWt5azZHaHNEcUtNd2VQc2NjcV8ySWtyTDhOSmgwV3dZQTBRaWtUczZrMk5ZTUl5eGRWOWxoQlN2cGo4bG96UDdmVUZUT1JCdFBqbGp2elE4WQ?oc=5",
+        "date": "2026-12-30",
+        "title": "Atmospheric river floods Bay Area as Southern California faces High Risk of excessive rainfall - The Watchers - Watching the world evolve and transform",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9xVjhsQmdNYU9LMzVWbGd3bzZJbkpJLTNxWWM3Zm5mTFBoYWt5azZHaHNEcUtNd2VQc2NjcV8ySWtyTDhOSmgwV3dZQTBRaWtUczZrMk5ZTUl5eGRWOWxoQlN2cGo4bG96UDdmVUZUT1JCdFBqbGp2elE4WQ?oc=5\" target=\"_blank\">Atmospheric river floods Bay Area as Southern California faces High Risk of excessive rainfall</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Watchers - Watching the world evolve and transform</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2N2ZmWDdEZmR6N09aNllEZ09vSkRPOWpDSVl0cTJlVHRuYkNGNTA0em9zZE1yMi03Zk53WjVGcmF6SXBnZ2tTRXBvVzdlLUtJVlAxX1RBMzg3UllLSS1STG1VUzlRRmNYXzFhdDFDcw?oc=5",
+        "date": "2026-12-30",
+        "title": "UPDATE: Flood advisory issued for Bay Area until early Wednesday morning - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFA2N2ZmWDdEZmR6N09aNllEZ09vSkRPOWpDSVl0cTJlVHRuYkNGNTA0em9zZE1yMi03Zk53WjVGcmF6SXBnZ2tTRXBvVzdlLUtJVlAxX1RBMzg3UllLSS1STG1VUzlRRmNYXzFhdDFDcw?oc=5\" target=\"_blank\">UPDATE: Flood advisory issued for Bay Area until early Wednesday morning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnBHSEZNMHdxR2dXdklnbER1bkZqR2V5Q21keEVDVGJsbjFnRTRaMFgyb1Y1d2JxeF9tUmp4cXl3NFVNRmh0WG0zZVhIVFlEbGxoYzY1cXJtZTBQUlcwX2hjNnhyYzVUYlM3VTNPd0JGdzcyLXhWZUpaa2tWd0lXNzRSV0l0QmEyTks4?oc=5",
+        "date": "2026-12-30",
+        "title": "Marin flooding: Dramatic videos show San Anselmo downtown underwater; Kentfield also hit - San Francisco Chronicle",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnBHSEZNMHdxR2dXdklnbER1bkZqR2V5Q21keEVDVGJsbjFnRTRaMFgyb1Y1d2JxeF9tUmp4cXl3NFVNRmh0WG0zZVhIVFlEbGxoYzY1cXJtZTBQUlcwX2hjNnhyYzVUYlM3VTNPd0JGdzcyLXhWZUpaa2tWd0lXNzRSV0l0QmEyTks4?oc=5\" target=\"_blank\">Marin flooding: Dramatic videos show San Anselmo downtown underwater; Kentfield also hit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">San Francisco Chronicle</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc3dDTVlEZlk2UGtVRllCZEhSZjhZSVphNGUtdkhhUTh2SzZvdXJPM282QWZlR2ZTR2pLb0hwT0tJVUprOGFlM09hYVVLVll0RDRvb1RIcTNiWmlQT0JYR0ZvSEpLQ1g4MEdJWlJQTDBkZmV6dElWSmZTQl9rZzJuSzRBVEZmcnlzc0dOVE81TVA4LVBkOHJua0s3UkNGY1d4S1JkS0Z5N295RTd3REt2MzJ0dFFycmY5ZlpQN1VhT1F0WWd3LUdsaGJZMkg?oc=5",
+        "date": "2026-12-30",
+        "title": "December 29 Winter Storm: Evacuation orders in Santa Cruz County, tens of thousand without power - KSBW",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNc3dDTVlEZlk2UGtVRllCZEhSZjhZSVphNGUtdkhhUTh2SzZvdXJPM282QWZlR2ZTR2pLb0hwT0tJVUprOGFlM09hYVVLVll0RDRvb1RIcTNiWmlQT0JYR0ZvSEpLQ1g4MEdJWlJQTDBkZmV6dElWSmZTQl9rZzJuSzRBVEZmcnlzc0dOVE81TVA4LVBkOHJua0s3UkNGY1d4S1JkS0Z5N295RTd3REt2MzJ0dFFycmY5ZlpQN1VhT1F0WWd3LUdsaGJZMkg?oc=5\" target=\"_blank\">December 29 Winter Storm: Evacuation orders in Santa Cruz County, tens of thousand without power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KSBW</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjEyYWllQ0l0NEVrM1BEbTVLUjBMSll0Q1hTSXNwYm1wM0otMGJESGMwVmVJb3g1YW00ZHloRUFtMUdRRmxYYzF2MWNQSk9abU9ZTUN4WlpSQ01vODl6SEc0LVRuaURtRW9BanRLSWl3bWdzOThJaFV0djBkRjJEQlN4NDVIcXd6ZjZlWDE1MU9ESXJVZTZuN1dUSlFwOThXVzJWUENBSk5ITDJOSHFPWXJqaWg0N2JmUFpV?oc=5",
+        "date": "2026-12-30",
+        "title": "Where is it flash flooding in the Bay Area? San Anselmo, Rodeo, Hayward and Santa Cruz hit overnight - Nacionale",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjEyYWllQ0l0NEVrM1BEbTVLUjBMSll0Q1hTSXNwYm1wM0otMGJESGMwVmVJb3g1YW00ZHloRUFtMUdRRmxYYzF2MWNQSk9abU9ZTUN4WlpSQ01vODl6SEc0LVRuaURtRW9BanRLSWl3bWdzOThJaFV0djBkRjJEQlN4NDVIcXd6ZjZlWDE1MU9ESXJVZTZuN1dUSlFwOThXVzJWUENBSk5ITDJOSHFPWXJqaWg0N2JmUFpV?oc=5\" target=\"_blank\">Where is it flash flooding in the Bay Area? San Anselmo, Rodeo, Hayward and Santa Cruz hit overnight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSjhkM2JoUVBrOExsTHVXblFUR3lNNHU1MnlvZkZpVWRzQzY5cEN0aWpYclhxdml1VlZuVUpPWTk5T2hLQVUxa3d3Q2lfMmhBbUhrTUpUaG1rblpkNk4wRmRyY3pXRTJOajVfd3dEMFhjR0lITlRwYkVXWU1OUllhR2lJZDB1YlR2anFmNUY2OHY5WGZVOGpQckxXT3pHZEtNcUtzSU9XNUFxc285RHBGZFoyRdIBuAFBVV95cUxOYVZuV3g1cmZvVkpJLWN6VUNnNm9uMGQ0VXoteUpUNHp5LVZOX1lMQkYxTUdzYktnQWRlYXFRRU9rVnp4aEhyRHphLU43eXRHV0xqSDQ0LVk4OHEyQ1hHRGdvdEdBRmM2SXdsOEtsV0FHUlRkWUJ3anhIbTBjdjVscXVKRHZFSVppTDQxaUkwN3RzQnNVV3JJS3BNbWRzMTdnQThGdEZZbkF6ZWhlcjNzWmpUMHVWVjRI?oc=5",
+        "date": "2026-12-30",
+        "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day - Al Jazeera",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNSjhkM2JoUVBrOExsTHVXblFUR3lNNHU1MnlvZkZpVWRzQzY5cEN0aWpYclhxdml1VlZuVUpPWTk5T2hLQVUxa3d3Q2lfMmhBbUhrTUpUaG1rblpkNk4wRmRyY3pXRTJOajVfd3dEMFhjR0lITlRwYkVXWU1OUllhR2lJZDB1YlR2anFmNUY2OHY5WGZVOGpQckxXT3pHZEtNcUtzSU9XNUFxc285RHBGZFoyRdIBuAFBVV95cUxOYVZuV3g1cmZvVkpJLWN6VUNnNm9uMGQ0VXoteUpUNHp5LVZOX1lMQkYxTUdzYktnQWRlYXFRRU9rVnp4aEhyRHphLU43eXRHV0xqSDQ0LVk4OHEyQ1hHRGdvdEdBRmM2SXdsOEtsV0FHUlRkWUJ3anhIbTBjdjVscXVKRHZFSVppTDQxaUkwN3RzQnNVV3JJS3BNbWRzMTdnQThGdEZZbkF6ZWhlcjNzWmpUMHVWVjRI?oc=5\" target=\"_blank\">UN warns heavy rain worsening Gaza crisis as tents flood for second day</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
+        "similarity_excluded": "No",
+        "score": 5,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOU54ZnB1Rm5XU1hQTHMzTF9oRTNkR29mNFViNjBENHZWY01yVTU1X1RESmJ3VlRqY3pFa2dUcFREbVd5ODRpVnhoSHpqc3RHdTZsal9HR3liQ19tVjE2QTRkaFNmQ1BhX2haNmthUFhiU2FfbG1SM2ozRzJZNTREVGkxRUFnd2hhcVZwUXM4YjIxNmJNR1I4d2NvRmFZUGFnV3ZDN3drUVZBMlV6NFNYaXZVQWVUOU1GNGlmMQ?oc=5",
+        "date": "2026-12-30",
+        "title": "\u2018Relentless\u2019 El Ni\u00f1o storms saturating hillsides, creating a recipe for disaster - Los Angeles Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNOU54ZnB1Rm5XU1hQTHMzTF9oRTNkR29mNFViNjBENHZWY01yVTU1X1RESmJ3VlRqY3pFa2dUcFREbVd5ODRpVnhoSHpqc3RHdTZsal9HR3liQ19tVjE2QTRkaFNmQ1BhX2haNmthUFhiU2FfbG1SM2ozRzJZNTREVGkxRUFnd2hhcVZwUXM4YjIxNmJNR1I4d2NvRmFZUGFnV3ZDN3drUVZBMlV6NFNYaXZVQWVUOU1GNGlmMQ?oc=5\" target=\"_blank\">\u2018Relentless\u2019 El Ni\u00f1o storms saturating hillsides, creating a recipe for disaster</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZWVQUG5XU1F0UHdfVVdBWnJaWE9QUXNXZmdjUTZpemJpLVJqU0pDY25RQ1JxUlZrMnA0OG9PTkhJWTI4QWVUYlJCNjZXT3U3SFg1YWsySkQ0c1ZZYlJwUTVoT3RMNFZJaEQ1NzAtVVlVc050TjBjYkgweWlkTkdJRzdvY0dwdjRwNVRvYVE3RUNYUDBVcGFfanV5VTRDcUZlZEZNLUdlRHpPMG9aWjJHM240aDRpXzFZY1lmdWhRQ2hyYkE3a2NmR2d2VEV0ajRGV2FDVU44OERTTkp2VF9oa21YYw?oc=5",
+        "date": "2026-12-30",
+        "title": "Storm live updates: Evacuation orders issued for Marin, Santa Cruz counties due to flooding - ABC7 Bay Area",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZWVQUG5XU1F0UHdfVVdBWnJaWE9QUXNXZmdjUTZpemJpLVJqU0pDY25RQ1JxUlZrMnA0OG9PTkhJWTI4QWVUYlJCNjZXT3U3SFg1YWsySkQ0c1ZZYlJwUTVoT3RMNFZJaEQ1NzAtVVlVc050TjBjYkgweWlkTkdJRzdvY0dwdjRwNVRvYVE3RUNYUDBVcGFfanV5VTRDcUZlZEZNLUdlRHpPMG9aWjJHM240aDRpXzFZY1lmdWhRQ2hyYkE3a2NmR2d2VEV0ajRGV2FDVU44OERTTkp2VF9oa21YYw?oc=5\" target=\"_blank\">Storm live updates: Evacuation orders issued for Marin, Santa Cruz counties due to flooding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Bay Area</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 FORECAST Marin, Santa Cruz counties, CA: Flooding prompts evacuation orders (ABC7)",
+        "type": "news",
+        "tweet_id": "2138271624436605027",
+        "geo": {
+            "country": "United States",
+            "name": "Marin and Santa Cruz counties, California",
+            "latitude": 37.9,
+            "longitude": -122.4,
+            "confidence": 0.9
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2ZYQldMUTJ2MXdUQzZ1ekY2R0ZSbU82VDVzaVVYSl9YX29EejYwc0xLblMycEp5aFZxOXRXd1c3MmVQZ1RiRlo0RDczVnY5WVd3ZUYzSXdfa2VvRE10MkVGbjEwQnlfbVNZeUpwZ1JNaVhIY09VMEo4VXdXZHhkOGFXMzdjWDVTU3FXMmRVbFZuN2U3RTBNRjJiSXAteS03VEZYdlA4MEVqVXJ3TWZHZl9yTkNNWFo0dm5kcGlyQdIBxAFBVV95cUxOR3g1VTMwbGtHMVRHOHFiU21OQ3BhdlBPSWtubEdVQm1LN1pLMXZ3MU5qWnFPUUpQUi1POE9hQVJnRzBOT0xBSENnS0UyUHBkOWdlRDZySkN5ZDU0OGFrUU9BVnBwNUl5MWs0RWdkNnpQSC1vNDVVcFRnM2lBWjhHV1NTTFd4RGx3UXpkYzB5UjFIUDZVdi1KNjNVSFRpRndqV3FqODEzeWU5YTZNZ3I2ejM1MG5nSGZXbkJvVEFWQ1ZpQ0R1?oc=5",
+        "date": "2026-12-30",
+        "title": "Intense atmospheric river slams California with dangerous flash flooding, feet of snow and blizzard conditions - FOX Weather",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2ZYQldMUTJ2MXdUQzZ1ekY2R0ZSbU82VDVzaVVYSl9YX29EejYwc0xLblMycEp5aFZxOXRXd1c3MmVQZ1RiRlo0RDczVnY5WVd3ZUYzSXdfa2VvRE10MkVGbjEwQnlfbVNZeUpwZ1JNaVhIY09VMEo4VXdXZHhkOGFXMzdjWDVTU3FXMmRVbFZuN2U3RTBNRjJiSXAteS03VEZYdlA4MEVqVXJ3TWZHZl9yTkNNWFo0dm5kcGlyQdIBxAFBVV95cUxOR3g1VTMwbGtHMVRHOHFiU21OQ3BhdlBPSWtubEdVQm1LN1pLMXZ3MU5qWnFPUUpQUi1POE9hQVJnRzBOT0xBSENnS0UyUHBkOWdlRDZySkN5ZDU0OGFrUU9BVnBwNUl5MWs0RWdkNnpQSC1vNDVVcFRnM2lBWjhHV1NTTFd4RGx3UXpkYzB5UjFIUDZVdi1KNjNVSFRpRndqV3FqODEzeWU5YTZNZ3I2ejM1MG5nSGZXbkJvVEFWQ1ZpQ0R1?oc=5\" target=\"_blank\">Intense atmospheric river slams California with dangerous flash flooding, feet of snow and blizzard conditions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX Weather</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 FORECAST California: Atmospheric river triggers dangerous flash flooding with blizzard conditions. (FOX Weather)",
+        "type": "news",
+        "tweet_id": "2138272178445431185",
+        "geo": {
+            "country": "United States",
+            "name": "California",
+            "latitude": 37.0,
+            "longitude": -120.0,
+            "confidence": 0.9
+        }
     }
 ]
