@@ -45759,18 +45759,18 @@
     "rain_mm": 96.38,
     "soil_moisture": 0.646,
     "raw_dynamic_score": 15.352,
-    "last_updated": "2026-12-31T01:40:03.494505Z",
+    "last_updated": "2026-12-31T10:08:59.432878Z",
     "last_tweeted_at": "2026-12-30T21:10:57.208001Z",
     "tweet_id": "2138382640688275917",
     "resolved": false,
     "pending_downgrade": true,
-    "pending_target_level": "Medium",
-    "pending_set_at": "2026-12-31T01:40:03.494505Z",
+    "pending_target_level": "None",
+    "pending_set_at": "2026-12-31T10:08:59.432878Z",
     "pending_is_region": false,
-    "pending_observed_level": "Medium",
-    "pending_observed_rain_mm": 55.88,
-    "pending_observed_soil_moisture": 0.665,
-    "pending_observed_raw_dynamic_score": 8.994
+    "pending_observed_level": "None",
+    "pending_observed_rain_mm": 0.0,
+    "pending_observed_soil_moisture": 0.498,
+    "pending_observed_raw_dynamic_score": 0.0
   },
   "-0.9410,-79.2266": {
     "country": "Ecuador",
@@ -47582,11 +47582,15 @@
     "rain_mm": 39.25,
     "soil_moisture": 0.674,
     "raw_dynamic_score": 6.352,
-    "last_updated": "2026-12-31T01:40:03.494505Z",
+    "last_updated": "2026-12-31T10:08:59.432878Z",
     "last_tweeted_at": "2026-12-30T21:10:57.208001Z",
     "tweet_id": "2138382893617467741",
     "resolved": true,
-    "resolved_at": "2026-12-30T21:10:57.208001Z"
+    "resolved_at": "2026-12-30T21:10:57.208001Z",
+    "pending_downgrade": true,
+    "pending_target_level": "Low",
+    "pending_set_at": "2026-12-31T10:08:59.432878Z",
+    "pending_is_region": true
   },
   "-2.0561,101.3913": {
     "country": "Indonesia",
@@ -48138,7 +48142,7 @@
     "rain_mm": 55.75,
     "soil_moisture": 0.717,
     "raw_dynamic_score": 9.24,
-    "last_updated": "2026-12-29T21:49:28.907653Z",
+    "last_updated": "2026-12-31T10:08:59.432878Z",
     "last_tweeted_at": "2026-12-19T11:35:03.870238Z",
     "tweet_id": "2134251456371032528",
     "resolved": false
@@ -49233,7 +49237,7 @@
     "rain_mm": 56.25,
     "soil_moisture": 0.701,
     "raw_dynamic_score": 9.239,
-    "last_updated": "2026-12-27T12:37:40.361482Z",
+    "last_updated": "2026-12-31T10:08:59.432878Z",
     "last_tweeted_at": "2026-12-21T10:07:46.947218Z",
     "tweet_id": "2134954499852603721",
     "resolved": false
@@ -49593,7 +49597,7 @@
     "rain_mm": 70.56,
     "soil_moisture": 0.66,
     "raw_dynamic_score": 11.328,
-    "last_updated": "2026-12-30T21:10:57.208001Z",
+    "last_updated": "2026-12-31T10:08:59.432878Z",
     "last_tweeted_at": "2026-12-30T21:10:57.208001Z",
     "tweet_id": "2138382893617467741",
     "resolved": false
@@ -49773,7 +49777,7 @@
     "rain_mm": 84.88,
     "soil_moisture": 0.725,
     "raw_dynamic_score": 14.122,
-    "last_updated": "2026-12-30T21:10:57.208001Z",
+    "last_updated": "2026-12-31T10:08:59.432878Z",
     "last_tweeted_at": "2026-12-30T21:10:57.208001Z",
     "tweet_id": "2138382893617467741",
     "resolved": false
@@ -49788,7 +49792,7 @@
     "rain_mm": 45.38,
     "soil_moisture": 0.711,
     "raw_dynamic_score": 7.492,
-    "last_updated": "2026-12-30T21:10:57.208001Z",
+    "last_updated": "2026-12-31T10:08:59.432878Z",
     "last_tweeted_at": "2026-12-30T21:10:57.208001Z",
     "tweet_id": "2138382893617467741",
     "resolved": false
@@ -49803,18 +49807,18 @@
     "rain_mm": 79.5,
     "soil_moisture": 1.0,
     "raw_dynamic_score": 15.204,
-    "last_updated": "2026-12-31T01:40:03.494505Z",
+    "last_updated": "2026-12-31T10:08:59.432878Z",
     "last_tweeted_at": "2026-12-30T21:10:57.208001Z",
     "tweet_id": "2138383146391355854",
     "resolved": false,
     "pending_downgrade": true,
-    "pending_target_level": "Medium",
-    "pending_set_at": "2026-12-31T01:40:03.494505Z",
+    "pending_target_level": "Low",
+    "pending_set_at": "2026-12-31T10:08:59.432878Z",
     "pending_is_region": false,
-    "pending_observed_level": "Medium",
-    "pending_observed_rain_mm": 45.56,
+    "pending_observed_level": "Low",
+    "pending_observed_rain_mm": 2.38,
     "pending_observed_soil_moisture": 1.0,
-    "pending_observed_raw_dynamic_score": 8.714
+    "pending_observed_raw_dynamic_score": 0.454
   },
   "-4.9269,-80.3447": {
     "country": "Peru",
@@ -49844,6 +49848,21 @@
     "last_updated": "2026-12-30T21:10:57.208001Z",
     "last_tweeted_at": "2026-12-30T21:10:57.208001Z",
     "tweet_id": "2138383398829768864",
+    "resolved": false
+  },
+  "2.0147,98.9655": {
+    "country": "Indonesia",
+    "name": "Tarutung",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": 2.01467,
+    "longitude": 98.96548,
+    "rain_mm": 44.38,
+    "soil_moisture": 0.72,
+    "raw_dynamic_score": 7.365,
+    "last_updated": "2026-12-31T10:08:59.432878Z",
+    "last_tweeted_at": "2026-12-31T10:08:59.432878Z",
+    "tweet_id": "2138578174128881717",
     "resolved": false
   }
 }
