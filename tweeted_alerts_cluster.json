@@ -28794,7 +28794,7 @@
     "rain_mm": 59.75,
     "soil_moisture": 0.581,
     "raw_dynamic_score": 9.167,
-    "last_updated": "2026-08-14T16:15:30.268620Z",
+    "last_updated": "2026-12-31T19:33:19.453538Z",
     "last_tweeted_at": "2026-08-14T13:16:47.071219Z",
     "tweet_id": "2088253539403337820",
     "resolved": false
@@ -47162,7 +47162,7 @@
     "rain_mm": 41.81,
     "soil_moisture": 0.706,
     "raw_dynamic_score": 6.885,
-    "last_updated": "2026-12-19T16:30:05.835091Z",
+    "last_updated": "2026-12-31T19:33:19.453538Z",
     "last_tweeted_at": "2026-12-11T05:15:46.866955Z",
     "tweet_id": "2131256897533550831",
     "resolved": false
@@ -48142,7 +48142,7 @@
     "rain_mm": 55.75,
     "soil_moisture": 0.717,
     "raw_dynamic_score": 9.24,
-    "last_updated": "2026-12-31T10:08:59.432878Z",
+    "last_updated": "2026-12-31T19:33:19.453538Z",
     "last_tweeted_at": "2026-12-19T11:35:03.870238Z",
     "tweet_id": "2134251456371032528",
     "resolved": false
@@ -49237,7 +49237,7 @@
     "rain_mm": 56.25,
     "soil_moisture": 0.701,
     "raw_dynamic_score": 9.239,
-    "last_updated": "2026-12-31T10:08:59.432878Z",
+    "last_updated": "2026-12-31T19:33:19.453538Z",
     "last_tweeted_at": "2026-12-21T10:07:46.947218Z",
     "tweet_id": "2134954499852603721",
     "resolved": false
@@ -49807,7 +49807,7 @@
     "rain_mm": 79.5,
     "soil_moisture": 1.0,
     "raw_dynamic_score": 15.204,
-    "last_updated": "2026-12-31T10:08:59.432878Z",
+    "last_updated": "2026-12-31T19:33:19.453538Z",
     "last_tweeted_at": "2026-12-30T21:10:57.208001Z",
     "tweet_id": "2138383146391355854",
     "resolved": false,
@@ -49860,9 +49860,39 @@
     "rain_mm": 44.38,
     "soil_moisture": 0.72,
     "raw_dynamic_score": 7.365,
-    "last_updated": "2026-12-31T10:08:59.432878Z",
+    "last_updated": "2026-12-31T19:33:19.453538Z",
     "last_tweeted_at": "2026-12-31T10:08:59.432878Z",
     "tweet_id": "2138578174128881717",
+    "resolved": false
+  },
+  "-25.4294,-50.0064": {
+    "country": "Brazil",
+    "name": "Palmeira",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": -25.42944,
+    "longitude": -50.00639,
+    "rain_mm": 64.31,
+    "soil_moisture": 0.658,
+    "raw_dynamic_score": 10.315,
+    "last_updated": "2026-12-31T19:33:19.453538Z",
+    "last_tweeted_at": "2026-12-31T19:33:19.453538Z",
+    "tweet_id": "2138720214988869773",
+    "resolved": false
+  },
+  "34.1361,-117.8653": {
+    "country": "United States",
+    "name": "Glendora",
+    "risk_level": "Medium",
+    "tweeted_level": "Medium",
+    "latitude": 34.13612,
+    "longitude": -117.86534,
+    "rain_mm": 47.19,
+    "soil_moisture": 0.655,
+    "raw_dynamic_score": 7.554,
+    "last_updated": "2026-12-31T19:33:19.453538Z",
+    "last_tweeted_at": "2026-12-31T19:33:19.453538Z",
+    "tweet_id": "2138720467582365781",
     "resolved": false
   }
 }
