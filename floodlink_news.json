@@ -4242,5 +4242,316 @@
         "score": 1,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5",
+        "date": "2026-12-31",
+        "title": "Dangerous storm arrives in SoCal, triggering road closures, flash flood warnings - Los Angeles Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5\" target=\"_blank\">Dangerous storm arrives in SoCal, triggering road closures, flash flood warnings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Los Angeles Times</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSExKSHZRVXFlMGd6MTNBWlBkcW1MYmxQa1gxOU5DZzNURy1NbVUweGFLWHF6UEcxZHJRSkRicEFUMHY4SFR1bmg2NUlVcFJLVGxONVY3RTdQWnA5V002S2MyY3J4VjR1VkVmUGlfeFFseER5dXhyZkFyeUwxa2szWm1falRldG9oWVFLR3VIenNVWUdmQlBQckIxV0ZHUE1LYkNkWmtRam93QTJ4TUg5eFhiTWJ5cVVK?oc=5",
+        "date": "2026-12-31",
+        "title": "Flash Flood Warning for the 5-Cities area through 5:45 a.m., Flood Advisory for Santa Maria - KSBY News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSExKSHZRVXFlMGd6MTNBWlBkcW1MYmxQa1gxOU5DZzNURy1NbVUweGFLWHF6UEcxZHJRSkRicEFUMHY4SFR1bmg2NUlVcFJLVGxONVY3RTdQWnA5V002S2MyY3J4VjR1VkVmUGlfeFFseER5dXhyZkFyeUwxa2szWm1falRldG9oWVFLR3VIenNVWUdmQlBQckIxV0ZHUE1LYkNkWmtRam93QTJ4TUg5eFhiTWJ5cVVK?oc=5\" target=\"_blank\">Flash Flood Warning for the 5-Cities area through 5:45 a.m., Flood Advisory for Santa Maria</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KSBY News</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PQmc3VWlIT01XWGlIbEV4YmJSZEwzbF91M3F5TU5OaTRPWnRabGl5SlJfeEdOVjVybnJ5VUNzelVrNTZ2Q1c0bWV3Y21NTzNyd0lTNmNDTEg5elFzNjVhbHViakE5ZzktR0xvNTRBRQ?oc=5",
+        "date": "2026-12-31",
+        "title": "UPDATE: Flash flood warning active for San Luis Obispo County early Thursday morning - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5PQmc3VWlIT01XWGlIbEV4YmJSZEwzbF91M3F5TU5OaTRPWnRabGl5SlJfeEdOVjVybnJ5VUNzelVrNTZ2Q1c0bWV3Y21NTzNyd0lTNmNDTEg5elFzNjVhbHViakE5ZzktR0xvNTRBRQ?oc=5\" target=\"_blank\">UPDATE: Flash flood warning active for San Luis Obispo County early Thursday morning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2138679169999589461",
+        "geo": {
+            "country": "United States",
+            "name": "San Luis Obispo County, California",
+            "latitude": 35.2828,
+            "longitude": -120.6596,
+            "confidence": 0.9
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWRMcUR3NFU3LU85X2FKQkdNX1Bxb1FHei16Rkl6UU1iU2JzNUhleUlwblhNY3VCWVNVRmdxbHMzTlhlOG4wbmZFb2U2UlVQU0ptakJpSVE2dmtLaVlyZGlCTW1tWXNNcF9IbnY3cTg3TlVaYjQ3SXl1cHg3bXZkNXFaa0s4c2lQemp2NDJjZkhCTEktTmhNZ1VTM01pNUdlRHJHektYRmwxMVJRVUpKdzAyQUd5eEE?oc=5",
+        "date": "2026-12-31",
+        "title": "Where are the flash flood warnings in Ventura and SLO counties? Oxnard to Pismo Beach, until dawn - Nacionale",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWRMcUR3NFU3LU85X2FKQkdNX1Bxb1FHei16Rkl6UU1iU2JzNUhleUlwblhNY3VCWVNVRmdxbHMzTlhlOG4wbmZFb2U2UlVQU0ptakJpSVE2dmtLaVlyZGlCTW1tWXNNcF9IbnY3cTg3TlVaYjQ3SXl1cHg3bXZkNXFaa0s4c2lQemp2NDJjZkhCTEktTmhNZ1VTM01pNUdlRHJHektYRmwxMVJRVUpKdzAyQUd5eEE?oc=5\" target=\"_blank\">Where are the flash flood warnings in Ventura and SLO counties? Oxnard to Pismo Beach, until dawn</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kWFZIalVjS1FMUjVFZ2ZBb0lLQVJuZjBkTTZUdFB6ektqN1c1Y1ZRMmpwUlNZbVAxTEF0OVNBb2Q5aWsxRHpmX2VQZm8wMWlXWmdWTVVmYnV2V2hETmFNWXBwVGtHZWstV3NuY0liOA?oc=5",
+        "date": "2026-12-31",
+        "title": "Flood warning for Sacramento and San Joaquin counties until Thursday morning - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1kWFZIalVjS1FMUjVFZ2ZBb0lLQVJuZjBkTTZUdFB6ektqN1c1Y1ZRMmpwUlNZbVAxTEF0OVNBb2Q5aWsxRHpmX2VQZm8wMWlXWmdWTVVmYnV2V2hETmFNWXBwVGtHZWstV3NuY0liOA?oc=5\" target=\"_blank\">Flood warning for Sacramento and San Joaquin counties until Thursday morning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zVG1BQlBiS2VRUUp5eExLajBsS2tDV2dHa2RWZTZZQURYNU5xNmFwYlJTVDVRUk1yY2FLa0hHZHI2QmNoUFFvTVJkb1BtaFdkQ21Kb29tOVU5Zy1EWm1XYUNUcFBMbUJjbDJDRlc1QQ?oc=5",
+        "date": "2026-12-31",
+        "title": "UPDATE: Flood warning for Kern County early Thursday morning caused by excessive rainfall - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE8zVG1BQlBiS2VRUUp5eExLajBsS2tDV2dHa2RWZTZZQURYNU5xNmFwYlJTVDVRUk1yY2FLa0hHZHI2QmNoUFFvTVJkb1BtaFdkQ21Kb29tOVU5Zy1EWm1XYUNUcFBMbUJjbDJDRlc1QQ?oc=5\" target=\"_blank\">UPDATE: Flood warning for Kern County early Thursday morning caused by excessive rainfall</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMmxXazZJWWhnTDJQRnNCQTdKdkFaZzRod1NKek9yTzdvUTh3c01mZ0dULTd1OVhfR0JfZF9nU29nbElENXY4MjE3SVFkTEJSX0pTbHJlTl93WjZsMVU3Z1hXMWNfeVR4TVA2dlkxUlZuT0E0UlNFWW4tZUFCTFV0UkI2NjVDYlBvQVJNSll5ZHJKX1hVTkkxUzNNUGFxVTVPWHcwVmEzcUhVQ21rMFF4VmJlanhCOEpwUVp2LXcyVDlPTXlIdnN0blpwNG9sd0tnejVKdFM2YmtfX3lhWHRyQw?oc=5",
+        "date": "2026-12-31",
+        "title": "Update: Flood advisory active for Los Angeles County until Thursday morning due to persistent rainfall - Whittier Daily News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMmxXazZJWWhnTDJQRnNCQTdKdkFaZzRod1NKek9yTzdvUTh3c01mZ0dULTd1OVhfR0JfZF9nU29nbElENXY4MjE3SVFkTEJSX0pTbHJlTl93WjZsMVU3Z1hXMWNfeVR4TVA2dlkxUlZuT0E0UlNFWW4tZUFCTFV0UkI2NjVDYlBvQVJNSll5ZHJKX1hVTkkxUzNNUGFxVTVPWHcwVmEzcUhVQ21rMFF4VmJlanhCOEpwUVp2LXcyVDlPTXlIdnN0blpwNG9sd0tnejVKdFM2YmtfX3lhWHRyQw?oc=5\" target=\"_blank\">Update: Flood advisory active for Los Angeles County until Thursday morning due to persistent rainfall</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Whittier Daily News</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjBuRVNiSEM0UEF1TWh3TlZCajRWN3JNNktXbWRackhhVzFDSWw1Z2VuandvV3VRZWgxd1diaFJrWVNaYkNySWNEZ2hRQi1kQk9hNEVJcTFURjQ1UjROUnNRb3VYN05VYTVHd2hWd0tfdWhWMU8zSkxCLUQzNjZSaHdMMmppd2M4QXdDOVpMOGZGQQ?oc=5",
+        "date": "2026-12-31",
+        "title": "California storm is a New Year's high risk flood danger for L.A. - The Weather Channel",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjBuRVNiSEM0UEF1TWh3TlZCajRWN3JNNktXbWRackhhVzFDSWw1Z2VuandvV3VRZWgxd1diaFJrWVNaYkNySWNEZ2hRQi1kQk9hNEVJcTFURjQ1UjROUnNRb3VYN05VYTVHd2hWd0tfdWhWMU8zSkxCLUQzNjZSaHdMMmppd2M4QXdDOVpMOGZGQQ?oc=5\" target=\"_blank\">California storm is a New Year's high risk flood danger for L.A.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Weather Channel</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUWg2dTVJTVVZbXpHYUQxeDVKaXJEeTNhTVVoR3BpUV9oLTlIanpPcHJnNVlTcDVpaktpc0E5bGxIaldIcmNzSXRJbUNpd2M2ZG9ORU5iQVlVaFZWTzBURkVyOE0xSGNmSHFDOTJxRnk0Sm51Wnd4bWNPOHhIb2ZnY1lpX0d5RllGN2J0Ql8tMzRyUkowZFgteGVLVHdndnVVTWR4REhVSWpvbjVWUWhHeVBSM1ZlYkd6eFJOTDN2bjhCa19JZ3c?oc=5",
+        "date": "2026-12-31",
+        "title": "Flood warning issued for Cumberland County - Courier-Post",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNUWg2dTVJTVVZbXpHYUQxeDVKaXJEeTNhTVVoR3BpUV9oLTlIanpPcHJnNVlTcDVpaktpc0E5bGxIaldIcmNzSXRJbUNpd2M2ZG9ORU5iQVlVaFZWTzBURkVyOE0xSGNmSHFDOTJxRnk0Sm51Wnd4bWNPOHhIb2ZnY1lpX0d5RllGN2J0Ql8tMzRyUkowZFgteGVLVHdndnVVTWR4REhVSWpvbjVWUWhHeVBSM1ZlYkd6eFJOTDN2bjhCa19JZ3c?oc=5\" target=\"_blank\">Flood warning issued for Cumberland County</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Courier-Post</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSnhRdHFhOHpQaTk3Z0kwWHBNM1ZkdU9hby1sZ2R3Vl9QbmRHQnVMZG1JelpVRXh6QXNvTDFHa3Y4cTIyWmpvY0pHdkIzdFVtZUxDZWFzdmJjVnBHbGRCbmNJRTFrbUs2cS1UM3hiSDVxcDdXVmNKcHBZamp2SnNXUmMyYzBUczRIYW83bG1oeGRjWFEwUWh0U3JvSjI0aVdoMVJ5ZG9mc3o2c18tUHVWdjZ3alM5Z2ZBSWNUZUxmejBadDNxSEVOZEZMYno0cjJkTWk4VXNSZ3MxV09mMTBULURpWUt2Wk9La3dNb2czVWVnWjVXbjlFbDZ3X014ajRlTG9HWEFiTnVsOUFNNGc?oc=5",
+        "date": "2026-12-31",
+        "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains - reflector.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxPSnhRdHFhOHpQaTk3Z0kwWHBNM1ZkdU9hby1sZ2R3Vl9QbmRHQnVMZG1JelpVRXh6QXNvTDFHa3Y4cTIyWmpvY0pHdkIzdFVtZUxDZWFzdmJjVnBHbGRCbmNJRTFrbUs2cS1UM3hiSDVxcDdXVmNKcHBZamp2SnNXUmMyYzBUczRIYW83bG1oeGRjWFEwUWh0U3JvSjI0aVdoMVJ5ZG9mc3o2c18tUHVWdjZ3alM5Z2ZBSWNUZUxmejBadDNxSEVOZEZMYno0cjJkTWk4VXNSZ3MxV09mMTBULURpWUt2Wk9La3dNb2czVWVnWjVXbjlFbDZ3X014ajRlTG9HWEFiTnVsOUFNNGc?oc=5\" target=\"_blank\">Massive winter storm drenches Southern California and blizzard conditions hit the mountains</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">reflector.com</font>",
+        "similarity_excluded": "No",
+        "score": 2,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNS0EyRzBaTlF3WWJ5S2ZVZWpSZndJVmpRaWZGVDJ4UV9iVEtfWTZDdTFQTnhYZjBWbmphc05YcjFhRE1PcjJSU2J3RDZzZF8xUnlzR29VeXZjX1NiUWNwMkp3LUdKc3V0MEJMdDVHaDMtMHBIbGZpaG1xYWtYLUN6ZGdfLUMyckxIeUhMWXJhazN5eUVWU0c4VFlDVm1DSjlSNXA4YURxamM3cWdxakFySnpCWGx3bG5sdDBiaVNkbTZVMlNBa093OUw1bG9IRDh0eHRkTlEwMm12emgtVTBwa1NZNC1HdURWR2FDSmlybnVBTFE?oc=5",
+        "date": "2026-12-31",
+        "title": "California winter storm: Heavy rain, flood watch, and avalanche danger - ABC10",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNS0EyRzBaTlF3WWJ5S2ZVZWpSZndJVmpRaWZGVDJ4UV9iVEtfWTZDdTFQTnhYZjBWbmphc05YcjFhRE1PcjJSU2J3RDZzZF8xUnlzR29VeXZjX1NiUWNwMkp3LUdKc3V0MEJMdDVHaDMtMHBIbGZpaG1xYWtYLUN6ZGdfLUMyckxIeUhMWXJhazN5eUVWU0c4VFlDVm1DSjlSNXA4YURxamM3cWdxakFySnpCWGx3bG5sdDBiaVNkbTZVMlNBa093OUw1bG9IRDh0eHRkTlEwMm12emgtVTBwa1NZNC1HdURWR2FDSmlybnVBTFE?oc=5\" target=\"_blank\">California winter storm: Heavy rain, flood watch, and avalanche danger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC10</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUhZVVZxZ2JuN09vekotQ21adS1Ba2JMbnFOckpRdTQ2N0VFeDlSQU5FWHZVR2J0OTdrMW1RckNlWVoxN0VjdWpfRjB4eFludEQ3NUI0ZWtzOUR0WTd1TDFFOW9mTWlUTk9CLXNLbUZaSmRTNDl3ZDdVRHJvZWZXODUwQTlyb09Ram5wRVdmazRtQUZCR29IMmh0WjlCYXpnVVE?oc=5",
+        "date": "2026-12-31",
+        "title": "A stormy end to 2026: More heavy rain and flooding ahead - KSBY News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUhZVVZxZ2JuN09vekotQ21adS1Ba2JMbnFOckpRdTQ2N0VFeDlSQU5FWHZVR2J0OTdrMW1RckNlWVoxN0VjdWpfRjB4eFludEQ3NUI0ZWtzOUR0WTd1TDFFOW9mTWlUTk9CLXNLbUZaSmRTNDl3ZDdVRHJvZWZXODUwQTlyb09Ram5wRVdmazRtQUZCR29IMmh0WjlCYXpnVVE?oc=5\" target=\"_blank\">A stormy end to 2026: More heavy rain and flooding ahead</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KSBY News</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUVhsQTdNTUFfMTJGcjFZUVFWaUVnQXNETGNFYVpiODFCMTBGc1F4c0pEaXdia0dySVdCSFk5cmlFQk81Z1JxLTV0ZFJvOVNYQUF5elZ3N1dyUVhUUmlZcU1lSmkwNjBPcS1ZYWFSR3k4SEJNS3lOdXVuZ3NJMW1iajkxRGgzQ0Nlb29XT0h6d1JRNUdJWTMxWGRCSVpvOXFJR1JB0gGoAUFVX3lxTE1uYV9LOEs2eFliMy1zXy03ZzZGeWZZb3QtdTh2ZzY0ek9SNDZSNU1nc29zNXMwNjNjS2lna3R3QlVqN1JndTZnODR6RlhnZWlrbk1LaEdMbjFRQTBiOGQ1ZjZaMTNjUTVfNUUxdnhNaFVoVjVYcUJ5TEJKVjlPVmYyRExtX3c3NThmd3VDSFdXT21EeF9RVXI1ZFFwLXgzM0RXeW1RaVhENA?oc=5",
+        "date": "2026-12-31",
+        "title": "Southern California braces for New Year's storm and potentially life-threatening flooding - ABC News - Breaking News, Latest News and Videos",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQUVhsQTdNTUFfMTJGcjFZUVFWaUVnQXNETGNFYVpiODFCMTBGc1F4c0pEaXdia0dySVdCSFk5cmlFQk81Z1JxLTV0ZFJvOVNYQUF5elZ3N1dyUVhUUmlZcU1lSmkwNjBPcS1ZYWFSR3k4SEJNS3lOdXVuZ3NJMW1iajkxRGgzQ0Nlb29XT0h6d1JRNUdJWTMxWGRCSVpvOXFJR1JB0gGoAUFVX3lxTE1uYV9LOEs2eFliMy1zXy03ZzZGeWZZb3QtdTh2ZzY0ek9SNDZSNU1nc29zNXMwNjNjS2lna3R3QlVqN1JndTZnODR6RlhnZWlrbk1LaEdMbjFRQTBiOGQ1ZjZaMTNjUTVfNUUxdnhNaFVoVjVYcUJ5TEJKVjlPVmYyRExtX3c3NThmd3VDSFdXT21EeF9RVXI1ZFFwLXgzM0RXeW1RaVhENA?oc=5\" target=\"_blank\">Southern California braces for New Year's storm and potentially life-threatening flooding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVGlqb01jbldWOXV5T0tJbWw1b09DaVV1ekxEbGRSWFU0NF9IWFV6YWdMeExsaDlOYjZTM3hFb19IM0RyOHNpdzNmcTdZMzM0TVM2cURUNVBzeEZxeHlkMF9QdThnWFVTb3JNNGEyZ0xHR1N4WlhURi1jalpza3VNSU1RVXhIM0s1cENwZTNJZHZrMWE4UUJuR3B5RmdzQQ?oc=5",
+        "date": "2026-12-31",
+        "title": "Strong storm system moves into Southern California, peak rain expected New Year's Day - CBS News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNVGlqb01jbldWOXV5T0tJbWw1b09DaVV1ekxEbGRSWFU0NF9IWFV6YWdMeExsaDlOYjZTM3hFb19IM0RyOHNpdzNmcTdZMzM0TVM2cURUNVBzeEZxeHlkMF9QdThnWFVTb3JNNGEyZ0xHR1N4WlhURi1jalpza3VNSU1RVXhIM0s1cENwZTNJZHZrMWE4UUJuR3B5RmdzQQ?oc=5\" target=\"_blank\">Strong storm system moves into Southern California, peak rain expected New Year's Day</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
+        "similarity_excluded": "No",
+        "score": 3,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZGhmLXhpVE1oUV9ZTmRFRzFrMUZRcmkyQmg2R3A5SzZrVVh0Y05ZekdFV3RlRUN4Wk9OdkExUS1jajh2dmhDN3RuQi1nclBNUEVaQzVwZjRVZlBvTUlpZDRySjJIRWZZZFZjbTYyX0JOWGsyQXJqS2Y4WU5aUVN5M3MtM21mOGNvaExlRjlwcTE0MVYyZkZxLWlrMUYxRWd1UUtRa1VpV1BVdlZmQkZwZUhZNmJ2ZG5LMlFkdDZrYVBQTV9DdndSNE9kOEtUWjNCbHc?oc=5",
+        "date": "2026-12-31",
+        "title": "Monterey County lifts evacuation orders, but flood risks remain - Salinas Californian",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZGhmLXhpVE1oUV9ZTmRFRzFrMUZRcmkyQmg2R3A5SzZrVVh0Y05ZekdFV3RlRUN4Wk9OdkExUS1jajh2dmhDN3RuQi1nclBNUEVaQzVwZjRVZlBvTUlpZDRySjJIRWZZZFZjbTYyX0JOWGsyQXJqS2Y4WU5aUVN5M3MtM21mOGNvaExlRjlwcTE0MVYyZkZxLWlrMUYxRWd1UUtRa1VpV1BVdlZmQkZwZUhZNmJ2ZG5LMlFkdDZrYVBQTV9DdndSNE9kOEtUWjNCbHc?oc=5\" target=\"_blank\">Monterey County lifts evacuation orders, but flood risks remain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Salinas Californian</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5WbXN0YUR1b3ZnellGMG84Vl9ROGRwRHNGeC1DY2FreFdGWjhUZjBNU0FFWGtneF91Y1Jr?oc=5",
+        "date": "2026-12-31",
+        "title": "Flood watch in place for Joshua Tree NP East for Friday and Saturday due to intense rainfall \u2013 Press Enterprise - Howl.Link",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE5WbXN0YUR1b3ZnellGMG84Vl9ROGRwRHNGeC1DY2FreFdGWjhUZjBNU0FFWGtneF91Y1Jr?oc=5\" target=\"_blank\">Flood watch in place for Joshua Tree NP East for Friday and Saturday due to intense rainfall \u2013 Press Enterprise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtN0xzelhSSzZlSTMxeFIwVGdHMmE0MGI4NkdBUUhWZGR5Zy1hXzQ1MFlMaXphbUQ0bExVdW9zdzhYTU5YS3NHU0l2WE9XUXNDWlRKWjJZZkJkQVU?oc=5",
+        "date": "2026-12-31",
+        "title": "California's Rose Parade postponed for first time ever over relentless storm - BBC",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtN0xzelhSSzZlSTMxeFIwVGdHMmE0MGI4NkdBUUhWZGR5Zy1hXzQ1MFlMaXphbUQ0bExVdW9zdzhYTU5YS3NHU0l2WE9XUXNDWlRKWjJZZkJkQVU?oc=5\" target=\"_blank\">California's Rose Parade postponed for first time ever over relentless storm</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+        "similarity_excluded": "No",
+        "score": 2,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFNKSl9Da0J5LVVXUUVxM1Vuc2NFUUpRUjFIUkM4NUtKOG9CcjhXcF92TTkyVkltdWhmVUxWVG93WnRxZDhHaXpSenhTUndkMzRLZnRBZnRaQVdkeU0xZ2o0UVlSS0JPaTZjWkRncWhXbkFZVkhmaVY0NDVLOXMxcA?oc=5",
+        "date": "2026-12-31",
+        "title": "R\u00edo de la Plata rises above evacuation levels, flooding neighborhoods across Buenos Aires - Latin Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFNKSl9Da0J5LVVXUUVxM1Vuc2NFUUpRUjFIUkM4NUtKOG9CcjhXcF92TTkyVkltdWhmVUxWVG93WnRxZDhHaXpSenhTUndkMzRLZnRBZnRaQVdkeU0xZ2o0UVlSS0JPaTZjWkRncWhXbkFZVkhmaVY0NDVLOXMxcA?oc=5\" target=\"_blank\">R\u00edo de la Plata rises above evacuation levels, flooding neighborhoods across Buenos Aires</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latin Times</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2138679731642114107",
+        "geo": {
+            "country": "Argentina",
+            "name": "Buenos Aires",
+            "latitude": -34.6037,
+            "longitude": -58.3816,
+            "confidence": 0.9
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5jbzZFZEhkenhGcjF5eDB4THA2TlVzeXczTHdzZ1lseFVHTmtkemFKTXlEVjVVYWhQWmFtLXEwZnlCR3RWZ2ZteFhoel9jU3QxYkxvck9KdEo5TmJKeGRQRG9yN0gtemhtS1UyVEdTemtXOFRDTWhQcG9LR1gwWWFPcDE4dmlZa2JTeVFhVTlXV3R6V2g4bmJKOUo1d1Z4VXBMM1dGSzhUN3JI?oc=5",
+        "date": "2026-12-31",
+        "title": "Valdosta sanitary sewer overflows - Valdosta Today",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMk5jbzZFZEhkenhGcjF5eDB4THA2TlVzeXczTHdzZ1lseFVHTmtkemFKTXlEVjVVYWhQWmFtLXEwZnlCR3RWZ2ZteFhoel9jU3QxYkxvck9KdEo5TmJKeGRQRG9yN0gtemhtS1UyVEdTemtXOFRDTWhQcG9LR1gwWWFPcDE4dmlZa2JTeVFhVTlXV3R6V2g4bmJKOUo1d1Z4VXBMM1dGSzhUN3JI?oc=5\" target=\"_blank\">Valdosta sanitary sewer overflows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Valdosta Today</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDdMM0R4aWE0NVY1cTRNOTVDNzhTSzdmbDNYNTZLbXg1M3ZuTEYyTkk5RGt5VjloZndDWHVyQUVydjR5MlV0SGZXak1TWVRxbXBuNzA2QW1NWkwxRkozejFPUlNpZGFvWDRSdXZZUVJpZTRWQVh4WHhkS212MktGY283UTM?oc=5",
+        "date": "2026-12-31",
+        "title": "New Year's Eve Emergency in Paraguay: 256,000 Affected as Floodwaters Force Mass Evacuations - Latin Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDdMM0R4aWE0NVY1cTRNOTVDNzhTSzdmbDNYNTZLbXg1M3ZuTEYyTkk5RGt5VjloZndDWHVyQUVydjR5MlV0SGZXak1TWVRxbXBuNzA2QW1NWkwxRkozejFPUlNpZGFvWDRSdXZZUVJpZTRWQVh4WHhkS212MktGY283UTM?oc=5\" target=\"_blank\">New Year's Eve Emergency in Paraguay: 256,000 Affected as Floodwaters Force Mass Evacuations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latin Times</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2138680302017069071",
+        "geo": {
+            "country": "Paraguay",
+            "name": "Paraguay",
+            "latitude": -23.4425,
+            "longitude": -58.4438,
+            "confidence": 0.8
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVHNXdkFRaGF2MVRXN2RJeEZfd0l4cUpBdWxjWGZ1bGJ6dlpaMldzYXhEeHFGcnFMRnN0cHBWNXI0TXNWZUhKbU13OHFJZmpYcEx3SzRoWXpOSFRKRktSbndrREJYOVhOV09aWUQ5OGlGbU1OZjBxYzQyRTVHOWR5czVva2VKc1pwUFlzMGxqQkZVdjhGd1BnTjhRRmNMbDlpTXdqdmhBR3FLR0FyLVgyUGsxTDZQOVhsZ0dQX01Cdw?oc=5",
+        "date": "2026-12-31",
+        "title": "Hurricane Luis Brought Severe Flooding and Erosion to Barbuda and Antigua in 1995 - Shockya",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPVHNXdkFRaGF2MVRXN2RJeEZfd0l4cUpBdWxjWGZ1bGJ6dlpaMldzYXhEeHFGcnFMRnN0cHBWNXI0TXNWZUhKbU13OHFJZmpYcEx3SzRoWXpOSFRKRktSbndrREJYOVhOV09aWUQ5OGlGbU1OZjBxYzQyRTVHOWR5czVva2VKc1pwUFlzMGxqQkZVdjhGd1BnTjhRRmNMbDlpTXdqdmhBR3FLR0FyLVgyUGsxTDZQOVhsZ0dQX01Cdw?oc=5\" target=\"_blank\">Hurricane Luis Brought Severe Flooding and Erosion to Barbuda and Antigua in 1995</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shockya</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMUEyRmRESWVjYUxYajMwZElLeV8zbUNUR1dGM3VBQkYzSjltbHNyU081OVZjQUVhZUNpZXRwbkhjR21qN3NaSlpZc0FyOVZqeWFUV1lWd3ptd3cxSmJvM05MdHczb0FObm9uUnIwMl9Gb19kcHhZSDk5b0tiWXJWclo3bC1WSXRteUpYWnpHdE1XaVpwVlUwY05nV0JZMVlvQ2sxMHpscVF6T2daX3pzTG52RVJDcUhKZUtFTE4zcE56d3l1X3VrZlV0aS1UQmZuS1lBd0g3Tk1EMzA?oc=5",
+        "date": "2026-12-31",
+        "title": "Haryana approves 477 flood control projects; CM Saini sets deadline ahead of monsoon - Babushahi.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMUEyRmRESWVjYUxYajMwZElLeV8zbUNUR1dGM3VBQkYzSjltbHNyU081OVZjQUVhZUNpZXRwbkhjR21qN3NaSlpZc0FyOVZqeWFUV1lWd3ptd3cxSmJvM05MdHczb0FObm9uUnIwMl9Gb19kcHhZSDk5b0tiWXJWclo3bC1WSXRteUpYWnpHdE1XaVpwVlUwY05nV0JZMVlvQ2sxMHpscVF6T2daX3pzTG52RVJDcUhKZUtFTE4zcE56d3l1X3VrZlV0aS1UQmZuS1lBd0g3Tk1EMzA?oc=5\" target=\"_blank\">Haryana approves 477 flood control projects; CM Saini sets deadline ahead of monsoon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Babushahi.com</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tU1BZdDNpSDRkd0hTUDlqRk9ONmpVYW5sdUQ1MnRwb0VWT2xzZ3Z2ZjZYUkFkZldkekVCcWVsRlEtVkx0NTFIMk9VNjRZYzRVZXh4UGZVamxOUVNWcm5LbkZlV2Fsbm4yc2M3bjVpWUk3SzJLbjhUR3B3?oc=5",
+        "date": "2026-12-31",
+        "title": "Taiwanese tourists stranded in Peru evacuated - Taipei Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1tU1BZdDNpSDRkd0hTUDlqRk9ONmpVYW5sdUQ1MnRwb0VWT2xzZ3Z2ZjZYUkFkZldkekVCcWVsRlEtVkx0NTFIMk9VNjRZYzRVZXh4UGZVamxOUVNWcm5LbkZlV2Fsbm4yc2M3bjVpWUk3SzJLbjhUR3B3?oc=5\" target=\"_blank\">Taiwanese tourists stranded in Peru evacuated</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Taipei Times</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PQmc3VWlIT01XWGlIbEV4YmJSZEwzbF91M3F5TU5OaTRPWnRabGl5SlJfeEdOVjVybnJ5VUNzelVrNTZ2Q1c0bWV3Y21NTzNyd0lTNmNDTEg5elFzNjVhbHViakE5ZzktR0xvNTRBRQ?oc=5",
+        "date": "2026-12-31",
+        "title": "UPDATE: Flash flood warning active for San Luis Obispo County early Thursday morning - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5PQmc3VWlIT01XWGlIbEV4YmJSZEwzbF91M3F5TU5OaTRPWnRabGl5SlJfeEdOVjVybnJ5VUNzelVrNTZ2Q1c0bWV3Y21NTzNyd0lTNmNDTEg5elFzNjVhbHViakE5ZzktR0xvNTRBRQ?oc=5\" target=\"_blank\">UPDATE: Flash flood warning active for San Luis Obispo County early Thursday morning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 FORECAST San Luis Obispo County: Flash flood warning active early Thursday morning (Sacramento Bee)",
+        "type": "news",
+        "tweet_id": "2138679169999589461",
+        "geo": {
+            "country": "United States",
+            "name": "San Luis Obispo County, California",
+            "latitude": 35.2828,
+            "longitude": -120.6596,
+            "confidence": 0.9
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFNKSl9Da0J5LVVXUUVxM1Vuc2NFUUpRUjFIUkM4NUtKOG9CcjhXcF92TTkyVkltdWhmVUxWVG93WnRxZDhHaXpSenhTUndkMzRLZnRBZnRaQVdkeU0xZ2o0UVlSS0JPaTZjWkRncWhXbkFZVkhmaVY0NDVLOXMxcA?oc=5",
+        "date": "2026-12-31",
+        "title": "R\u00edo de la Plata rises above evacuation levels, flooding neighborhoods across Buenos Aires - Latin Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFNKSl9Da0J5LVVXUUVxM1Vuc2NFUUpRUjFIUkM4NUtKOG9CcjhXcF92TTkyVkltdWhmVUxWVG93WnRxZDhHaXpSenhTUndkMzRLZnRBZnRaQVdkeU0xZ2o0UVlSS0JPaTZjWkRncWhXbkFZVkhmaVY0NDVLOXMxcA?oc=5\" target=\"_blank\">R\u00edo de la Plata rises above evacuation levels, flooding neighborhoods across Buenos Aires</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latin Times</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\udde6\ud83c\uddf7 POST-EVENT Buenos Aires: R\u00edo de la Plata flood inundates neighborhoods after rising above evacuation levels. Latin Times",
+        "type": "news",
+        "tweet_id": "2138679731642114107",
+        "geo": {
+            "country": "Argentina",
+            "name": "Buenos Aires",
+            "latitude": -34.6037,
+            "longitude": -58.3816,
+            "confidence": 0.9
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDdMM0R4aWE0NVY1cTRNOTVDNzhTSzdmbDNYNTZLbXg1M3ZuTEYyTkk5RGt5VjloZndDWHVyQUVydjR5MlV0SGZXak1TWVRxbXBuNzA2QW1NWkwxRkozejFPUlNpZGFvWDRSdXZZUVJpZTRWQVh4WHhkS212MktGY283UTM?oc=5",
+        "date": "2026-12-31",
+        "title": "New Year's Eve Emergency in Paraguay: 256,000 Affected as Floodwaters Force Mass Evacuations - Latin Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDdMM0R4aWE0NVY1cTRNOTVDNzhTSzdmbDNYNTZLbXg1M3ZuTEYyTkk5RGt5VjloZndDWHVyQUVydjR5MlV0SGZXak1TWVRxbXBuNzA2QW1NWkwxRkozejFPUlNpZGFvWDRSdXZZUVJpZTRWQVh4WHhkS212MktGY283UTM?oc=5\" target=\"_blank\">New Year's Eve Emergency in Paraguay: 256,000 Affected as Floodwaters Force Mass Evacuations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Latin Times</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddf5\ud83c\uddfe POST-EVENT Paraguay: Floods affect 256,000 people forcing mass evacuations (Latin Times)",
+        "type": "news",
+        "tweet_id": "2138680302017069071",
+        "geo": {
+            "country": "Paraguay",
+            "name": "Paraguay",
+            "latitude": -23.4425,
+            "longitude": -58.4438,
+            "confidence": 0.8
+        }
     }
 ]
