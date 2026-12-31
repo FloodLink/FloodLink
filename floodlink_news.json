@@ -4553,5 +4553,14 @@
             "longitude": -58.4438,
             "confidence": 0.8
         }
+    },
+    {
+        "link": null,
+        "date": "2026-12-31",
+        "status": "posted",
+        "tweet": "By 2025, flood early warning systems cover 88% of at-risk populations in Europe versus 31% in sub-Saharan Africa, leaving 180 million more exposed to flash floods and storm surges.",
+        "type": "statistical",
+        "category": "coverage of flood early warning systems worldwide",
+        "tweet_id": "2138762275490030077"
     }
 ]
