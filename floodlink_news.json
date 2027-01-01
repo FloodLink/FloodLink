@@ -4984,5 +4984,14 @@
             "longitude": -117.2898,
             "confidence": 0.9
         }
+    },
+    {
+        "link": null,
+        "date": "2027-01-01",
+        "status": "posted",
+        "tweet": "By 2030, monsoon-driven extreme rainfall is projected to expose 450 million people across South and East Asia to annual floods and flash floods, up 30% since 2020.",
+        "type": "statistical",
+        "category": "monsoon flood patterns in Asia",
+        "tweet_id": "2139082596273340475"
     }
 ]
