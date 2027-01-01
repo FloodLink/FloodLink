@@ -4750,5 +4750,239 @@
             "longitude": -117.1611,
             "confidence": 0.85
         }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoTlZkVGpDZFEtZ3Zod1lKMWxJUlU4S0Z1cXd0R01QbFFpcGdEb216eDFRNHpMbnVSbWJIVGhfQTBqeVFPLWVJV05LazVycHVIT0JValM4QkFFSEJscmlibkktWDhWOUxObHlCS29oQQ?oc=5",
+        "date": "2027-01-01",
+        "title": "Flash flood warning issued for Santa Barbara County until Friday morning - Sacramento Bee",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBoTlZkVGpDZFEtZ3Zod1lKMWxJUlU4S0Z1cXd0R01QbFFpcGdEb216eDFRNHpMbnVSbWJIVGhfQTBqeVFPLWVJV05LazVycHVIT0JValM4QkFFSEJscmlibkktWDhWOUxObHlCS29oQQ?oc=5\" target=\"_blank\">Flash flood warning issued for Santa Barbara County until Friday morning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sacramento Bee</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5",
+        "date": "2027-01-01",
+        "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi - Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5\" target=\"_blank\">Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+        "similarity_excluded": "No",
+        "score": 10,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2138967175100526851",
+        "geo": {
+            "country": "Indonesia",
+            "name": "Central Sulawesi",
+            "latitude": -0.9,
+            "longitude": 120.0,
+            "confidence": 0.85
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHk3MjM0RFF6N2FQTDdkTGowcWVVRl9VakhZaVRQY2t3NHZqRzQtclFiV1dCVHdPdllQRTl6Mk5QcWZveFFpV053dE53M0VXNjFRSmlldGdweUdVN0NtYUFMank4UFhIcjB3QmpsQnlYZnNlZ2RqMW5wekFHVnRpd1FBajhxM1RFS2N2RGtfVkZ3X0ZNTzFYZ2ZINXJ2SGY1ZjhYQkxKbW9IcEU?oc=5",
+        "date": "2027-01-01",
+        "title": "Flood Warning: Florida and Georgia Rivers Stay Under Alert Into Next Week - Around Prague",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHk3MjM0RFF6N2FQTDdkTGowcWVVRl9VakhZaVRQY2t3NHZqRzQtclFiV1dCVHdPdllQRTl6Mk5QcWZveFFpV053dE53M0VXNjFRSmlldGdweUdVN0NtYUFMank4UFhIcjB3QmpsQnlYZnNlZ2RqMW5wekFHVnRpd1FBajhxM1RFS2N2RGtfVkZ3X0ZNTzFYZ2ZINXJ2SGY1ZjhYQkxKbW9IcEU?oc=5\" target=\"_blank\">Flood Warning: Florida and Georgia Rivers Stay Under Alert Into Next Week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Around Prague</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWJpQkJxRmY0Z1BtSlVPVklXS0NwclBRRnV5TEdiaE9sM0k5ZEU3ci0tM2E3NmFrci1rQ0ZseXB0NlBOQ3I5eklDMldjZGdDOU5LLTlpbUpBcU9ieFh3Ykp0SnVnU2dHNk9iNmM3MUxWSXM0U05lWUJxRkl6QzZFQU14cEZxRkhUUVpYV0FWZHRreXJESHZlVUN1SmZBMklGc0liTlNwcjZQRkhYSWVZd2ROM2pQQW5wckM3Ml9FOXNrQnBYWnJOdg?oc=5",
+        "date": "2027-01-01",
+        "title": "Flood warning in place for San Bernardino County from Friday to Sunday \u2013 major flooding predicted - San Bernardino Sun",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWJpQkJxRmY0Z1BtSlVPVklXS0NwclBRRnV5TEdiaE9sM0k5ZEU3ci0tM2E3NmFrci1rQ0ZseXB0NlBOQ3I5eklDMldjZGdDOU5LLTlpbUpBcU9ieFh3Ykp0SnVnU2dHNk9iNmM3MUxWSXM0U05lWUJxRkl6QzZFQU14cEZxRkhUUVpYV0FWZHRreXJESHZlVUN1SmZBMklGc0liTlNwcjZQRkhYSWVZd2ROM2pQQW5wckM3Ml9FOXNrQnBYWnJOdg?oc=5\" target=\"_blank\">Flood warning in place for San Bernardino County from Friday to Sunday \u2013 major flooding predicted</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">San Bernardino Sun</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHY0eGR3c0JXQ1YweHFacXlZQm4xQ3BqeHI0UWNXSUlCMkFiSm9XNUNNTFpGbVVIMFFrOGlOdFBwUEJ3TWVrOTdKem5PYU53OUgwV05KYkZuWDdVZFBRbVVpQ2FEUV9BeElqYl9oTlRWa0tBdkVQemhOd3drSE90cDNPTk1HVHRvS1I1NHhGSHNYRFdRMWVRZEsyb3hoaTZyN1U5aG1JQ04xNFF0c2RB?oc=5",
+        "date": "2027-01-01",
+        "title": "Flood Warning: Virginia, New Jersey, Massachusetts and Three Other States, Some Until Sunday - Around Prague",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHY0eGR3c0JXQ1YweHFacXlZQm4xQ3BqeHI0UWNXSUlCMkFiSm9XNUNNTFpGbVVIMFFrOGlOdFBwUEJ3TWVrOTdKem5PYU53OUgwV05KYkZuWDdVZFBRbVVpQ2FEUV9BeElqYl9oTlRWa0tBdkVQemhOd3drSE90cDNPTk1HVHRvS1I1NHhGSHNYRFdRMWVRZEsyb3hoaTZyN1U5aG1JQ04xNFF0c2RB?oc=5\" target=\"_blank\">Flood Warning: Virginia, New Jersey, Massachusetts and Three Other States, Some Until Sunday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Around Prague</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPejJKLTRNRXRyQXRFdnB4S0hBZGVfbm1DQWVnT3VZX2J3WU01OU5vSUhqY3VGVUxIMG5JN216VDA0NlplSVFKYWNDOUpHWXUyMGprSkJlOU81Y19CZ3NzcXYwb29weUJiUDM3UUNGN2xRV2RLUm1Ta3FQTWRBSVkyZ3NEeDdZMFhYRjdJaHZVQjdzMnp2cUhhYk9kTGNFNkhUci1PbkhwWGdLX0tSZUEwdGhEelp6R2hVMHpxRDlXdDlMbmhieGVpQXdxam1yRS13YXFyLXZUWmlyZw?oc=5",
+        "date": "2027-01-01",
+        "title": "Flood warning in place for San Bernardino County from Friday to Sunday \u2013 major flooding predicted - Redlands Daily Facts",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPejJKLTRNRXRyQXRFdnB4S0hBZGVfbm1DQWVnT3VZX2J3WU01OU5vSUhqY3VGVUxIMG5JN216VDA0NlplSVFKYWNDOUpHWXUyMGprSkJlOU81Y19CZ3NzcXYwb29weUJiUDM3UUNGN2xRV2RLUm1Ta3FQTWRBSVkyZ3NEeDdZMFhYRjdJaHZVQjdzMnp2cUhhYk9kTGNFNkhUci1PbkhwWGdLX0tSZUEwdGhEelp6R2hVMHpxRDlXdDlMbmhieGVpQXdxam1yRS13YXFyLXZUWmlyZw?oc=5\" target=\"_blank\">Flood warning in place for San Bernardino County from Friday to Sunday \u2013 major flooding predicted</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Redlands Daily Facts</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": null,
+        "tweet_id": "2138967737103712268",
+        "geo": {
+            "country": "United States",
+            "name": "San Bernardino County, California",
+            "latitude": 34.1083,
+            "longitude": -117.2898,
+            "confidence": 0.9
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakNVYVV5cW42YmFpWGZ6UGl4WEpzQ2dUODVZT0FHbjV1eWNKWXUzaDlyQjhTMEpGUC1kam1DWlNuQko2d2g5VmFLNGNqenY3RXNiS0xmZGpRQjZWV0g4SVBnLTJPTVFiTWZaZXk5X3BHOWxTTWxQVW5id3lCYVc5Z2l0WnpPRThPVnI1MEtYMzh2UXU5ZEtiNWs4S082TDd4ZVhXRExpYlFNcUlHYWtDSUw3OA?oc=5",
+        "date": "2027-01-01",
+        "title": "Flash floods hit Indonesia\u2019s Sulawesi island, leaving at least 4 people dead and 13 missing - AP News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOakNVYVV5cW42YmFpWGZ6UGl4WEpzQ2dUODVZT0FHbjV1eWNKWXUzaDlyQjhTMEpGUC1kam1DWlNuQko2d2g5VmFLNGNqenY3RXNiS0xmZGpRQjZWV0g4SVBnLTJPTVFiTWZaZXk5X3BHOWxTTWxQVW5id3lCYVc5Z2l0WnpPRThPVnI1MEtYMzh2UXU5ZEtiNWs4S082TDd4ZVhXRExpYlFNcUlHYWtDSUw3OA?oc=5\" target=\"_blank\">Flash floods hit Indonesia\u2019s Sulawesi island, leaving at least 4 people dead and 13 missing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQenk4c2EwXzJlQ09VdlRQN0tvcnZEb19qWGM2VXZONUthMTlfUU5kM2RRM0VCLTNxUEdpa0lOZzRMa18wMl9UNlZadUVIWDJram12UTZzdHZtRUNHcUZDaUlqYlJNUlBIN2tsSlgtZDhJU3FSTWFneXllRTBQYnhyZHZCRmxYYXEwQzJvVlZ2ajNUQmJfSnRmY2lrZk9Xek9WSmkyWHRUeU9FZmVM?oc=5",
+        "date": "2027-01-01",
+        "title": "Indonesia Flash Flood - Idaho State Journal",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQenk4c2EwXzJlQ09VdlRQN0tvcnZEb19qWGM2VXZONUthMTlfUU5kM2RRM0VCLTNxUEdpa0lOZzRMa18wMl9UNlZadUVIWDJram12UTZzdHZtRUNHcUZDaUlqYlJNUlBIN2tsSlgtZDhJU3FSTWFneXllRTBQYnhyZHZCRmxYYXEwQzJvVlZ2ajNUQmJfSnRmY2lrZk9Xek9WSmkyWHRUeU9FZmVM?oc=5\" target=\"_blank\">Indonesia Flash Flood</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Idaho State Journal</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUnV2N1N3V1A3dlByMUpMSnUzcExULVYtai1scTEtM05tcjlJVTlGcE1mb2ctd1FQLTVWbW5VaXZBR2NfX0JCY2tHRG5RWERfWE5vcWdXRnAxTk5CWlpkdUg1TlZpeVRSb0NRbVhqdFUwUUgxbm5JN2xCeHl1UFQxWWZ5ZUZPUHNGUEkzQ2htSmJDanlUTmxFUXd3M1VRbVpCbVpBa0JlT3hXWWd4R3VSTHR4N3hIaDdINmFHMEV1X2lCVTd6Y0ZLVEJSUkxySFVVRm1Fd1VSLVFIa3lx?oc=5",
+        "date": "2027-01-01",
+        "title": "Flood Warning issued January 1 at 1:09AM PST until January 3 at 5:00AM PST by NWS San Diego CA - KESQ",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUnV2N1N3V1A3dlByMUpMSnUzcExULVYtai1scTEtM05tcjlJVTlGcE1mb2ctd1FQLTVWbW5VaXZBR2NfX0JCY2tHRG5RWERfWE5vcWdXRnAxTk5CWlpkdUg1TlZpeVRSb0NRbVhqdFUwUUgxbm5JN2xCeHl1UFQxWWZ5ZUZPUHNGUEkzQ2htSmJDanlUTmxFUXd3M1VRbVpCbVpBa0JlT3hXWWd4R3VSTHR4N3hIaDdINmFHMEV1X2lCVTd6Y0ZLVEJSUkxySFVVRm1Fd1VSLVFIa3lx?oc=5\" target=\"_blank\">Flood Warning issued January 1 at 1:09AM PST until January 3 at 5:00AM PST by NWS San Diego CA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KESQ</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQUFhbklIci11RW9WNV83eHp2amNnam9LQ0tXaHBNODFfNkdzcWdOZ1Y5ajdIMlZfVktWX1pfUEZneVc2ZnFMQlNaendoYzRRaC00c1lQOHlkd3ZuOTRzMTBVaFJLSlN5bzVTalVNYUV6Rk5ydmRzdDFadmduLXI1NFBIX3I2N1NWOVk1d2psOGcyNFd2LVBZVk05dW5EX0RzLWJXUy1aQ2I3YlVzZXR2dlRzcEN0cDkwYjI0LUczSlNYS0FHTkRTWjY1LUxrWEliVm5RVnAzRjhpeUhvX3B4RHdnYlN6aEtqaHhnaUNhcnJ0Z0tGSVZOcGJaeUhRcjdFMmZuemV6bk4?oc=5",
+        "date": "2027-01-01",
+        "title": "Flash floods hit Indonesia\u2019s Sulawesi island, leaving at least 4 people dead and 13 missing - Oskaloosa Herald",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQUFhbklIci11RW9WNV83eHp2amNnam9LQ0tXaHBNODFfNkdzcWdOZ1Y5ajdIMlZfVktWX1pfUEZneVc2ZnFMQlNaendoYzRRaC00c1lQOHlkd3ZuOTRzMTBVaFJLSlN5bzVTalVNYUV6Rk5ydmRzdDFadmduLXI1NFBIX3I2N1NWOVk1d2psOGcyNFd2LVBZVk05dW5EX0RzLWJXUy1aQ2I3YlVzZXR2dlRzcEN0cDkwYjI0LUczSlNYS0FHTkRTWjY1LUxrWEliVm5RVnAzRjhpeUhvX3B4RHdnYlN6aEtqaHhnaUNhcnJ0Z0tGSVZOcGJaeUhRcjdFMmZuemV6bk4?oc=5\" target=\"_blank\">Flash floods hit Indonesia\u2019s Sulawesi island, leaving at least 4 people dead and 13 missing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Oskaloosa Herald</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMG13ai1LdUFoaEF6YjM3UmM4U2tiV3BEcHVhN0VKLWFJbEJ6NEdWS0RyRjBMYzVOVl9PSnBFV1E2R0FqeFhkdldqT2V2Ny1FZmNuWGYyY3Y0YjltbGFqNk1rcnQyY3JtVnJfREFvUWNldXZJcjZ4WlJkcHkyZkZEdnhIbjgyLWFsQWhGNjFXRzgxblE0bWE1a1Nmc3MzUXcxVXRlWkZPN3JXRmRrZGdwU0Izdkc5V1hWR2c?oc=5",
+        "date": "2027-01-01",
+        "title": "What does a 'high risk' flood rating mean? LA's level 4 of 4 flash flood outlook for New Year's Day, explained - Nacionale",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPMG13ai1LdUFoaEF6YjM3UmM4U2tiV3BEcHVhN0VKLWFJbEJ6NEdWS0RyRjBMYzVOVl9PSnBFV1E2R0FqeFhkdldqT2V2Ny1FZmNuWGYyY3Y0YjltbGFqNk1rcnQyY3JtVnJfREFvUWNldXZJcjZ4WlJkcHkyZkZEdnhIbjgyLWFsQWhGNjFXRzgxblE0bWE1a1Nmc3MzUXcxVXRlWkZPN3JXRmRrZGdwU0Izdkc5V1hWR2c?oc=5\" target=\"_blank\">What does a 'high risk' flood rating mean? LA's level 4 of 4 flash flood outlook for New Year's Day, explained</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORzBtNFVuckh0QkgxbmxqOXJ3Z0hPdmd4bk1UTDJJNkZFY1E4VHlrakVad3ZLRnFKa3IwQmdXWkp2dmpvc1VnT0M2R1Q0T2xXTG5tRHl5d1djaHdYUVlpeEVYNTZQNVZfRVh5bFQ2QzhvYzBDRXJUcE5QZ3ppNVVZUE54MzZlYTVuREpsWEcxQ1Ntby04UWpFRV9CU3hybGtVaFJSV1VxOGo?oc=5",
+        "date": "2027-01-01",
+        "title": "Altadena Tornado and Topanga Rescues: What the Storm Means for Southern California - Around Prague",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxORzBtNFVuckh0QkgxbmxqOXJ3Z0hPdmd4bk1UTDJJNkZFY1E4VHlrakVad3ZLRnFKa3IwQmdXWkp2dmpvc1VnT0M2R1Q0T2xXTG5tRHl5d1djaHdYUVlpeEVYNTZQNVZfRVh5bFQ2QzhvYzBDRXJUcE5QZ3ppNVVZUE54MzZlYTVuREpsWEcxQ1Ntby04UWpFRV9CU3hybGtVaFJSV1VxOGo?oc=5\" target=\"_blank\">Altadena Tornado and Topanga Rescues: What the Storm Means for Southern California</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Around Prague</font>",
+        "similarity_excluded": "No",
+        "score": 2,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXJRRERhOEVRcHc1SDNHYUNMNTN5b0luSFl0SS1tdnRZUkI2a2pYa04zSkN5N0RiTlRLV3VZbmhialBmdFpzS25jcUYtSlp2QWVqVURXZm94QUtYb1lDX3JKQnZTNXk2UjU2VUFGeHhqa1hRdkhqdUF4cnFFSE02MHk2M193Z2tud1ZOcDVHOHVLYndDeE9vekp3RUQtZUxuZTRFbENYS24tcHdjTXloUQ?oc=5",
+        "date": "2027-01-01",
+        "title": "5 killed, 12 missing in flash floods on Indonesia's Sulawesi island - Anadolu Ajans\u0131",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXJRRERhOEVRcHc1SDNHYUNMNTN5b0luSFl0SS1tdnRZUkI2a2pYa04zSkN5N0RiTlRLV3VZbmhialBmdFpzS25jcUYtSlp2QWVqVURXZm94QUtYb1lDX3JKQnZTNXk2UjU2VUFGeHhqa1hRdkhqdUF4cnFFSE02MHk2M193Z2tud1ZOcDVHOHVLYndDeE9vekp3RUQtZUxuZTRFbENYS24tcHdjTXloUQ?oc=5\" target=\"_blank\">5 killed, 12 missing in flash floods on Indonesia's Sulawesi island</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anadolu Ajans\u0131</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTEZOakF6TkZ0clhyaDF2SjlNOHV1LUVoTWJ3WjlSWGRaejJBT0FUSFNILXp6eVhCSTNrM0xvcHNqVDhKbmlRRVJteUc2cEV0YUJtbTJwc2o3Y0Y2X3g1SUxJRjczajdUcnRNbWwtOXpnak1UUGw1czNKbUdkLVhUaG5SYkNJaVBTMVo5MXllNUdiaU5YNVROWXZON1RJMi03cTlJa0NQWGxCU05QQVVlNGc0MldxNUJVWlI1X3UtMzVaMWxFaDhmVGVENU5uOUdYRkdNUUhPSkNDSEcxaTAxdmNOZ25Ddk9id19qZHl6YkpZT00wSkxWMUZILTVzXzFwUGp0QTBTS3MtZHI4ZENZMDhTSWk?oc=5",
+        "date": "2027-01-01",
+        "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains - reflector.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAJBVV95cUxPTEZOakF6TkZ0clhyaDF2SjlNOHV1LUVoTWJ3WjlSWGRaejJBT0FUSFNILXp6eVhCSTNrM0xvcHNqVDhKbmlRRVJteUc2cEV0YUJtbTJwc2o3Y0Y2X3g1SUxJRjczajdUcnRNbWwtOXpnak1UUGw1czNKbUdkLVhUaG5SYkNJaVBTMVo5MXllNUdiaU5YNVROWXZON1RJMi03cTlJa0NQWGxCU05QQVVlNGc0MldxNUJVWlI1X3UtMzVaMWxFaDhmVGVENU5uOUdYRkdNUUhPSkNDSEcxaTAxdmNOZ25Ddk9id19qZHl6YkpZT00wSkxWMUZILTVzXzFwUGp0QTBTS3MtZHI4ZENZMDhTSWk?oc=5\" target=\"_blank\">New Year starts in California with more drenching rains and blizzard conditions in the mountains</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">reflector.com</font>",
+        "similarity_excluded": "No",
+        "score": 2,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMmdwU1ZUOExGZ2JZZHVqTVlPMVlwcGlRUU01QkUyU2QwZWRySEN4UzRXQUVhVDdWQndUcmZNOFByb0QtS0RIS2VBWE9yUlV5MlUwTGdabU41SjFjV2w2S0ItNXBKUU5zbWRZVHFxU3dGWnRvU3hWRU50WFFsYWZrMUt1VEg1YllmdEU1ekN1R25WVzVwdTdfMTA3cXd3WExMUUdOaC1DbXc4ZFluVmZQeDBMU29QUklfQ29WWHVBa2xDRWdjd1lxOWtNSUxlVDJy?oc=5",
+        "date": "2027-01-01",
+        "title": "Southern California Storm Brings Early Flood Advisories, With Heavier Rain Due Overnight - finchannel",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMmdwU1ZUOExGZ2JZZHVqTVlPMVlwcGlRUU01QkUyU2QwZWRySEN4UzRXQUVhVDdWQndUcmZNOFByb0QtS0RIS2VBWE9yUlV5MlUwTGdabU41SjFjV2w2S0ItNXBKUU5zbWRZVHFxU3dGWnRvU3hWRU50WFFsYWZrMUt1VEg1YllmdEU1ekN1R25WVzVwdTdfMTA3cXd3WExMUUdOaC1DbXc4ZFluVmZQeDBMU29QUklfQ29WWHVBa2xDRWdjd1lxOWtNSUxlVDJy?oc=5\" target=\"_blank\">Southern California Storm Brings Early Flood Advisories, With Heavier Rain Due Overnight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">finchannel</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdlNqeF9VNy1yT1BaT0M4cUhnWmhhSWJvaG9jYUtudHlMSHBQdV9lcGlmMmdwTHFJSWl2d1E4T3g1YVNpQzIzejBRYWpuTUFRczY0aTlGMWRLRzRuZnNUdDFhWVpGVjctaE4zNlZYUmNERENvMWJjUElaTlJVbGRfZjdqX0FPYzczX0dPUWtiRW1YOTIySDRrYjNmY1lYNk5TaE1TajFib293LXNMdUQyTmJIVTRxZDZYaEgzeVFoaHhmNmJBQ1g4WmJzZHlNZFRDeVJHdzhneXN2cjl1WWFwSVJ1bDE4Sm1jYlZtZWE1XzctUQ?oc=5",
+        "date": "2027-01-01",
+        "title": "Storm \u00c9ric slams France, snarling new year travel with wind, rain and snow - reflector.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdlNqeF9VNy1yT1BaT0M4cUhnWmhhSWJvaG9jYUtudHlMSHBQdV9lcGlmMmdwTHFJSWl2d1E4T3g1YVNpQzIzejBRYWpuTUFRczY0aTlGMWRLRzRuZnNUdDFhWVpGVjctaE4zNlZYUmNERENvMWJjUElaTlJVbGRfZjdqX0FPYzczX0dPUWtiRW1YOTIySDRrYjNmY1lYNk5TaE1TajFib293LXNMdUQyTmJIVTRxZDZYaEgzeVFoaHhmNmJBQ1g4WmJzZHlNZFRDeVJHdzhneXN2cjl1WWFwSVJ1bDE4Sm1jYlZtZWE1XzctUQ?oc=5\" target=\"_blank\">Storm \u00c9ric slams France, snarling new year travel with wind, rain and snow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">reflector.com</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1U5WnB4MjNTcVlZdGdfM1VEYmZFbks1YWM2bWZQclk5THM5NkFBZ2pTaDVNQ1Z2SDFfODIxWVJBSlQzdlpCc1Z4eVJfSVROb0JBVXA2eW05VHA5eTQ0VktlS3pRWWZ5NVhzTTFQbkhEZVpwLXRZb2p4M2dpbWx3SzB5MA?oc=5",
+        "date": "2027-01-01",
+        "title": "Rs 731 cr monsoon plan approved in Haryana - www.thereportingtimes.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1U5WnB4MjNTcVlZdGdfM1VEYmZFbks1YWM2bWZQclk5THM5NkFBZ2pTaDVNQ1Z2SDFfODIxWVJBSlQzdlpCc1Z4eVJfSVROb0JBVXA2eW05VHA5eTQ0VktlS3pRWWZ5NVhzTTFQbkhEZVpwLXRZb2p4M2dpbWx3SzB5MA?oc=5\" target=\"_blank\">Rs 731 cr monsoon plan approved in Haryana</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.thereportingtimes.com</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbEk0ZzV4V3NHbDJQZzItUEJ6TmRSSGpELXhEbmhQSDh6WFk5T3RpSnBpM2ZRR04xdVFETUVld05RZkd0SjdmLThtV21SbGU3MWZ0aUtabVB3bU5mS3JXX3Y4b01XeW94VlZ3dkdxVWVFckNLSGRiTTQ0dk9RV3N3RVVMbDM4ZFQtYWdKRDRGS05mS0FO?oc=5",
+        "date": "2027-01-01",
+        "title": "MBKS Monitors 142 Flood-prone Areas Amid Northeast Monsoon - Sarawak Tribune",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNbEk0ZzV4V3NHbDJQZzItUEJ6TmRSSGpELXhEbmhQSDh6WFk5T3RpSnBpM2ZRR04xdVFETUVld05RZkd0SjdmLThtV21SbGU3MWZ0aUtabVB3bU5mS3JXX3Y4b01XeW94VlZ3dkdxVWVFckNLSGRiTTQ0dk9RV3N3RVVMbDM4ZFQtYWdKRDRGS05mS0FO?oc=5\" target=\"_blank\">MBKS Monitors 142 Flood-prone Areas Amid Northeast Monsoon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sarawak Tribune</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5",
+        "date": "2027-01-01",
+        "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi - Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5\" target=\"_blank\">Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+        "similarity_excluded": "No",
+        "score": 10,
+        "status": "posted",
+        "tweet": "\ud83c\uddee\ud83c\udde9 POST-EVENT Central Sulawesi: flash flood kills 4, 14 missing - Reuters",
+        "type": "news",
+        "tweet_id": "2138967175100526851",
+        "geo": {
+            "country": "Indonesia",
+            "name": "Central Sulawesi",
+            "latitude": -0.9,
+            "longitude": 120.0,
+            "confidence": 0.85
+        }
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPejJKLTRNRXRyQXRFdnB4S0hBZGVfbm1DQWVnT3VZX2J3WU01OU5vSUhqY3VGVUxIMG5JN216VDA0NlplSVFKYWNDOUpHWXUyMGprSkJlOU81Y19CZ3NzcXYwb29weUJiUDM3UUNGN2xRV2RLUm1Ta3FQTWRBSVkyZ3NEeDdZMFhYRjdJaHZVQjdzMnp2cUhhYk9kTGNFNkhUci1PbkhwWGdLX0tSZUEwdGhEelp6R2hVMHpxRDlXdDlMbmhieGVpQXdxam1yRS13YXFyLXZUWmlyZw?oc=5",
+        "date": "2027-01-01",
+        "title": "Flood warning in place for San Bernardino County from Friday to Sunday \u2013 major flooding predicted - Redlands Daily Facts",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPejJKLTRNRXRyQXRFdnB4S0hBZGVfbm1DQWVnT3VZX2J3WU01OU5vSUhqY3VGVUxIMG5JN216VDA0NlplSVFKYWNDOUpHWXUyMGprSkJlOU81Y19CZ3NzcXYwb29weUJiUDM3UUNGN2xRV2RLUm1Ta3FQTWRBSVkyZ3NEeDdZMFhYRjdJaHZVQjdzMnp2cUhhYk9kTGNFNkhUci1PbkhwWGdLX0tSZUEwdGhEelp6R2hVMHpxRDlXdDlMbmhieGVpQXdxam1yRS13YXFyLXZUWmlyZw?oc=5\" target=\"_blank\">Flood warning in place for San Bernardino County from Friday to Sunday \u2013 major flooding predicted</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Redlands Daily Facts</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 FORECAST San Bernardino County: Flood warning Friday to Sunday with major flooding predicted. Redlands Daily Facts",
+        "type": "news",
+        "tweet_id": "2138967737103712268",
+        "geo": {
+            "country": "United States",
+            "name": "San Bernardino County, California",
+            "latitude": 34.1083,
+            "longitude": -117.2898,
+            "confidence": 0.9
+        }
     }
 ]
